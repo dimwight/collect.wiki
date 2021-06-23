@@ -1,14 +1,14 @@
 # Basic fix + improvement
-1. Adapt SelectOneWidget.clearFollowingItemsetWidgets. 
+##### 1.  Adapt `SelectOneWidget.clearFollowingItemsetWidgets`. 
 
-1. Move it up to ItemsWidget
+##### 2.  Move it up to `ItemsWidget`
 
-1. Call from SelectOneMinimalWidget by analogy with SelectOneWidget
+##### 3.  Call from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
 
-1 Improve as SelectOneWidgetUtils.checkFastExternalCascade 
-- called from clearFollowingItemsetWidgets
+##### 4.  Improve as `SelectOneWidgetUtils.checkFastExternalCascade` 
+- called (for now) from `clearFollowingItemsetWidgets`
 - Detects cascade members from their query strings
-- Skips over interpolated questions - including unrelated selects (issue form)
+- Skips over interpolated questions - including unrelated selects as in the issue form
 - Returns at non-question - assumes cascades aren't split between groups/repeats	
 ----
 https://github.com/getodk/collect/issues/4500

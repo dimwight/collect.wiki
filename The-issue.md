@@ -1,7 +1,3 @@
-- A lot of stuff here, but both the issue and my proposed resolution have turned out to be quite complex.
-
-# The issue
-
 On the basis that the issue is specified in the form attached by @auridepas, it has several distinct aspects.
 
 - Most obviously, that members of cascades using fast external itemsets  should reset when preceding members are updated, as do those with internal itemsets. 

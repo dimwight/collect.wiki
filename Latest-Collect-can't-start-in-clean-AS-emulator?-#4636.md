@@ -10,7 +10,7 @@ It occurs to me this could be another Windows vs *nix  issue.
 
 >what do you mean by "Make Project"? 
 
-Just the Build>Make Project menu item in AS. 
+Just the Build>Make Project Ctrl+F9 menu item in AS. 
 
 >I tried using the demo project and creating one manually and both worked fine.
 

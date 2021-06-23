@@ -1,10 +1,12 @@
 # Field lists as well
 The basic fix aborts silently when the cascade is in a field list as in the issue form.
 In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member, possibly as a side effect. 
+
 In the update it calls  `checkFastExternalCascadeInFieldList`, also in `SelectOneWidgetUtils` as the functionality is identical even though the code is actually simpler. 
 
 ### A final refinement - half a cherry on top
 For field lists, a fairly intricate tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when it first appears. 
+
 For standard views, it seems both to be logically impossible and to happen anyway - it's a mystery. 
 
 -------

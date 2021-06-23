@@ -1,12 +1,14 @@
+- A lot of stuff here, but both the issue and my proposed resolution are quite complex
+
 # The issue
 
-As specified by the form attached to the issue, has several distinct aspects.
+On the basis that the issue is defined by the form attached by @auridepas, it has several distinct aspects.
 
-Most obviously, that members of cascades using fast external itemsets  should reset when preceding members are updated, as do those with internal itemsets. 
+- Most obviously, that members of cascades using fast external itemsets  should reset when preceding members are updated, as do those with internal itemsets. 
 
-This behaviour is most glaringly absent with minimal appearances.
+- This behaviour is most glaringly absent with minimal appearances.
 
-Plain widgets are sometimes forced to reset when they can’t match an existing value in their latest choices.
+- Plain widgets are sometimes forced to reset when they can’t match an existing value in their latest choices.
 
 SelectOneWidget.clearFollowingItemsetWidgets attempts to reset succeeding cascade members, but there’s no equivalent for SelectOneMinimalWidget. 
 

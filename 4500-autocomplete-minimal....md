@@ -1,0 +1,1 @@
+- A lot of stuff here, but both the issue and my proposed resolution have turned out to be quite complex.

@@ -1,3 +1,22 @@
+
+# Basic fix + improvement
+`SelectOneWidget.clearFollowingItemsetWidgets()` sort of resets succeeding cascade members, but there’s no equivalent for `SelectOneMinimalWidget`. So to start with, 
+
+#### Recycle `clearFollowingItemsetWidgets()`. 
+
+-  Move it up to `ItemsWidget`
+
+-  Call from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
+
+Then, 
+#### Improve as `SelectOneWidgetUtils.checkFastExternalCascade()` 
+- called (for now) from `clearFollowingItemsetWidgets()`
+- Detects cascade members from their query strings
+- Skips over interpolated questions - including unrelated selects as in the issue form
+- Returns at non-question - assumes cascades aren't split between groups/repeats	
+
+
+
 - A lot of stuff here, but both the issue and my proposed resolution have turned out to be quite complex.
 
 # The issue
@@ -16,21 +35,6 @@ Desirable if less obvious behaviours also implied by the form are that
 And all this should work inside groups and especially field lists.
 
 The current behaviour may not only confuse the user, it could allow saving of incoherent data.
-
-# Basic fix + improvement
-`SelectOneWidget.clearFollowingItemsetWidgets` attempts to reset succeeding cascade members, but there’s no equivalent for `SelectOneMinimalWidget`. 
-
-##### 1.  Adapt `SelectOneWidget.clearFollowingItemsetWidgets`. 
-
-##### 2.  Move it up to `ItemsWidget`
-
-##### 3.  Call from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
-
-##### 4.  Improve as `SelectOneWidgetUtils.checkFastExternalCascade` 
-- called (for now) from `clearFollowingItemsetWidgets`
-- Detects cascade members from their query strings
-- Skips over interpolated questions - including unrelated selects as in the issue form
-- Returns at non-question - assumes cascades aren't split between groups/repeats	
 ----
 https://github.com/getodk/collect/issues/4500
 https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx

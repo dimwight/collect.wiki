@@ -16,7 +16,7 @@ Then,
 - Returns at non-question - assumes cascades aren't split between groups/repeats	
 
 
-
+-----
 - A lot of stuff here, but both the issue and my proposed resolution have turned out to be quite complex.
 
 # The issue
@@ -34,7 +34,8 @@ Desirable if less obvious behaviours also implied by the form are that
 
 And all this should work inside groups and especially field lists.
 
-The current behaviour may not only confuse the user, it could allow saving of incoherent data.
+The current behaviour may not only confuse the user, it permits saving of incoherent data.
+
 ----
 https://github.com/getodk/collect/issues/4500
 https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx

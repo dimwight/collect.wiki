@@ -1,8 +1,17 @@
+# Field lists as well
+The basic fix aborts silently when the cascade is in a field list as in the issue form.
+In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member, possibly as a side effect. 
+In the update it calls  `checkFastExternalCascadeInFieldList`, also in `SelectOneWidgetUtils` as the functionality is identical even though the code is actually simpler. 
 
+### A final refinement - half a cherry on top
+For field lists, a fairly intricate tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when it first appears. 
+For standard views, it seems both to be logically impossible and to happen anyway - it's a mystery. 
+
+-------
 # Basic fix + improvement
 `SelectOneWidget.clearFollowingItemsetWidgets()` sort of resets succeeding cascade members, but there’s no equivalent for `SelectOneMinimalWidget`. So to start with, 
 
-#### Recycle `clearFollowingItemsetWidgets()`. 
+#### Recycle `clearFollowingItemsetWidgets()` 
 
 -  Move it up to `ItemsWidget`
 
@@ -41,13 +50,6 @@ https://github.com/getodk/collect/issues/4500
 https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx
 
 
-Field lists as well
-Basic fix aborts silently when cascade is in a field list as in issue form
-updateFieldListQuestions resets only the next cascade member, possibly as a side effect. 
-Variant as SelectOneWidgetUtils.checkFastExternalCascadeInFieldList, called from updateFieldListQuestions
-Analogous code generates same behaviour
-Final refinement - half a cherry on top
-Resets relevant members when displayed:field lists - in updateFieldListQuestionsstandard - may be logically impossible, seems to happen anyway
 Test forms
 The issue appears resolved as outlined above when changes are tested manually against Entrevista_Nacimientos_Etnicos_filtro+.xlsx (slightly modified with no cascade splitting between groups)
 Form checkFastExternalCascade.xlsx is derived from selectOneExternal.xlsx from #4258 - thanks mmarciniak90

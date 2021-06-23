@@ -1,6 +1,6 @@
 >I'm not able to reproduce this.
 
-That's interesting, at which of my steps did your results diverge from mine?
+That's interesting, at which of my steps did your outcomes diverge from mine?
 
 >Which emulator are you using (i.e. which API level) 
 

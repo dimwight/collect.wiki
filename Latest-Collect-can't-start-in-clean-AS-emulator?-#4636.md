@@ -1,10 +1,12 @@
 > @dimwight I'm not able to reproduce this.
 
-At which of my steps did your results diverge from mine?
-It occurs to me this could be another Windows vs *nix  issue.
+That's interesting, at which of my steps did your results diverge from mine?
 
 > Which emulator are you using (i.e. which API level) 
 
+A Pixel_3a_API_30_x86 straight out of the box from a recent install of AS 4.2.1. 
+
+It occurs to me this could be another Windows vs *nix  issue.
 
 > what do you mean by "Make Project"? 
 
@@ -12,6 +14,5 @@ Just the Build>Make Project menu item in AS.
 
 >I tried using the demo project and creating one manually and both worked fine.
 
-Now you've lost me - excuse my ignorance but
-what demo project? 
+Now you've lost me - excuse my ignorance but what demo project? 
 

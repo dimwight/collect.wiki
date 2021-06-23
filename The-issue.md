@@ -4,7 +4,7 @@ On the basis that the issue is completely specified in the form attached by @aur
 
 - This behaviour is most glaringly absent with minimal appearances - plain widgets can be forced to reset when they can’t match an existing value in their latest choices.
 
-Less obviously desirable behaviours implied by the form are that
+Desirable if less obvious behaviours also implied by the form are that
 
 - Members should reset even when unrelated fields are interpolated in the cascade.
 

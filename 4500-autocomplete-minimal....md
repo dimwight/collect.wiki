@@ -1,0 +1,21 @@
+# The issue
+
+As specified by the form attached to the issue, has several distinct aspects.
+
+Most obviously, that members of cascades using fast external itemsets  should reset when preceding members are updated, as do those with internal itemsets. 
+
+This behaviour is most glaringly absent with minimal appearances.
+
+Plain widgets are sometimes forced to reset when they can’t match an existing value in their latest choices.
+
+SelectOneWidget.clearFollowingItemsetWidgets attempts to reset succeeding cascade members, but there’s no equivalent for SelectOneMinimalWidget. 
+
+The current behaviour may not only confuse the user, but also allow saving of incoherent data.
+
+Less obvious behaviours implied by the included form definition are that
+
+Members should reset even when unrelated fields are interpolated in the cascade
+
+Members hidden when non-relevant should be reset when made visible 
+
+And all this should work inside groups and especially field lists.

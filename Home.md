@@ -1,1 +1,1 @@
-Welcome to the collect wiki!
+This is just a home for markdown drafts. 

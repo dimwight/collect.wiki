@@ -12,10 +12,10 @@ On the basis that the issue is defined by the form attached by @auridepas, it ha
 
 The current behaviour may not only confuse the user, it could allow saving of incoherent data.
 
-Less obvious behaviours implied by the included form definition are that
+Less obvious desirable behaviours implied by the attached form are that
 
-- Members should reset even when unrelated fields are interpolated in the cascade
+- Members should reset even when unrelated fields are interpolated in the cascade.
 
-- Members hidden when non-relevant should be reset when made visible 
+- Members hidden when non-relevant should be reset when made visible.
 
 And all this should work inside groups and especially field lists.

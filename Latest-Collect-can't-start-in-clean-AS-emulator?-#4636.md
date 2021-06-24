@@ -1,6 +1,10 @@
+Thanks @seadowg for looking into this, it's really been puzzling me.
+
+To answer your specific points,
+
 >I'm not able to reproduce this.
 
-That's interesting @seadowg, at which of my steps did your outcomes diverge from mine?
+That's interesting, at which of my steps did your outcomes diverge from mine?
 
 >Which emulator are you using (i.e. which API level) 
 

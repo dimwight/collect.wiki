@@ -1,4 +1,4 @@
-Thanks @seadowg for looking into this, it's really been puzzling me.
+Thanks @seadowg for looking into this, it made me retest my little procedure after wiping the emulator instead of just cold-booting. That done, the problem disappears.
 
 To answer your specific points,
 

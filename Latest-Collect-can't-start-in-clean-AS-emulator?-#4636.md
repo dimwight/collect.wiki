@@ -4,7 +4,7 @@ To answer your specific points,
 
 >Which emulator are you using (i.e. which API level) 
 
-A Pixel_3a_API_30_x86 targeting 11.0, straight out of the box from a recent install of AS 4.2.1 64-bit.
+A Pixel_3a_API_30_x86 targeting 11.0, from a recent install of AS 4.2.1 64-bit.
 
 Maybe this pickiness/fragility is another Windows vs *nix  issue.
 

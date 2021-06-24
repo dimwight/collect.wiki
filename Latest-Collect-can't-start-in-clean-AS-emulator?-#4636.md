@@ -4,7 +4,7 @@ To answer your specific points,
 
 >I'm not able to reproduce this.
 
-That's interesting, at which of my steps did your outcomes diverge from mine?
+That's interesting, if somewhat discouraging. I wonder at which of my steps your outcomes diverge from mine?
 
 >Which emulator are you using (i.e. which API level) 
 

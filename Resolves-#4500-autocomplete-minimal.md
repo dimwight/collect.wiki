@@ -12,9 +12,8 @@ So to start with I recycled `clearFollowingItemsetWidgets()` by
 -  calling it from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
 
 ## Stage 2 Initial improvement
-#### Improve as `SelectOneWidgetUtils.checkFastExternalCascade()` 
-- called (for now) from `clearFollowingItemsetWidgets()`
-- Detects cascade members from their query strings
+`SelectOneWidgetUtils` now has 'checkFastExternalCascade()`, called it (for now) from `clearFollowingItemsetWidgets()`
+- Detects fast external cascade members from their query strings
 - Skips over interpolated questions - including unrelated selects as in the issue form
 - Returns at non-question - assumes cascades aren't split between groups/repeats	
 -----

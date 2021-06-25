@@ -1,12 +1,12 @@
 ## The test class
 `CheckFastExternalCascadeTest` borrows extensively from `ExternalSelectsTest` and `FieldListUpdateTest`. In each block it makes changes and asserts expected outcomes as set out in the Excel _asserts_ sheet. 
 
-The `SectionVariant` type defines 
-- an `itemset` style as defined in the form type 
-- an `appearance` as defined in the form appearance 
+- The `SectionVariant` type defines an `itemset` style as defined in the form **type**, and an `appearance` as defined in the form **appearance**.  
+
+- The `Block' type provides the appropriate strings for each `SectionVariant`
 
 The single test method visits all sections of the prefilled form, iterating through the variants 
-and running test code parameterized to the section for each variant
+and running test code parameterized to the section for each variant. Parameterisation is controlled according to the `UpdateStage` from `SelectOneWidgetUtils` being tested. 
 
 # Testing
 The issue appears resolved as outlined above when changes are tested manually against 

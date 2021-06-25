@@ -1,11 +1,11 @@
 Form _[checkFastExternalCascade.xlsx](checkFastExternalCascade.xlsx)_ is derived from selectOneExternal.xlsx from _#4258_ - thanks **@mmarciniak90**. It covers
 - four cascade levels - seems the maximum in practice
 - interpolated fields before fourth levels - actually relevance selects as in the issue form
-- all the use cases listed above, arranged in a highly pragmatic order
+- al the use cases listed above, arranged in a highly pragmatic order
 
 The Excel workbook includes several support sheets.
 
-- The _variants_ sheet defines section numbers in terms of the two itemset types and the the two essentially different appearances. 
+- The _variants_ sheet defines section numbers in terms of the two itemset types and the the two essentially different appearances
 - The _asserts_ sheet records the expected results of testing before and after the update
 - The _master_ sheet defines four essentially identical data blocks
   - A - top level

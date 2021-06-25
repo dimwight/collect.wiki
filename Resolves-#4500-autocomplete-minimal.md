@@ -1,7 +1,4 @@
-
-
-
-- A lot of stuff here, but both [the issue](https://github.com/getodk/collect/issues/4500) and my proposed resolution have turned out to be quite complex.
+A lot of stuff here, but both [the issue](https://github.com/getodk/collect/issues/4500) and my proposed resolution have turned out to be quite complex.
 
 # The issue
 On the basis that the issue is completely specified in [the form](https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx) attached by @aurdipas, it has several distinct aspects.

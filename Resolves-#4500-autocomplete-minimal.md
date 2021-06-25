@@ -43,7 +43,7 @@ In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the nex
 In this stage it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` as the functionality is identical - even though the code is actually simpler. 
 
 ### _Stage 4_ - A final refinement - half a cherry on top
-For field lists, a small tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when it first appears. 
+For field lists, a small tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when added to the view. 
 
 For standard views, it seems both to be logically impossible and to happen anyway - it's a mystery. 
 

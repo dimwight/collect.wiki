@@ -1,33 +1,6 @@
-# Field lists as well
-The basic fix aborts silently when the cascade is in a field list as in the issue form.
-In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member, possibly as a side effect. 
+https://github.com/getodk/collect/issues/4500
+https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx
 
-In the update it calls  `checkFastExternalCascadeInFieldList`, also in `SelectOneWidgetUtils` as the functionality is identical even though the code is actually simpler. 
-
-### A final refinement - half a cherry on top
-For field lists, a fairly intricate tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when it first appears. 
-
-For standard views, it seems both to be logically impossible and to happen anyway - it's a mystery. 
-
--------
-# Basic fix + improvement
-`SelectOneWidget.clearFollowingItemsetWidgets()` sort of resets succeeding cascade members, but there’s no equivalent for `SelectOneMinimalWidget`. So to start with, 
-
-#### Recycle `clearFollowingItemsetWidgets()` 
-
--  Move it up to `ItemsWidget`
-
--  Call from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
-
-Then, 
-#### Improve as `SelectOneWidgetUtils.checkFastExternalCascade()` 
-- called (for now) from `clearFollowingItemsetWidgets()`
-- Detects cascade members from their query strings
-- Skips over interpolated questions - including unrelated selects as in the issue form
-- Returns at non-question - assumes cascades aren't split between groups/repeats	
-
-
------
 - A lot of stuff here, but both the issue and my proposed resolution have turned out to be quite complex.
 
 # The issue
@@ -47,10 +20,35 @@ And all this should work inside groups and especially field lists.
 
 The current behaviour may not only confuse the user, it permits saving of incoherent data.
 
-----
-https://github.com/getodk/collect/issues/4500
-https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx
+# Basic fix + improvement
+`SelectOneWidget.clearFollowingItemsetWidgets()` sort of resets succeeding cascade members, but there’s no equivalent for `SelectOneMinimalWidget`. So to start with, 
 
+#### Recycle `clearFollowingItemsetWidgets()` 
+
+-  Move it up to `ItemsWidget`
+
+-  Call from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
+
+Then, 
+#### Improve as `SelectOneWidgetUtils.checkFastExternalCascade()` 
+- called (for now) from `clearFollowingItemsetWidgets()`
+- Detects cascade members from their query strings
+- Skips over interpolated questions - including unrelated selects as in the issue form
+- Returns at non-question - assumes cascades aren't split between groups/repeats	
+
+
+-----
+
+# Field lists as well
+The basic fix aborts silently when the cascade is in a field list as in the issue form.
+In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member, possibly as a side effect. 
+
+In the update it calls  `checkFastExternalCascadeInFieldList`, also in `SelectOneWidgetUtils` as the functionality is identical even though the code is actually simpler. 
+
+### A final refinement - half a cherry on top
+For field lists, a fairly intricate tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when it first appears. 
+
+For standard views, it seems both to be logically impossible and to happen anyway - it's a mystery. 
 
 Test forms
 The issue appears resolved as outlined above when changes are tested manually against Entrevista_Nacimientos_Etnicos_filtro+.xlsx (slightly modified with no cascade splitting between groups)

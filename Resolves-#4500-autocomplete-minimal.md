@@ -4,15 +4,16 @@ Form _[checkFastExternalCascade.xlsx](checkFastExternalCascade.xlsx)_ is derived
 - all the use cases listed above, arranged in a highly pragmatic order
 
 The Excel workbook includes several support sheets.
-### _Master_ sheet 
-This defines four essentially identical data blocks
+
+- The _variants_ sheet defines section numbers in terms of the two itemset types and the the two essentially different appearances. 
+- The _asserts_ sheet records the expected results of testing before and after the update
+- The _master_ sheet defines four essentially identical data blocks
   - A - top level
   - B - simple group
   - C - field list
   - D - nested field list
 
-It includes two alternative **type** and four **appearance** columns, and prefills **defaults** ready for testing of reset behaviour.
-
+- It includes two alternative **type** and four **appearance** columns, and prefills **defaults** ready for testing of reset behaviour.
 These are propagated in the _survey_ sheet into eight sections covering all combinations of appearances and itemsets. 
 
 # Testing
@@ -37,9 +38,9 @@ The SectionVariant type definesan itemset style as defined in the form type an a
 The single test method visits all sections of the prefilled form by iterating through the variantsrunning test code parameterized to the section for each variant
 https://developer.android.com/training/testing/espresso/setup#set-up-environment
 
-# The resolution
+# The update
 
-This was coded (and can be tested) in discrete stages. 
+This was coded - and can be tested - in discrete stages. 
 
 ## _Stage 1_ - Preparatory fix
 `clearFollowingItemsetWidgets()` in `SelectOneWidget`

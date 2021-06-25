@@ -1,3 +1,16 @@
+## The test class
+`CheckFastExternalCascadeTest` borrows extensively from `ExternalSelectsTest` and `FieldListUpdateTest`.
+
+It tests for correct behaviour of each of the possible form variants:
+- reset of cascade members after edit of first and third 
+- reset of relevant when enabled (?external field lists only)
+
+In each block it makes changes and asserts expected outcomes as set out in the Excel _asserts_ sheet. 
+The SectionVariant type definesan itemset style as defined in the form type an appearance as defined in the form appearance 
+The single test method visits all sections of the prefilled form by iterating through the variantsrunning test code parameterized to the section for each variant
+https://developer.android.com/training/testing/espresso/setup#set-up-environment
+
+
 # Testing
 The issue appears resolved as outlined above when changes are tested manually against 
 the issue form (when 
@@ -26,17 +39,6 @@ The Excel workbook includes several support sheets.
   - D - nested field list
 - It includes two alternative **type** and four **appearance** columns, and prefills **defaults** ready for testing of reset behaviour.
 These are propagated in the _survey_ sheet into eight sections covering all combinations of appearances and itemsets. 
-
-
-
-Test class
-CheckFastExternalCascadeTest borrows extensively from ExternalSelectsTest and FieldListUpdateTest.
-Tests for correct behaviour of each of the possible form variants:Reset of cascade members after edit of first and third Reset of relevant when enabled (?external field lists only)
-Makes changes and asserts outcomes  in each block hide fourth member, change third, show fourthchange third memberchange first member
-Demonstrates skipping interpolated questions 
-The SectionVariant type definesan itemset style as defined in the form type an appearance as defined in the form appearance 
-The single test method visits all sections of the prefilled form by iterating through the variantsrunning test code parameterized to the section for each variant
-https://developer.android.com/training/testing/espresso/setup#set-up-environment
 
 # The update
 

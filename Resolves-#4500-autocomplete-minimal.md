@@ -1,3 +1,26 @@
+# Testing
+The issue appears resolved as outlined above when changes are tested manually against 
+the issue form (when 
+[slightly modified ](Entrevista_Nacimientos_Etnicos_filtro+.xlsx) with no cascade splitting between groups).
+
+There are a large number of use cases to be tested, representing combinations of:
+- 2 types of itemset: internal (as a baseline) and fast external
+- 4 appearances: plain, minimal, minimal autocomplete and just autocomplete (never used in practice?)
+- 4 contexts: top-level, simple group, top-level and nested field lists
+The total of 32 is at least doubled if allowance is to be made for testing against the resolution stages. 
+Form checkFastExternalCascade.xlsx is derived from selectOneExternal.xlsx from #4258 - thanks mmarciniak90
+The form includesfour cascade levels - seems the maximum in practiceinterpolated fields before fourth levels - actually relevance selects as in the issue form
+The master sheet defines four essentially identical data blocks	○ A - top level	○ B - simple group	○ C - field list 	○ D - nested field listincludes two alternative type and four appearance columns prefills defaults ready for testing of reset behaviour.
+The survey sheet propagates these into eight sections - combinations ofthe four appearances 	○ only three used in practice but included for completeness?internal itemsets to confirm baseline behaviour fast external itemsets as addressed in this PR
+Test class
+CheckFastExternalCascadeTest borrows extensively from ExternalSelectsTest and FieldListUpdateTest.
+Tests for correct behaviour of each of the possible form variants:Reset of cascade members after edit of first and third Reset of relevant when enabled (?external field lists only)
+Makes changes and asserts outcomes  in each block hide fourth member, change third, show fourthchange third memberchange first member
+Demonstrates skipping interpolated questions 
+The SectionVariant type definesan itemset style as defined in the form type an appearance as defined in the form appearance 
+The single test method visits all sections of the prefilled form by iterating through the variantsrunning test code parameterized to the section for each variant
+https://developer.android.com/training/testing/espresso/setup#set-up-environment
+
 # The resolution
 
 This was coded (and can be tested) in discrete stages. 
@@ -47,24 +70,4 @@ Desirable if less obvious behaviours also implied by the form are that
 And all this should work inside groups and especially field lists.
 
 The current behaviour may not only confuse the user, it permits saving of incoherent data.
-
-Test forms
-The issue appears resolved as outlined above when changes are tested manually against Entrevista_Nacimientos_Etnicos_filtro+.xlsx (slightly modified with no cascade splitting between groups)
-Form checkFastExternalCascade.xlsx is derived from selectOneExternal.xlsx from #4258 - thanks mmarciniak90
-The form includesfour cascade levels - seems the maximum in practiceinterpolated fields before fourth levels - actually relevance selects as in the issue form
-The master sheet defines four essentially identical data blocks	○ A - top level	○ B - simple group	○ C - field list 	○ D - nested field listincludes two alternative type and four appearance columns prefills defaults ready for testing of reset behaviour.
-The survey sheet propagates these into eight sections - combinations ofthe four appearances 	○ only three used in practice but included for completeness?internal itemsets to confirm baseline behaviour fast external itemsets as addressed in this PR
-Test class
-CheckFastExternalCascadeTest borrows extensively from ExternalSelectsTest and FieldListUpdateTest.
-Tests for correct behaviour of each of the possible form variants:Reset of cascade members after edit of first and third Reset of relevant when enabled (?external field lists only)
-Makes changes and asserts outcomes  in each block hide fourth member, change third, show fourthchange third memberchange first member
-Demonstrates skipping interpolated questions 
-The SectionVariant type definesan itemset style as defined in the form type an appearance as defined in the form appearance 
-The single test method visits all sections of the prefilled form by iterating through the variantsrunning test code parameterized to the section for each variant
-https://developer.android.com/training/testing/espresso/setup#set-up-environment
-
-
-
-
-
 

@@ -1,16 +1,17 @@
 Form _[checkFastExternalCascade.xlsx](checkFastExternalCascade.xlsx)_ is derived from selectOneExternal.xlsx from _#4258_ - thanks **@mmarciniak90**. It covers
 - four cascade levels - seems the maximum in practice
 - interpolated fields before fourth levels - actually relevance selects as in the issue form
-- all the use case listed above, arranged in a very pragmatic order
+- all the use case listed above, arranged in a highly pragmatic order
 
 The Excel workbook includes several support sheets.
-## _Master_ sheet 
+### _Master_ sheet 
 This defines four essentially identical data blocks
   - A - top level
   - B - simple group
-  - C - field lis
+  - C - field list
   - D - nested field list
-includes two alternative type and four appearance columns prefills defaults ready for testing of reset behaviour.
+
+It includes two alternative **type** and four **appearance** columns, and prefills **defaults** ready for testing of reset behaviour.
 The survey sheet propagates these into eight sections - combinations ofthe four appearances 	○ only three used in practice but included for completeness?internal itemsets to confirm baseline behaviour fast external itemsets as addressed in this PR
 
 # Testing

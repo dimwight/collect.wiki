@@ -12,7 +12,6 @@ The Excel workbook includes several support sheets.
   - B - simple group
   - C - field list
   - D - nested field list
-
 - It includes two alternative **type** and four **appearance** columns, and prefills **defaults** ready for testing of reset behaviour.
 These are propagated in the _survey_ sheet into eight sections covering all combinations of appearances and itemsets. 
 

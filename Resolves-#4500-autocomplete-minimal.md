@@ -58,7 +58,7 @@ For formal testing there are a large number of use cases to be tested, represent
 - 4 contexts: top-level, simple group, top-level and nested field lists
 
 The total of 32 is at least doubled if allowance is to be made for testing against the resolution stages. 
-## The test form
+## Test form
 Form _[checkFastExternalCascade.xlsx](checkFastExternalCascade.xlsx)_ is derived from selectOneExternal.xlsx from _#4258_ - thanks **@mmarciniak90**. It covers
 - four cascade levels - seems the maximum in practice
 - interpolated fields before fourth levels - actually relevance selects as in the issue form
@@ -76,7 +76,7 @@ The workbook includes the following support sheets:
 - It includes two alternative **type** and four **appearance** columns, and prefills **defaults** ready for testing of reset behaviour.
 These are propagated in the _survey_ sheet into eight sections covering all combinations of appearances and itemsets. 
 
-## The test class
+## Test class
 `CheckFastExternalCascadeTest` borrows extensively from `ExternalSelectsTest` and `FieldListUpdateTest`. In each block it makes changes and asserts expected outcomes as set out in the workbook _asserts_ sheet. 
 
 - The `SectionVariant` type defines an `itemset` style as defined in the form **type**, and an `appearance` as defined in the form **appearance**.  

@@ -1,7 +1,7 @@
 Form _[checkFastExternalCascade.xlsx](checkFastExternalCascade.xlsx)_ is derived from selectOneExternal.xlsx from _#4258_ - thanks **@mmarciniak90**. It covers
 - four cascade levels - seems the maximum in practice
 - interpolated fields before fourth levels - actually relevance selects as in the issue form
-- all the use case listed above, arranged in a highly pragmatic order
+- all the use cases listed above, arranged in a highly pragmatic order
 
 The Excel workbook includes several support sheets.
 ### _Master_ sheet 
@@ -12,7 +12,8 @@ This defines four essentially identical data blocks
   - D - nested field list
 
 It includes two alternative **type** and four **appearance** columns, and prefills **defaults** ready for testing of reset behaviour.
-The survey sheet propagates these into eight sections - combinations ofthe four appearances 	○ only three used in practice but included for completeness?internal itemsets to confirm baseline behaviour fast external itemsets as addressed in this PR
+
+These are propagated in the _survey_ sheet into eight sections covering all combinations of appearances and itemsets. 
 
 # Testing
 The issue appears resolved as outlined above when changes are tested manually against 

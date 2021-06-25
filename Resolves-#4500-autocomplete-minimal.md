@@ -2,7 +2,7 @@
 
 This was coded (and can be tested) in discrete stages. 
 
-## _Stage 1_ - A preparatory fix
+## _Stage 1_ - Preparatory fix
 `clearFollowingItemsetWidgets()` in `SelectOneWidget`
  sort of resets succeeding cascade members, but there’s no equivalent for `SelectOneMinimalWidget`. 
 So to start with I recycled `clearFollowingItemsetWidgets()` by

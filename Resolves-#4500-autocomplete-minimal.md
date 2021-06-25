@@ -19,4 +19,24 @@ The current behaviour may not only confuse the user, it permits saving of incohe
 
 # The resolution
 
+This was coded and can be tested in discrete stages. 
+
+## Stage 1 - Preparatory fix
+`SelectOneWidget.clearFollowingItemsetWidgets()` sort of resets succeeding cascade members, but there’s no equivalent for `SelectOneMinimalWidget`. So to start with, 
+
+#### Recycle `clearFollowingItemsetWidgets()` 
+
+-  Move it up to `ItemsWidget`
+
+-  Call from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
+
+## Stage 2 Initial improvement
+#### Improve as `SelectOneWidgetUtils.checkFastExternalCascade()` 
+- called (for now) from `clearFollowingItemsetWidgets()`
+- Detects cascade members from their query strings
+- Skips over interpolated questions - including unrelated selects as in the issue form
+- Returns at non-question - assumes cascades aren't split between groups/repeats	
+
+
+
 

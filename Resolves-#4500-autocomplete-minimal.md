@@ -16,3 +16,7 @@ Desirable if less obvious behaviours also implied by the form are that
 And all this should work inside groups and especially field lists.
 
 The current behaviour may not only confuse the user, it permits saving of incoherent data.
+
+# The resolution
+
+

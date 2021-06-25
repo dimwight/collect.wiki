@@ -1,14 +1,3 @@
-# _Stage 3_ - Field lists as well
-The basic fix aborts silently when the cascade is in a field list as in the issue form.
-In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
-
-In this stage it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` as the functionality is identical - even though the code is actually simpler. 
-
-# _Stage 4_ - A final refinement - half a cherry on top
-For field lists, a small tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when it first appears. 
-
-For standard views, it seems both to be logically impossible and to happen anyway - it's a mystery. 
-
 # The resolution
 
 This was coded (and can be tested) in discrete stages. 
@@ -27,6 +16,18 @@ So to start with I recycled `clearFollowingItemsetWidgets()`:
 - Detects fast external cascade members from their query strings
 - Skips over interpolated questions - including unrelated selects as in the issue form
 - Returns at non-question - assumes cascades aren't split between groups/repeats	
+
+# _Stage 3_ - Field lists as well
+The basic fix aborts silently when the cascade is in a field list as in the issue form.
+In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
+
+In this stage it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` as the functionality is identical - even though the code is actually simpler. 
+
+# _Stage 4_ - A final refinement - half a cherry on top
+For field lists, a small tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when it first appears. 
+
+For standard views, it seems both to be logically impossible and to happen anyway - it's a mystery. 
+
 -----
 A lot of stuff here, but both [the issue](https://github.com/getodk/collect/issues/4500) and my proposed resolution have turned out to be quite complex.
 

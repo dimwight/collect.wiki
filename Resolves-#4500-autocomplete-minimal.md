@@ -62,7 +62,7 @@ The total of 32 is at least doubled if allowance is to be made for testing again
 Form _[checkFastExternalCascade.xlsx](checkFastExternalCascade.xlsx)_ is derived from selectOneExternal.xlsx from _#4258_ - thanks **@mmarciniak90**. It covers
 - four cascade levels - seems the maximum in practice
 - interpolated fields before fourth levels - actually relevance selects as in the issue form
-- all the use cases listed above, arranged in a highly pragmatic order
+- all the use cases, arranged in a highly pragmatic order
 
 The workbook includes the following support sheets:
 

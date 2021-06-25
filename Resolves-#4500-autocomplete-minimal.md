@@ -1,3 +1,14 @@
+# _Stage 3_ Field lists as well
+The basic fix aborts silently when the cascade is in a field list as in the issue form.
+In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
+
+In this stage it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` as the functionality is identical - even though the code is actually simpler. 
+
+### A final refinement - half a cherry on top
+For field lists, a fairly intricate tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when it first appears. 
+
+For standard views, it seems both to be logically impossible and to happen anyway - it's a mystery. 
+
 # The resolution
 
 This was coded (and can be tested) in discrete stages. 
@@ -35,18 +46,6 @@ Desirable if less obvious behaviours also implied by the form are that
 And all this should work inside groups and especially field lists.
 
 The current behaviour may not only confuse the user, it permits saving of incoherent data.
-
-
-# Field lists as well
-The basic fix aborts silently when the cascade is in a field list as in the issue form.
-In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member, possibly as a side effect. 
-
-In the update it calls  `checkFastExternalCascadeInFieldList`, also in `SelectOneWidgetUtils` as the functionality is identical even though the code is actually simpler. 
-
-### A final refinement - half a cherry on top
-For field lists, a fairly intricate tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when it first appears. 
-
-For standard views, it seems both to be logically impossible and to happen anyway - it's a mystery. 
 
 Test forms
 The issue appears resolved as outlined above when changes are tested manually against Entrevista_Nacimientos_Etnicos_filtro+.xlsx (slightly modified with no cascade splitting between groups)

@@ -1,15 +1,12 @@
 ## The test class
-`CheckFastExternalCascadeTest` borrows extensively from `ExternalSelectsTest` and `FieldListUpdateTest`.
+`CheckFastExternalCascadeTest` borrows extensively from `ExternalSelectsTest` and `FieldListUpdateTest`. In each block it makes changes and asserts expected outcomes as set out in the Excel _asserts_ sheet. 
 
-It tests for correct behaviour of each of the possible form variants:
-- reset of cascade members after edit of first and third 
-- reset of relevant when enabled (?external field lists only)
+The `SectionVariant` type defines 
+- an `itemset` style as defined in the form type 
+- an `appearance` as defined in the form appearance 
 
-In each block it makes changes and asserts expected outcomes as set out in the Excel _asserts_ sheet. 
-The SectionVariant type definesan itemset style as defined in the form type an appearance as defined in the form appearance 
-The single test method visits all sections of the prefilled form by iterating through the variantsrunning test code parameterized to the section for each variant
-https://developer.android.com/training/testing/espresso/setup#set-up-environment
-
+The single test method visits all sections of the prefilled form, iterating through the variants 
+and running test code parameterized to the section for each variant
 
 # Testing
 The issue appears resolved as outlined above when changes are tested manually against 

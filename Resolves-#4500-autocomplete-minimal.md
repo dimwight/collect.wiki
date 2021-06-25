@@ -3,11 +3,13 @@ The issue appears resolved as outlined above when changes are tested manually ag
 the issue form (when 
 [slightly modified ](Entrevista_Nacimientos_Etnicos_filtro+.xlsx) with no cascade splitting between groups).
 
-There are a large number of use cases to be tested, representing combinations of:
+For formal testing there are a large number of use cases to be tested, representing combinations of:
 - 2 types of itemset: internal (as a baseline) and fast external
 - 4 appearances: plain, minimal, minimal autocomplete and just autocomplete (never used in practice?)
 - 4 contexts: top-level, simple group, top-level and nested field lists
+
 The total of 32 is at least doubled if allowance is to be made for testing against the resolution stages. 
+
 Form checkFastExternalCascade.xlsx is derived from selectOneExternal.xlsx from #4258 - thanks mmarciniak90
 The form includesfour cascade levels - seems the maximum in practiceinterpolated fields before fourth levels - actually relevance selects as in the issue form
 The master sheet defines four essentially identical data blocks	○ A - top level	○ B - simple group	○ C - field list 	○ D - nested field listincludes two alternative type and four appearance columns prefills defaults ready for testing of reset behaviour.

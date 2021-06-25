@@ -79,7 +79,7 @@ These are propagated in the _survey_ sheet into eight sections covering all comb
 ## Test class
 `CheckFastExternalCascadeTest` borrows extensively from `ExternalSelectsTest` and `FieldListUpdateTest`. In each block it makes changes and asserts expected outcomes as set out in the workbook _asserts_ sheet. 
 
-- The `SectionVariant` type defines an `itemset` style as defined in the form **type**, and an `appearance` as defined in the form **appearance**.  
+- The `SectionVariant` type defines an `itemset` as defined in the form **type**, and an `appearance` as defined in the form **appearance**.  
 
 - The `Block' type provides the appropriate strings for each `SectionVariant`
 

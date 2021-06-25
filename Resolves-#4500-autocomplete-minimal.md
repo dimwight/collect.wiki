@@ -5,9 +5,9 @@ Form _[checkFastExternalCascade.xlsx](checkFastExternalCascade.xlsx)_ is derived
 
 The Excel workbook includes several support sheets.
 
-- The _variants_ sheet defines section numbers in terms of the two itemset types and the the two essentially different appearances
-- The _asserts_ sheet records the expected results of testing before and after the update
-- The _master_ sheet defines four essentially identical data blocks
+- The _variants_ sheet defines section numbers in terms of the two itemset types and the two essentially different appearances.
+- The _asserts_ sheet records the expected results of testing before and after the update.
+- The _master_ sheet defines four functionally identical data blocks:
   - A - top level
   - B - simple group
   - C - field list

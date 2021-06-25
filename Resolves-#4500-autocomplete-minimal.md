@@ -1,3 +1,15 @@
+# Testing
+The issue appears resolved as outlined above when changes are tested manually against 
+the issue form (when 
+[slightly modified ](Entrevista_Nacimientos_Etnicos_filtro+.xlsx) with no cascade splitting between groups).
+
+For formal testing there are a large number of use cases to be tested, representing combinations of:
+- 2 types of itemset: internal (as a baseline) and fast external
+- 4 appearances: plain, minimal, minimal autocomplete and just autocomplete (never used in practice?)
+- 4 contexts: top-level, simple group, top-level and nested field lists
+
+The total of 32 is at least doubled if allowance is to be made for testing against the resolution stages. 
+## The test form
 Form _[checkFastExternalCascade.xlsx](checkFastExternalCascade.xlsx)_ is derived from selectOneExternal.xlsx from _#4258_ - thanks **@mmarciniak90**. It covers
 - four cascade levels - seems the maximum in practice
 - interpolated fields before fourth levels - actually relevance selects as in the issue form
@@ -15,17 +27,6 @@ The Excel workbook includes several support sheets.
 - It includes two alternative **type** and four **appearance** columns, and prefills **defaults** ready for testing of reset behaviour.
 These are propagated in the _survey_ sheet into eight sections covering all combinations of appearances and itemsets. 
 
-# Testing
-The issue appears resolved as outlined above when changes are tested manually against 
-the issue form (when 
-[slightly modified ](Entrevista_Nacimientos_Etnicos_filtro+.xlsx) with no cascade splitting between groups).
-
-For formal testing there are a large number of use cases to be tested, representing combinations of:
-- 2 types of itemset: internal (as a baseline) and fast external
-- 4 appearances: plain, minimal, minimal autocomplete and just autocomplete (never used in practice?)
-- 4 contexts: top-level, simple group, top-level and nested field lists
-
-The total of 32 is at least doubled if allowance is to be made for testing against the resolution stages. 
 
 
 Test class

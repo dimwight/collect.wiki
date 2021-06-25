@@ -5,14 +5,14 @@ This was coded (and can be tested) in discrete stages.
 ## _Stage 1_ - Preparatory fix
 `clearFollowingItemsetWidgets()` in `SelectOneWidget`
  sort of resets succeeding cascade members, but there’s no equivalent for `SelectOneMinimalWidget`. 
-So to start with I recycled `clearFollowingItemsetWidgets()` by
 
--  moving it up to `ItemsWidget`
+So to start with I recycled `clearFollowingItemsetWidgets()`:
 
--  calling it from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
+-  Moved it up to `ItemsWidget`
+-  Called it from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
 
 ## _Stage 2_ - Initial improvement
-`SelectOneWidgetUtils` now has 'checkFastExternalCascade()`, called (for now) from `clearFollowingItemsetWidgets()`
+`SelectOneWidgetUtils` now has `checkFastExternalCascade()`, called (for now) from `clearFollowingItemsetWidgets()`
 - Detects fast external cascade members from their query strings
 - Skips over interpolated questions - including unrelated selects as in the issue form
 - Returns at non-question - assumes cascades aren't split between groups/repeats	
@@ -35,6 +35,34 @@ Desirable if less obvious behaviours also implied by the form are that
 And all this should work inside groups and especially field lists.
 
 The current behaviour may not only confuse the user, it permits saving of incoherent data.
+
+
+# Field lists as well
+The basic fix aborts silently when the cascade is in a field list as in the issue form.
+In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member, possibly as a side effect. 
+
+In the update it calls  `checkFastExternalCascadeInFieldList`, also in `SelectOneWidgetUtils` as the functionality is identical even though the code is actually simpler. 
+
+### A final refinement - half a cherry on top
+For field lists, a fairly intricate tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when it first appears. 
+
+For standard views, it seems both to be logically impossible and to happen anyway - it's a mystery. 
+
+Test forms
+The issue appears resolved as outlined above when changes are tested manually against Entrevista_Nacimientos_Etnicos_filtro+.xlsx (slightly modified with no cascade splitting between groups)
+Form checkFastExternalCascade.xlsx is derived from selectOneExternal.xlsx from #4258 - thanks mmarciniak90
+The form includesfour cascade levels - seems the maximum in practiceinterpolated fields before fourth levels - actually relevance selects as in the issue form
+The master sheet defines four essentially identical data blocks	○ A - top level	○ B - simple group	○ C - field list 	○ D - nested field listincludes two alternative type and four appearance columns prefills defaults ready for testing of reset behaviour.
+The survey sheet propagates these into eight sections - combinations ofthe four appearances 	○ only three used in practice but included for completeness?internal itemsets to confirm baseline behaviour fast external itemsets as addressed in this PR
+Test class
+CheckFastExternalCascadeTest borrows extensively from ExternalSelectsTest and FieldListUpdateTest.
+Tests for correct behaviour of each of the possible form variants:Reset of cascade members after edit of first and third Reset of relevant when enabled (?external field lists only)
+Makes changes and asserts outcomes  in each block hide fourth member, change third, show fourthchange third memberchange first member
+Demonstrates skipping interpolated questions 
+The SectionVariant type definesan itemset style as defined in the form type an appearance as defined in the form appearance 
+The single test method visits all sections of the prefilled form by iterating through the variantsrunning test code parameterized to the section for each variant
+https://developer.android.com/training/testing/espresso/setup#set-up-environment
+
 
 
 

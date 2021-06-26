@@ -46,6 +46,9 @@ For field lists, a small tweak to `updateFieldListQuestions` itself resets any c
 
 For standard views, it seems both to be logically impossible and to happen anyway - it's a mystery. 
 
+I've made this a separate stage especially because it modifies existing code of some complexity. 
+I don't see any danger of regression, but maybe the most recent maintainer can consider?
+
 # Testing
 The issue appears resolved as outlined above when changes are tested manually against 
 the issue form (when 

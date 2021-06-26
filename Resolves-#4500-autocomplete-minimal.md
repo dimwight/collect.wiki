@@ -21,16 +21,16 @@ The current behaviour may not only confuse the user, it permits saving of incohe
 This was coded - and can be tested - in discrete stages. 
 
 ### _Stage 1_ - Preparatory fix
-`clearFollowingItemsetWidgets()` in `SelectOneWidget`
+`clearFollowingItemsetWidgets` in `SelectOneWidget`
  sort of resets succeeding cascade members, but there’s no equivalent in `SelectOneMinimalWidget`. 
 
-So to start with I recycled `clearFollowingItemsetWidgets()`:
+So to start with I recycled `clearFollowingItemsetWidgets`:
 
 -  Moved it up to `ItemsWidget`
 -  Called it from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
 
 ### _Stage 2_ - Initial improvement
-`SelectOneWidgetUtils` now has `checkFastExternalCascade()`, called (for now) from `clearFollowingItemsetWidgets()`
+`SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from `clearFollowingItemsetWidgets`
 - Detects fast external cascade members from their query strings
 - Skips over interpolated questions - including unrelated selects as in the issue form
 - Returns at non-question - assumes cascades aren't split between groups/repeats	

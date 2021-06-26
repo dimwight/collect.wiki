@@ -39,7 +39,7 @@ So to start with I recycled `clearFollowingItemsetWidgets()`:
 The basic fix aborts silently when the cascade is in a field list as in the issue form.
 In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
 
-In this stage it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` as the functionality is identical - even though the code is actually simpler. 
+In this stage it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` as the functionality is identical - though the code is trickier. 
 
 ### _Stage 4_ - A final refinement - half a cherry on top
 For field lists, a small tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when added to the view. 

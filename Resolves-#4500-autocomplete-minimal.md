@@ -1,11 +1,10 @@
 A lot of stuff here, but both [the issue](https://github.com/getodk/collect/issues/4500) and my proposed resolution have turned out to be quite complex.
 
 # The issue
-On the basis that the issue is completely specified in [the form](https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx) attached by **[@aurdipas](https://github.com/aurdipas)**, it has several distinct aspects.
+Whatever the merits of this PR, first of all a shout out to **[@aurdipas](https://github.com/aurdipas)** for finding a [form](https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx) that demonstrates a number of important defects in selects with fast external itemsets. 
+- Most obviously, that members of cascades using fast external itemsets often don't reset when preceding members are updated, in constrast with their behaviour with internal itemsets. 
 
-- Most obviously, that members of cascades using fast external itemsets  should reset when preceding members are updated, as do those with internal itemsets. 
-
-- This behaviour is most glaringly absent with minimal appearances - simple selects reset anyway when they can’t match an existing value in their current choices.
+- This behaviour is most glaringly apparent with minimal appearances - simple selects reset anyway when they can’t match an existing value in their current choices.
 
 Desirable if less obvious behaviours also implied by the form are that
 

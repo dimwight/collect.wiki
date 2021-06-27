@@ -91,4 +91,5 @@ These are propagated in the _survey_ sheet into eight sections covering all comb
 
 The single test method visits all sections of the prefilled form, iterating through the variants and running test code parameterized to the section for each variant. Parameterisation is controlled according to the `UpdateStage` from `SelectOneWidgetUtils` under test. 
 
-FormEntryPage
+I've made so bold as to add convenience methods to 
+`FormEntryPage` wrapping some useful formulations from `FieldListUpdateTest`. 

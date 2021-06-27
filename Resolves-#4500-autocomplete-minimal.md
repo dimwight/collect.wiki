@@ -64,7 +64,7 @@ For formal testing there are numerous use cases to be tested, representing combi
 The total of 32 is at least doubled if allowance is to be made for testing against the resolution stages. 
 
 ## Test form
-Form _[checkFastExternalCascade.xlsx](checkFastExternalCascade.xlsx)_ is derived from selectOneExternal.xlsx from _#4258_ - thanks **@mmarciniak90**. It covers
+Form _[selectOneReset.xlsx](selectOneReset.xlsx)_ is derived from selectOneExternal.xlsx from _#4258_ - thanks **@mmarciniak90**. It covers
 - four cascade levels - seems the maximum in practice
 - interpolated fields before fourth levels - actually relevance selects as in the issue form
 - all the use cases, arranged in a highly pragmatic order
@@ -82,11 +82,10 @@ The workbook includes the following support sheets:
 These are propagated in the _survey_ sheet into eight sections covering all combinations of appearances and itemsets. 
 
 ## Test class
-`CheckFastExternalCascadeTest` borrows extensively from `ExternalSelectsTest` and `FieldListUpdateTest`. In each block it makes changes and asserts expected outcomes as set out in the workbook _asserts_ sheet. 
+`SelectOneResetTest` borrows extensively from `ExternalSelectsTest` and `FieldListUpdateTest`. In each block it makes changes and asserts expected outcomes as set out in the workbook _asserts_ sheet. 
 
 - The `SectionVariant` type defines an `itemset` as defined in the form **type**, and an `appearance` as defined in the form **appearance**.  
 
 - The `Block' type provides the appropriate strings for each `SectionVariant`
 
-The single test method visits all sections of the prefilled form, iterating through the variants 
-and running test code parameterized to the section for each variant. Parameterisation is controlled according to the `UpdateStage` from `SelectOneWidgetUtils` being tested. 
+The single test method visits all sections of the prefilled form, iterating through the variants and running test code parameterized to the section for each variant. Parameterisation is controlled according to the `UpdateStage` from `SelectOneWidgetUtils` under test. 

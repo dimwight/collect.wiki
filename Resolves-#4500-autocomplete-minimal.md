@@ -65,7 +65,8 @@ For formal testing there are numerous use cases to be tested, representing combi
 The total of 32 is at least doubled if allowance is to be made for testing against the resolution stages. 
 
 ### Test form
-Form _[selectOneReset.xlsx](selectOneReset.xlsx)_ is derived from selectOneExternal.xlsx from _#4258_ - thanks **@mmarciniak90**. It covers
+Form _[selectOneReset.xlsx](selectOneReset.xlsx)_ derives from 
+_[selectOneExternal.zip]( https://github.com/getodk/collect/files/5630004/selectOneExternal.zip)_ from _#4258_ - thanks **@mmarciniak90**. It covers
 - four cascade levels - seems the maximum in practice
 - interpolated fields before fourth levels - actually relevance selects as in the issue form
 - all the use cases, arranged in a highly pragmatic order

@@ -29,7 +29,7 @@ So to start with I recycled `clearFollowingItemsetWidgets`:
 -  Moved it up to `ItemsWidget`
 -  Called it from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
 
-Also `SelectOneWidgetUtils` gets a first version of 
+Also `SelectOneWidgetUtils` gets a first version of inner `enum` `UpdateStage`.
 
 ### _Stage 2_ - Initial improvement
 `SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from `clearFollowingItemsetWidgets`

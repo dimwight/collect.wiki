@@ -1,4 +1,4 @@
-#Design notes
+# Design notes
 A lot of stuff here, but both [the issue](https://github.com/getodk/collect/issues/4500) and my proposed resolution have turned out to be quite complex.
 
 ## The issue

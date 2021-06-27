@@ -1,6 +1,7 @@
+#Design notes
 A lot of stuff here, but both [the issue](https://github.com/getodk/collect/issues/4500) and my proposed resolution have turned out to be quite complex.
 
-# The issue
+## The issue
 Whatever the merits of this PR, first of all a shout out to **[@aurdipas](https://github.com/aurdipas)** for a [form](https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx) that demonstrates so clearly the undesired behaviour of selects with fast external itemsets. 
 - Most obviously, members of cascades using fast external itemsets often don't reset when preceding members are updated, in constrast with their behaviour with internal itemsets. 
 
@@ -16,11 +17,11 @@ And all this should work inside groups and especially field lists.
 
 The current behaviour may not only confuse the user, it permits saving of incoherent data.
 
-# The update
+## The update
 
 This was coded - and can be tested - in discrete stages. 
 
-### _Stage 1_ - Preparatory fix
+#### _Stage 1_ - Preparatory fix
 `clearFollowingItemsetWidgets` in `SelectOneWidget`
  sort of resets succeeding cascade members, but there’s no equivalent in `SelectOneMinimalWidget`. 
 
@@ -31,19 +32,19 @@ So to start with I recycled `clearFollowingItemsetWidgets`:
 
 Also `SelectOneWidgetUtils` gets a first version of inner `enum` `UpdateStage`.
 
-### _Stage 2_ - Initial improvement
+#### _Stage 2_ - Initial improvement
 `SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from `clearFollowingItemsetWidgets`
 - Detects fast external cascade members from their query strings
 - Skips over interpolated questions - including unrelated selects as in the issue form
 - Returns at non-question - assumes cascades aren't split between groups/repeats	
 
-### _Stage 3_ - Field lists as well
+#### _Stage 3_ - Field lists as well
 The basic fix aborts silently when the cascade is in a field list as in the issue form.
 In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
 
 In this stage it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` as the functionality is identical - though the code is trickier. 
 
-### _Stage 4_ - A final refinement - half a cherry on top
+#### _Stage 4_ - A final refinement - half a cherry on top
 For field lists, a small tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when added to the view. 
 
 For standard views, it seems both to be logically impossible and to happen anyway - it's a mystery. 
@@ -51,7 +52,7 @@ For standard views, it seems both to be logically impossible and to happen anywa
 I've made this a separate stage especially because it modifies existing code of some complexity. 
 I don't see any danger of regression, but maybe the most recent maintainer can consider?
 
-# Testing
+## Testing
 The issue appears resolved as outlined above when changes are tested manually against 
 the issue form (when 
 [slightly modified ](Entrevista_Nacimientos_Etnicos_filtro+.xlsx) with no cascade splitting between groups).
@@ -63,7 +64,7 @@ For formal testing there are numerous use cases to be tested, representing combi
 
 The total of 32 is at least doubled if allowance is to be made for testing against the resolution stages. 
 
-## Test form
+### Test form
 Form _[selectOneReset.xlsx](selectOneReset.xlsx)_ is derived from selectOneExternal.xlsx from _#4258_ - thanks **@mmarciniak90**. It covers
 - four cascade levels - seems the maximum in practice
 - interpolated fields before fourth levels - actually relevance selects as in the issue form
@@ -81,7 +82,7 @@ The workbook includes the following support sheets:
 - It includes two alternative **type** and four **appearance** columns, and prefills **defaults** ready for testing of reset behaviour.
 These are propagated in the _survey_ sheet into eight sections covering all combinations of appearances and itemsets. 
 
-## Test class
+### Test class
 `SelectOneResetTest` borrows extensively from `ExternalSelectsTest` and `FieldListUpdateTest`. In each block it makes changes and asserts expected outcomes as set out in the workbook _asserts_ sheet. 
 
 - The `SectionVariant` type defines an `itemset` as defined in the form **type**, and an `appearance` as defined in the form **appearance**.  

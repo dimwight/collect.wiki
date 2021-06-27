@@ -85,9 +85,9 @@ These are propagated in the _survey_ sheet into eight sections covering all comb
 ### Test class
 `SelectOneResetTest` borrows extensively from `ExternalSelectsTest` and `FieldListUpdateTest`. In each block it makes changes and asserts expected outcomes as set out in the workbook _asserts_ sheet. 
 
-- The `SectionVariant` type defines an `itemset` based on the **type** of its section, and an `appearance` from the **appearance**.  
+- The `SectionVariant` `enum` defines an `itemset` based on the **type** of its section, and an `appearance` from the **appearance**.  
 
-- The `Block' type provides the appropriate strings for each `SectionVariant`
+- The `Block` `enum` provides the appropriate strings for each `SectionVariant`.
 
 The single test method visits all sections of the prefilled form, iterating through the variants and running test code parameterized to the section for each variant. Parameterisation is controlled according to the `UpdateStage` from `SelectOneWidgetUtils` under test. 
 

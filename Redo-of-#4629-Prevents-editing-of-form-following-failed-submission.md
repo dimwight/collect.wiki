@@ -1,4 +1,6 @@
-Revives #4629 for #4589
+Revives 
+[#4629]( https://github.com/getodk/collect/pull/4629)
+for #4589
 
 Includes improvements based on comments from @lognaturel.
 

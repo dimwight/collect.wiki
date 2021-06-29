@@ -36,7 +36,7 @@ Setting flag `noHttpPostResult` causes a series of calls to `Thread.sleep()`, si
 
 Server response is simulated in the override of `uploadSubmissionAndFiles` in the anonymous `StubOpenRosaServer` passed to the `TestDependencies` in the `RuleChain`.
 
-This approach necessitated constructors for `TestDependencies` that set the final `StubOpenRosaServer` member.
+This necessitated constructors for `TestDependencies` that set the final `StubOpenRosaServer` member.
 
 --------
 #### Before submitting this PR, please make sure you have:

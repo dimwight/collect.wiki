@@ -18,7 +18,7 @@ Not only may the current behaviour confuse the user, it permits saving of incohe
 
 ## The update
 
-#### _Stage 1_ - Preparatory fix
+#### _1_ - Preparatory fix
 `clearFollowingItemsetWidgets` in `SelectOneWidget`
  sort of resets succeeding cascade members, but there’s no equivalent in `SelectOneMinimalWidget`. 
 
@@ -29,24 +29,24 @@ So to start with I recycled `clearFollowingItemsetWidgets`:
 
 Also `SelectOneWidgetUtils` gets a first version of inner `enum` `UpdateStage`.
 
-#### _Stage 2_ - Initial improvement
+#### _2_ - Initial improvement
 `SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from `clearFollowingItemsetWidgets`
 - Detects fast external cascade members from their query strings
 - Skips over interpolated questions - including unrelated selects as in the issue form
 - Returns at non-question - assumes cascades aren't split between groups/repeats	
 
-#### _Stage 3_ - Field lists as well
+#### _3_ - Field lists as well
 The basic fix aborts silently when the cascade is in a field list as in the issue form.
 In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
 
 In this stage it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` as the functionality is identical - though the code is trickier. 
 
-#### _Stage 4_ - A final refinement 
+#### _4_ - Relevance reset 
 For field lists, a small tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when added to the view. 
 
 For standard views, it seems both to be logically impossible and to happen anyway - it's a mystery. 
 
-This stage adapts existing code of some complexity -  
+This adapts existing code of some complexity -  
 I don't see any danger of regression, but maybe the most recent maintainer should consider?
 
 ## Testing
@@ -86,5 +86,5 @@ These are propagated in the _survey_ sheet into eight sections covering all comb
 
 The single test method visits all sections of the prefilled form, iterating through the variants and running test code parameterized to the section for each variant.  
 
-I've also add some more convenience methods to 
-`FormEntryPage` wrapping useful formulations from `FieldListUpdateTest`. 
+The test code includes some new convenience methods added to 
+`FormEntryPage` that wrap useful formulations found in `FieldListUpdateTest`. 

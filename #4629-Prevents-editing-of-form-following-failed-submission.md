@@ -1,6 +1,6 @@
 This revived PR includes updates based on your comments
 
-#### 1.  Removed all the before bits and simplified code to match
+#### 1.  Removed all the 'before' bits and simplified code to match
 - Done as _Simplified code by removing switch between update states_
 - I'd forgotten how much of the complication was due to the switching 
 #### 2.  Restored methods of `CursorLoaderFactory` to their original order

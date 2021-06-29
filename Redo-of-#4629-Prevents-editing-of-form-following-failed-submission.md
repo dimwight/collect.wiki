@@ -13,8 +13,7 @@ Setting flag `noHttpPostResult` causes a series of calls to `Thread.sleep()`, si
 - needs manual intervention as I haven't been able to work out how to simulate clicking on a CANCEL dialog. 
 - calls the slightly tweaked `clickViewSentForm` in `MainMenuPage`.
 
-`handleFlag()` defines server responses to the states of the above-mentioned flags. 
-* Called from the override of `uploadSubmissionAndFiles()` in the anonymous `StubOpenRosaServer` passed to the `TestDependencies` in the `RuleChain`.
+Server response is simulated in the override of `uploadSubmissionAndFiles` in the anonymous `StubOpenRosaServer` passed to the `TestDependencies` in the `RuleChain`.
 This approach necessitated constructors for `TestDependencies` that set the final `StubOpenRosaServer` member.
 ****
 #### Before submitting this PR, please make sure you have:

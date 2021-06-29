@@ -1,3 +1,6 @@
-Thanks for the feedback, I have some responses as below 
+My to-do list based on your comments
 
-Could you perhaps summarise any other specific suggestions you'd like me to adopt?
+1. Remove all the before bits
+1. Investigate testing of the filter cursor:
+  - tricky and not immediately necessary?
+  - delegate to a separate issue

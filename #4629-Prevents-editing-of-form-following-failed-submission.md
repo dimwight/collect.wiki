@@ -1,6 +1,6 @@
 Revives #4629
 
-This revived PR includes updates based on comments from @lognaturel
+This revived PR includes updates based on comments from @lognaturel.
 
 #### 1.  Removed all the 'before' bits and simplified code to match
 - Done as _Simplified code by removing switch between update states_

@@ -62,7 +62,7 @@ _[selectOneExternal.zip]( https://github.com/getodk/collect/files/5630004/select
 - interpolated fields before fourth levels - actually relevance selects as in the issue form
 - all the use cases, arranged in a pragmatic order
 
-The workbook includes some supporting sheets:
+The workbook includes these supporting sheets:
 
 - The _variants_ sheet defines section numbers in terms of the two itemset types and the two essentially different appearances.
 - The _asserts_ sheet records the results of testing before and after the update.

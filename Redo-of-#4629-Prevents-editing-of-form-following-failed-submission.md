@@ -16,7 +16,6 @@ No form required.
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 https://github.com/getodk/docs/issues/1367
-****
 ## Design Notes
 #### _`CursorLoaderFactory`_
 The single-argument version of
@@ -36,7 +35,6 @@ Setting flag `noHttpPostResult` causes a series of calls to `Thread.sleep()`, si
 Server response is simulated in the override of `uploadSubmissionAndFiles` in the anonymous `StubOpenRosaServer` passed to the `TestDependencies` in the `RuleChain`.
 
 This approach necessitated constructors for `TestDependencies` that set the final `StubOpenRosaServer` member.
-****
 --------
 #### Before submitting this PR, please make sure you have:
 - [x ] run `./gradlew checkAll` and confirmed all checks still pass OR confirm CircleCI build passes and run `./gradlew connectedDebugAndroidTest` locally.

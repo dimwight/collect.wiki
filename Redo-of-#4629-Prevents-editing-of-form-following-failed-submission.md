@@ -4,15 +4,13 @@ Includes improvements based on comments from @lognaturel.
 
 # Design notes - updated
 
-### `CursorLoaderFactory`
-The single argument version of
+#### `CursorLoaderFactory`
+The single-argument version of
 `createSavedInstancesCursorLoader` adds `STATUS_SUBMISSION_FAILED` to the filter along with `STATUS_SUBMITTED`.
 
-The two argument version has not been touched as it's not obvious how to test it - maybe leave for another time?
-
-A remaining to-do is the filter cursor method, which I can't see any way to test. If it's not used in current code, maybe action is not immediately necessary - could  be delegated to a separate issue?
+The two-argument version remains unchanged as it's not obvious how to test it - maybe leave for another time?
 	
-### `FormResubmissionTest`
+#### `FormResubmissionTest`
 Closely derived from `SendFinalizedFormTest`. Simulates a connection drop-out
 with flag `noHttpPostResult` causing a series of calls to `Thread.sleep()`
 

@@ -1,10 +1,10 @@
 This revived PR includes updates based on your comments
 
-#### 1.  Remove all the before bits and simplify code to match
-- Done as 'Simplified code by removing switch between update states'
+#### 1.  Removed all the before bits and simplify code to match
+- Done as _Simplified code by removing switch between update states_
 - I'd forgotten how much of the complication was due to the switching 
-#### 2.  Put methods of `CursorLoaderFactory` back in their original order
-- Done as `Reverted/improved method order`
+#### 2.  Restored methods of `CursorLoaderFactory` to their original order
+- Done as _Reverted/improved method order_
 - I put them at the top for speed of access, forgot to put them back where I found them
 - Also reordered the first two to match the remainder
 

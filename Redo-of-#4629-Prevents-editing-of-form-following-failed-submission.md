@@ -30,7 +30,7 @@ Setting flag `noHttpPostResult` causes a series of calls to `Thread.sleep()`, si
 
 `whenFailedForm…Resubmission` simulates the server issue and the updated application behaviour. The method
 - depends on the `StubOpenRosaServer` detailed below first to set `STATUS_SUBMISSION_FAILED` and then to accept resubmission.
-- needs manual intervention as I haven't been able to work out how to simulate clicking on a CANCEL dialog. 
+- needs manual intervention as I haven't been able to work out how to simulate clicking on a _CANCEL_ dialog. 
 - calls the slightly tweaked `clickViewSentForm` in `MainMenuPage`.
 
 Server response is simulated in the override of `uploadSubmissionAndFiles` in the anonymous `StubOpenRosaServer` passed to the `TestDependencies` in the `RuleChain`.

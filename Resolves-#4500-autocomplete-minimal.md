@@ -19,7 +19,7 @@ Not only may the current behaviour confuse the user, it permits saving of incohe
 
 ## The update
 
-This was coded - and can be tested - in discrete stages. 
+This was developed in discrete stages. 
 
 #### _Stage 1_ - Preparatory fix
 `clearFollowingItemsetWidgets` in `SelectOneWidget`
@@ -44,7 +44,7 @@ In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the nex
 
 In this stage it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` as the functionality is identical - though the code is trickier. 
 
-#### _Stage 4_ - A final refinement - half a cherry on top
+#### _Stage 4_ - A final refinement 
 For field lists, a small tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when added to the view. 
 
 For standard views, it seems both to be logically impossible and to happen anyway - it's a mystery. 
@@ -53,16 +53,13 @@ I've made this a separate stage especially because it adapts existing code of so
 I don't see any danger of regression, but maybe the most recent maintainer can consider?
 
 ## Testing
-The issue appears resolved as outlined above when changes are tested manually against 
-the issue form (when 
+The issue appears resolved as outlined above when changes are tested manually against the issue form (when 
 [slightly modified ](Entrevista_Nacimientos_Etnicos_filtro+.xlsx) with no cascade splitting between groups).
 
 For formal testing there are numerous use cases to be tested, representing combinations of:
 - 2 types of itemset: internal (as a baseline) and fast external
 - 4 appearances: plain, minimal, minimal autocomplete and just autocomplete (never used in practice?)
 - 4 contexts: top-level, simple group, top-level and nested field lists
-
-The total of 32 is at least doubled if allowance is to be made for testing against the resolution stages. 
 
 ### Test form
 Form _[selectOneReset.xlsx](selectOneReset.xlsx)_ derives from 
@@ -71,7 +68,7 @@ _[selectOneExternal.zip]( https://github.com/getodk/collect/files/5630004/select
 - interpolated fields before fourth levels - actually relevance selects as in the issue form
 - all the use cases, arranged in a highly pragmatic order
 
-The workbook includes the following support sheets:
+The workbook includes the following supporting sheets:
 
 - The _variants_ sheet defines section numbers in terms of the two itemset types and the two essentially different appearances.
 - The _asserts_ sheet records the expected results of testing before and after the update.
@@ -90,7 +87,7 @@ These are propagated in the _survey_ sheet into eight sections covering all comb
 
 - The `Block` `enum` provides the appropriate strings for each `SectionVariant`.
 
-The single test method visits all sections of the prefilled form, iterating through the variants and running test code parameterized to the section for each variant. Parameterisation is controlled according to the `UpdateStage` from `SelectOneWidgetUtils` under test. 
+The single test method visits all sections of the prefilled form, iterating through the variants and running test code parameterized to the section for each variant.  
 
 I've made so bold as to add convenience methods to 
 `FormEntryPage` wrapping some useful formulations from `FieldListUpdateTest`. 

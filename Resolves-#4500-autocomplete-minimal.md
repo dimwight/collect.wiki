@@ -2,7 +2,7 @@
 A lot of stuff here, but both [the issue](https://github.com/getodk/collect/issues/4500) and my proposed resolution have turned out to be quite complex.
 
 ## The issue
-Whatever the merits of this PR, definitely a shout out to **[@aurdipas](https://github.com/aurdipas)** for a [form](https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx) that demonstrates so clearly the undesired behaviour of selects with fast external itemsets. 
+A shout out to **[@aurdipas](https://github.com/aurdipas)** for a [form](https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx) that demonstrates so clearly the undesired behaviour of selects with fast external itemsets. 
 - Most obviously, members of cascades using fast external itemsets often don't reset when preceding members are updated, in constrast to their behaviour with internal itemsets. 
 
 - This behaviour is most glaringly apparent with minimal appearances - simple selects reset anyway when they can’t match an existing value in their current choices.
@@ -10,7 +10,6 @@ Whatever the merits of this PR, definitely a shout out to **[@aurdipas](https://
 Desirable if less obvious behaviours also implied by the form are that
 
 - Members should reset even when unrelated fields are interpolated in the cascade.
-
 - Members hidden when non-relevant should be reset when made visible.
 
 And all this should work inside groups and especially field lists.
@@ -19,7 +18,7 @@ Not only may the current behaviour confuse the user, it permits saving of incohe
 
 ## The update
 
-This was developed in discrete stages. 
+This comprises several discrete stages. 
 
 #### _Stage 1_ - Preparatory fix
 `clearFollowingItemsetWidgets` in `SelectOneWidget`
@@ -49,14 +48,14 @@ For field lists, a small tweak to `updateFieldListQuestions` itself resets any c
 
 For standard views, it seems both to be logically impossible and to happen anyway - it's a mystery. 
 
-I've made this a separate stage especially because it adapts existing code of some complexity. 
-I don't see any danger of regression, but maybe the most recent maintainer can consider?
+This stage adapts existing code of some complexity -  
+I don't see any danger of regression, but maybe the most recent maintainer should consider?
 
 ## Testing
 The issue appears resolved as outlined above when changes are tested manually against the issue form (when 
 [slightly modified ](Entrevista_Nacimientos_Etnicos_filtro+.xlsx) with no cascade splitting between groups).
 
-For formal testing there are numerous use cases to be tested, representing combinations of:
+For formal testing there are numerous use cases, representing combinations of:
 - 2 types of itemset: internal (as a baseline) and fast external
 - 4 appearances: plain, minimal, minimal autocomplete and just autocomplete (never used in practice?)
 - 4 contexts: top-level, simple group, top-level and nested field lists
@@ -66,12 +65,12 @@ Form _[selectOneReset.xlsx](selectOneReset.xlsx)_ derives from
 _[selectOneExternal.zip]( https://github.com/getodk/collect/files/5630004/selectOneExternal.zip)_ from _#4258_ - thanks **@mmarciniak90**. It covers
 - four cascade levels - seems the maximum in practice
 - interpolated fields before fourth levels - actually relevance selects as in the issue form
-- all the use cases, arranged in a highly pragmatic order
+- all the use cases, arranged in a pragmatic order
 
-The workbook includes the following supporting sheets:
+The workbook includes some supporting sheets:
 
 - The _variants_ sheet defines section numbers in terms of the two itemset types and the two essentially different appearances.
-- The _asserts_ sheet records the expected results of testing before and after the update.
+- The _asserts_ sheet records the results of testing before and after the update.
 - The _master_ sheet defines four functionally identical data blocks:
   - A - top level
   - B - simple group
@@ -89,5 +88,5 @@ These are propagated in the _survey_ sheet into eight sections covering all comb
 
 The single test method visits all sections of the prefilled form, iterating through the variants and running test code parameterized to the section for each variant.  
 
-I've made so bold as to add convenience methods to 
-`FormEntryPage` wrapping some useful formulations from `FieldListUpdateTest`. 
+I've also add some more convenience methods to 
+`FormEntryPage` wrapping useful formulations from `FieldListUpdateTest`. 

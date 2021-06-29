@@ -5,7 +5,7 @@ for #4589
 Tested with new `FormResubmissionTest`.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-See **Design Notes** (updated) below.
+See _**Design Notes**_ (updated) below.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Small change to behaviour from user perspective. 

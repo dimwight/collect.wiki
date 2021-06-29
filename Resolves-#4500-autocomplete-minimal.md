@@ -1,5 +1,4 @@
-Revives [#4629]( https://github.com/getodk/collect/pull/4629)
-for #4589
+Resolves #4500
 
 #### What has been done to verify that this works as intended?
 Tested with new ` Test`.

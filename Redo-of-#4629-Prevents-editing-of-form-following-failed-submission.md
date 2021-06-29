@@ -22,7 +22,7 @@ https://github.com/getodk/docs/issues/1367
 The single-argument version of
 `createSavedInstancesCursorLoader` adds `STATUS_SUBMISSION_FAILED` to the filter along with `STATUS_SUBMITTED`.
 
-The two-argument version remains unchanged as it's not obvious how to test it - maybe leave for another time?
+The two-argument version remains unchanged as it's not obvious how to test it - maybe leave for now?
 	
 #### _`FormResubmissionTest`_
 Closely derived from `SendFinalizedFormTest`.

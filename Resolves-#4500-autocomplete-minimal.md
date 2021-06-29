@@ -2,20 +2,20 @@ Revives [#4629]( https://github.com/getodk/collect/pull/4629)
 for #4589
 
 #### What has been done to verify that this works as intended?
-Tested with new `FormResubmissionTest`.
+Tested with new ` Test`.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-See design notes (updated) below.
+See design notes below.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-Small change to behaviour from user perspective. 
+Improvement to behaviour from user perspective. 
 No obvious regression risks. 
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-No form required. 
+[selectOneReset.xlsx](selectOneReset.xlsx)
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
-https://github.com/getodk/docs/issues/1367
+No documentation changes (behaviour now as expected)
 
 #### Before submitting this PR, please make sure you have:
 - [x ] run `./gradlew checkAll` and confirmed all checks still pass OR confirm CircleCI build passes and run `./gradlew connectedDebugAndroidTest` locally.

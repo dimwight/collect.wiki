@@ -24,7 +24,7 @@ https://github.com/getodk/docs/issues/1367
 
 -----
 
-## Design w
+## Design notes
 #### _`CursorLoaderFactory`_
 The single-argument version of
 `createSavedInstancesCursorLoader` adds `STATUS_SUBMISSION_FAILED` to the filter along with `STATUS_SUBMITTED`.

@@ -18,8 +18,6 @@ Not only may the current behaviour confuse the user, it permits saving of incohe
 
 ## The update
 
-This comprises several discrete stages. 
-
 #### _Stage 1_ - Preparatory fix
 `clearFollowingItemsetWidgets` in `SelectOneWidget`
  sort of resets succeeding cascade members, but there’s no equivalent in `SelectOneMinimalWidget`. 

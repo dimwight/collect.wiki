@@ -5,6 +5,7 @@ My to-do list based on your comments
 - I'd forgotten how much of the complication was due to the switching 
 1. Put methods of `CursorLoaderFactory` back in their original order
 - I put them at the top for speed of access, forgot to put them back where I found them
+- Reordered the first two to match the remainder
 1. Investigate testing of the filter cursor
 
 - The last of these is tricky 

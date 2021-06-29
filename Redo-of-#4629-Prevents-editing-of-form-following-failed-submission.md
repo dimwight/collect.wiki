@@ -28,7 +28,7 @@ The two-argument version remains unchanged as it's not obvious how to test it - 
 Closely derived from `SendFinalizedFormTest`.
 Setting flag `noHttpPostResult` causes a series of calls to `Thread.sleep()`, simulating a connection drop-out.
 
-`whenFailedForm…Resubmission` simulates the server issue and the updated application behaviour. The method
+`whenFailedForm…Resubmission` simulates the server behaviour and the updated application response to this. The method
 - depends on the `StubOpenRosaServer` detailed below first to set `STATUS_SUBMISSION_FAILED` and then to accept resubmission.
 - needs manual intervention as I haven't been able to work out how to simulate clicking on a _CANCEL_ dialog. 
 - calls the slightly tweaked `clickViewSentForm` in `MainMenuPage`.

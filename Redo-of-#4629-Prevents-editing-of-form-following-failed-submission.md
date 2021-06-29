@@ -16,7 +16,8 @@ No form required.
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 https://github.com/getodk/docs/issues/1367
-## Design Notes
+-----
+### Design Notes
 #### _`CursorLoaderFactory`_
 The single-argument version of
 `createSavedInstancesCursorLoader` adds `STATUS_SUBMISSION_FAILED` to the filter along with `STATUS_SUBMITTED`.

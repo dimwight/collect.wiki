@@ -1,10 +1,11 @@
-Closes #4589
+Revives [#4629]( https://github.com/getodk/collect/pull/4629)
+for #4589
 
 #### What has been done to verify that this works as intended?
 Tested with new `FormResubmissionTest`.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-See **Design Details** below.
+See **Design note** (updated) below.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Small change to behaviour from user perspective. 

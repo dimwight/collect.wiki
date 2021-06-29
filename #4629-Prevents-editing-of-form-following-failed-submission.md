@@ -8,7 +8,7 @@ This revived PR includes updates based on your comments
 - I put them at the top for speed of access, forgot to put them back where I found them
 - Also reordered the first two to match the remainder
 
-The obvious to-do is the filter cursor method, which I can't see any way to test. 
+Clearly a remaining to-do is the filter cursor method, which I can't see any way to test. 
 
 If it's not used in current code, maybe action is not immediately necessary, 
 and could  be delegated to a separate issue?

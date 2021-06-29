@@ -17,11 +17,10 @@ No form required.
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 https://github.com/getodk/docs/issues/1367
 ****
-## Design Details
-Please excuse this rather elaborate account; writing it did help me refine the code significantly. 
-### `CursorLoaderFactory`
-Just one tiny mod seems to do the job: `createSavedInstancesCursorLoader()` adds `STATUS_SUBMISSION_FAILED` to the filter along with `STATUS_SUBMITTED`.
-* For demo and WIP purposes the change is switched with class variable `beforeUpdate`.
+## Design Notes
+
+#### `CursorLoaderFactory`
+`createSavedInstancesCursorLoader` adds `STATUS_SUBMISSION_FAILED` to its filter along with `STATUS_SUBMITTED`.
 	
 ### `FormResubmissionTest`
 Closely derived from `SendFinalizedFormTest`, with two flags setting the following server behaviours:  

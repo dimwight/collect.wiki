@@ -13,8 +13,8 @@ The two-argument version remains unchanged as it's not obvious how to test it - 
 #### `FormResubmissionTest`
 Closely derived from `SendFinalizedFormTest`. Simulates a connection drop-out
 with flag `noHttpPostResult` causing a series of calls to `Thread.sleep()`
+in the override of `uploadSubmissionAndFiles()` of the anonymous `StubOpenRosaServer` passed to the `TestDependencies` in the `RuleChain`.
 
-* Called from the override of `uploadSubmissionAndFiles()` in the anonymous `StubOpenRosaServer` passed to the `TestDependencies` in the `RuleChain`.
 This approach necessitated constructors for `TestDependencies` that set the final `StubOpenRosaServer` member.
 --------
 #### Before submitting this PR, please make sure you have:

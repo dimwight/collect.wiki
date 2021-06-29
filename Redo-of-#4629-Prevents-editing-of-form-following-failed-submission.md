@@ -34,17 +34,9 @@ Setting flag `noHttpPostResult` causes a series of calls to `Thread.sleep()`, si
 - calls the slightly tweaked `clickViewSentForm` in `MainMenuPage`.
 
 Server response is simulated in the override of `uploadSubmissionAndFiles` in the anonymous `StubOpenRosaServer` passed to the `TestDependencies` in the `RuleChain`.
+
 This approach necessitated constructors for `TestDependencies` that set the final `StubOpenRosaServer` member.
 ****
-#### Before submitting this PR, please make sure you have:
-- [x ] run `./gradlew checkAll` and confirmed all checks still pass OR confirm CircleCI build passes and run `./gradlew connectedDebugAndroidTest` locally.
-- [x ] verified that any code or assets from external sources are properly credited in comments and/or in the [about file](https://github.com/getodk/collect/blob/master/collect_app/src/main/assets/open_source_licenses.html).
-- [x ] verified that any new UI elements use theme colors. [UI Components Style guidelines](https://github.com/getodk/collect/blob/master/CONTRIBUTING.md#ui-components-style-guidelines)
-Revives 
-[#4629]( https://github.com/getodk/collect/pull/4629)
-for #4589
-
-
 --------
 #### Before submitting this PR, please make sure you have:
 - [x ] run `./gradlew checkAll` and confirmed all checks still pass OR confirm CircleCI build passes and run `./gradlew connectedDebugAndroidTest` locally.

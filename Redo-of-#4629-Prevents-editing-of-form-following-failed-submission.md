@@ -2,16 +2,6 @@ Revives #4629 for #4589
 
 Includes updates based on comments from @lognaturel.
 
-####  Removed all the 'before' bits and simplified code to match
-- Done as _Simplified code by removing switch between update states_
-- I'd forgotten how much of the complication was due to the switching 
-####  Restored methods of `CursorLoaderFactory` to their original order
-- Done as _Reverted/improved method order_
-- I put them at the top for ease of access, forgot to put them back where I found them
-- Also reordered the first two to match the remainder
-
-
-
 # Design notes - updated
 
 ### `CursorLoaderFactory`
@@ -25,7 +15,7 @@ with flag `noHttpPostResult` causing a series of calls to `Thread.sleep()`
 
 * Called from the override of `uploadSubmissionAndFiles()` in the anonymous `StubOpenRosaServer` passed to the `TestDependencies` in the `RuleChain`.
 This approach necessitated constructors for `TestDependencies` that set the final `StubOpenRosaServer` member.
-****
+--------
 #### Before submitting this PR, please make sure you have:
 - [x ] run `./gradlew checkAll` and confirmed all checks still pass OR confirm CircleCI build passes and run `./gradlew connectedDebugAndroidTest` locally.
 - [x ] verified that any code or assets from external sources are properly credited in comments and/or in the [about file](https://github.com/getodk/collect/blob/master/collect_app/src/main/assets/open_source_licenses.html).

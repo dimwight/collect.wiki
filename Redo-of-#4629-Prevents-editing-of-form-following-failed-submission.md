@@ -1,22 +1,17 @@
-
-
-#### `CursorLoaderFactory`
+#### _`CursorLoaderFactory`_
 The single-argument version of
 `createSavedInstancesCursorLoader` adds `STATUS_SUBMISSION_FAILED` to the filter along with `STATUS_SUBMITTED`.
 
 The two-argument version remains unchanged as it's not obvious how to test it - maybe leave for another time?
 	
-### `FormResubmissionTest`
-Closely derived from `SendFinalizedFormTest`, with two flags setting the following server behaviours:  
-* `noHttpPostResult` causes a series of calls to `Thread.sleep()` - simulating a connection drop-out.
-* `rejectResubmission` sets a limit of a single call for submissions passing the same file - simulating the response to resubmission after unintended editing.
+#### _`FormResubmissionTest`_
+Closely derived from `SendFinalizedFormTest`.
+Setting flag `noHttpPostResult` causes a series of calls to `Thread.sleep()`, simulating a connection drop-out.
 
-The pair of `whenFailedForm…Resubmission()` methods simulate/test 'before' and 'after' behaviours. Both methods
-* initialise the appropriate value of `CursorLoaderFactory.beforeUpdate`
-* depend on `handleFlag` detailed below first to set `STATUS_SUBMISSION_FAILED` and then to reject or accept resubmission.
-* need manual intervention as I haven't been able to work out how to simulate clicking on a CANCEL dialog. 
-* call the slightly tweaked `MainMenuPage.clickViewSentForm()`
-* share preliminary code defined in `createAndSubmitFormWithFailure()`
+`whenFailedForm…Resubmission` simulate/tests the updated behaviour. The method
+* depends on the `StubOpenRosaServer` detailed below first to set `STATUS_SUBMISSION_FAILED` and then to accept resubmission.
+* needs manual intervention as I haven't been able to work out how to simulate clicking on a CANCEL dialog. 
+* calls the slightly tweaked `clickViewSentForm` in `MainMenuPage`.
 
 `handleFlag()` defines server responses to the states of the above-mentioned flags. 
 * Called from the override of `uploadSubmissionAndFiles()` in the anonymous `StubOpenRosaServer` passed to the `TestDependencies` in the `RuleChain`.

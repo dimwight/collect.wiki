@@ -1,11 +1,14 @@
 Revives #4629 for #4589
 
-Includes updates based on comments from @lognaturel.
+Includes improvements based on comments from @lognaturel.
 
 # Design notes - updated
 
 ### `CursorLoaderFactory`
-`createSavedInstancesCursorLoader()` adds `STATUS_SUBMISSION_FAILED` to the filter along with `STATUS_SUBMITTED`.
+The single argument version of
+`createSavedInstancesCursorLoader` adds `STATUS_SUBMISSION_FAILED` to the filter along with `STATUS_SUBMITTED`.
+
+The two argument version has not been touched as it's not obvious how to test it - maybe leave for another time?
 
 A remaining to-do is the filter cursor method, which I can't see any way to test. If it's not used in current code, maybe action is not immediately necessary - could  be delegated to a separate issue?
 	

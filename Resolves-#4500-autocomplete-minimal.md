@@ -42,7 +42,7 @@ Not only may the current behaviour confuse the user, it permits saving of incohe
 
 ## The update
 
-#### _1_ - Preparatory - clearFollowingItemsetWidgets 
+#### _1_ ItemsWidget, SelectOneMinimalWidget
 `clearFollowingItemsetWidgets` in `SelectOneWidget`
  sort of resets succeeding cascade members, but hitherto there’s been no equivalent in `SelectOneMinimalWidget`. 
 
@@ -51,19 +51,19 @@ So to start with I recycled `clearFollowingItemsetWidgets`:
 -  Moved it up to `ItemsWidget`
 -  Called it from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
 
-#### _2_ - Initial improvement - checkFastExternalCascade
+#### _2_ SelectOneWidgetUtils, ItemsWidget
 `SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from `clearFollowingItemsetWidgets`
 - Detects fast external cascade members from their query strings
 - Skips over interpolated questions - including unrelated selects as in the issue form
 - Returns at non-question - assumes cascades aren't split between groups/repeats	
 
-#### _3_ - Field lists as well
+#### _3_ FormEntryActivity, SelectOneWidgetUtils
 The basic fix aborts silently when the cascade is in a field list as in the issue form.
 In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
 
 In this stage it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` as the functionality is identical.
 
-#### _4_ - Relevance reset 
+#### _4_ FormEntryActivity 
 For field lists, a small tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when added to the view.  
 
 This adapts existing code of some complexity - I don't see any danger of regression, but maybe the most recent maintainer should consider?

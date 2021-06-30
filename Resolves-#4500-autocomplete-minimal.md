@@ -1,7 +1,7 @@
 Resolves #4500
 
-#### What has been done to verify that this works as intended?
-Tested with new `wSelectOneResetTest`.
+#### What has been done to verify that this wors as intended?
+Tested with new `SelectOneResetTest`.
 
 #### Why is this the best possible solution? Were any other approaches considered?
 See design notes below.

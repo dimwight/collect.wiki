@@ -63,14 +63,14 @@ So to start with I recycled `clearFollowingItemsetWidgets`:
 The basic fix aborts silently when the cascade is in a field list as in the issue form.
 In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
 
-In this stage it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` as the functionality is identical.
+In this improvement it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` as the functionality is identical.
 
 #### _4_ Relevance reset 
-For field lists, a small tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when added to the view.  
+For field lists, a tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when it's added to the view.  
 
 This adapts existing code of some complexity - I don't see any danger of regression, but maybe the most recent maintainer should consider?
 
-For standard views, it ought to be logically impossible but it happens in the widget view, just not in the hierarchy.
+For standard views, it ought to be logically impossible but it happens somehow in the widget view, just not in the hierarchy.
 
 ## Testing
 The issue appears resolved as outlined above when changes are tested manually against the issue form (when 
@@ -79,7 +79,7 @@ The issue appears resolved as outlined above when changes are tested manually ag
 For formal testing there are numerous use cases, representing combinations of:
 - 2 types of itemset: internal (as a baseline) and fast external
 - 4 appearances: plain, minimal, minimal autocomplete and just autocomplete (never used in practice?)
-- 4 contexts: simple and nested group (top-level asumed to work), simple and nested field lists
+- 5 contexts: top-level; simple and nested groups; simple and nested field lists
 
 ### Test form
 Form _[selectOneReset.xlsx](selectOneReset.xlsx)_ derives from 

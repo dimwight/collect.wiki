@@ -42,7 +42,7 @@ Not only may the current behaviour confuse the user, it permits saving of incohe
 
 ## The update
 
-#### _1_ ItemsWidget, SelectOneMinimalWidget
+#### _1_ Preparatory changes
 `clearFollowingItemsetWidgets` in `SelectOneWidget`
  sort of resets succeeding cascade members, but hitherto there’s been no equivalent in `SelectOneMinimalWidget`. 
 
@@ -51,19 +51,19 @@ So to start with I recycled `clearFollowingItemsetWidgets`:
 -  Moved it up to `ItemsWidget`
 -  Called it from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
 
-#### _2_ SelectOneWidgetUtils, ItemsWidget
+#### _2_ Basic improvement
 `SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from `clearFollowingItemsetWidgets`
 - Detects fast external cascade members from their query strings
 - Skips over interpolated questions - including unrelated selects as in the issue form
 - Returns at non-question - assumes cascades aren't split between groups/repeats	
 
-#### _3_ FormEntryActivity, SelectOneWidgetUtils
+#### _3_ Field lists
 The basic fix aborts silently when the cascade is in a field list as in the issue form.
 In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
 
 In this stage it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` as the functionality is identical.
 
-#### _4_ FormEntryActivity 
+#### _4_ Relevance reset 
 For field lists, a small tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when added to the view.  
 
 This adapts existing code of some complexity - I don't see any danger of regression, but maybe the most recent maintainer should consider?
@@ -77,7 +77,7 @@ The issue appears resolved as outlined above when changes are tested manually ag
 For formal testing there are numerous use cases, representing combinations of:
 - 2 types of itemset: internal (as a baseline) and fast external
 - 4 appearances: plain, minimal, minimal autocomplete and just autocomplete (never used in practice?)
-- 4 contexts: top-level, simple group, top-level and nested field lists
+- 4 contexts: simple and nested group (top-level asumed to work), simple and nested field lists
 
 ### Test form
 Form _[selectOneReset.xlsx](selectOneReset.xlsx)_ derives from 

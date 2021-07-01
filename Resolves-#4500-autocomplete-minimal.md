@@ -93,11 +93,11 @@ The workbook includes these supporting sheets:
 - The _variants_ sheet defines section numbers in terms of the two itemset types and the two essentially different appearances.
 - The _asserts_ sheet records the results of testing before and after the update.
 - The _master_ sheet defines five functionally identical data blocks:
-  - A - top level
-  - B - simple group
-  - C - nested group
-  - D - field list
-  - E - nested field list
+  - _A_ - top level
+  - _B_ - simple group
+  - _C_ - nested group
+  - _D_ - field list
+  - _E_ - nested field list
 - It includes two alternative **type** and four **appearance** columns, and prefills **defaults** ready for testing of reset behaviour.
 These are propagated in the _survey_ sheet into eight sections covering all combinations of appearances and itemsets. 
 

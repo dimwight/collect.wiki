@@ -68,7 +68,7 @@ For field lists, a small tweak to `updateFieldListQuestions` itself resets any c
 
 This adapts existing code of some complexity - I don't see any danger of regression, but maybe the most recent maintainer should consider?
 
-For standard views, it seems both to be logically impossible and to happen anyway - it's a mystery.
+For standard views, it ought to be logically impossible but it happens in the widget view, just not in the hierarchy.
 
 ## Testing
 The issue appears resolved as outlined above when changes are tested manually against the issue form (when 

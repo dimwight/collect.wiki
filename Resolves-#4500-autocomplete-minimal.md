@@ -23,7 +23,7 @@ No documentation changes (behaviour now as expected)
 
 -----
 # Design notes
-A lot of stuff here, but both [the issue](https://github.com/getodk/collect/issues/4500) and my proposed resolution have turned out to be quite complex.
+A lot of stuff here, but both [the issue](https://github.com/getodk/collect/issues/4500) and my proposed resolution have turned out to be quite complex. I thought more than once that my reach had exceeded my grasp!
 
 ## The issue
 A shout out to **[@aurdipas](https://github.com/aurdipas)** for a [form](https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx) that demonstrates clearly the undesired behaviour of selects with fast external itemsets. 

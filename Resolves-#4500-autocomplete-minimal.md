@@ -57,7 +57,7 @@ So to start with I recycled `clearFollowingItemsetWidgets`:
 - Skips over interpolated questions - including unrelated selects as in the issue form
 - Returns at non-question - assumes cascades aren't split between groups/repeats	
 
-#### _3_ Field lists
+#### _3_ Field lists improvement
 The basic fix aborts silently when the cascade is in a field list as in the issue form.
 In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
 

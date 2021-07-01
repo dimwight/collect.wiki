@@ -1,4 +1,4 @@
-Resolves #4500
+Resolves #4500 (I think)
 
 #### What has been done to verify that this works as intended?
 Tested with new `SelectOneResetTest`.

@@ -108,7 +108,7 @@ These are propagated in the _survey_ sheet into eight sections covering all comb
 
 - The `Block` `enum` provides the appropriate strings for each `SectionVariant`.
 
-The single test method visits all sections of the prefilled form, iterating through the variants and running test code parameterized to the section for each variant.  
+The single test method iterates through the variants, thus visiting all sections of the prefilled form, and runs test code parameterized to the section for each variant.  
 
 The test code makes use of new convenience methods in
 `FormEntryPage` that wrap useful formulations found in `FieldListUpdateTest`. 

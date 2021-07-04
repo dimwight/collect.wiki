@@ -102,10 +102,9 @@ The workbook includes these supporting sheets:
   - _E_ - nested field list
 - It includes two alternative **type** and four **appearance** columns, and prefills **defaults** ready for testing of reset behaviour.
 - These are propagated in the _survey_ sheet into sections testing the various combinations of appearances and itemsets.
- 
-For this draft PR the form just tests the four core variants:
-- 0 and 1: internal itemsets with plain and minimal appearances
-- 2 and 3: fast external itemsets
+- For this draft PR the form just tests the four core variants:
+  - 0 and 1 - internal itemsets with plain and minimal appearances
+  - 2 and 3 - fast external itemsets
 
 ### Test class
 `SelectOneResetTest` borrows extensively from `ExternalSelectsTest` and `FieldListUpdateTest`. In each block it makes changes and asserts expected outcomes as set out in the workbook _asserts_ sheet. 

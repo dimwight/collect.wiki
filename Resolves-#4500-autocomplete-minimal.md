@@ -93,7 +93,7 @@ _[selectOneExternal.zip]( https://github.com/getodk/collect/files/5630004/select
 The workbook includes these supporting sheets:
 
 - The _variants_ sheet defines section numbers in terms of the two itemset types and the two essentially different appearances.
-- The _asserts_ sheet records the results of testing before and after the update.
+- The _asserts_ sheet records the expected results of testing both before and after the update.
 - The _master_ sheet defines five functionally identical data blocks:
   - _A_ - top level
   - _B_ - simple group
@@ -115,4 +115,4 @@ The single test method iterates through the variants, thus visiting all sections
 The test code makes use of new convenience methods in
 `FormEntryPage` that wrap useful formulations found in `FieldListUpdateTest`. 
 
-`SelectOneResetTest` has itself been tested manually by running against the current codebase and checking that it fails where expected. 
+`SelectOneResetTest` has itself been tested manually by running against the current codebase and checking that it fails (mostly) where expected. 

@@ -1,3 +1,5 @@
+As delicately hinted by @lognaturel, here goes...
+
 Resolves #4500 (I think)
 
 #### What has been done to verify that this works as intended?

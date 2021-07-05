@@ -121,7 +121,7 @@ The workbook includes these supporting sheets:
 
 The single test method iterates through the variants, thus visiting all sections of the prefilled form, and runs test code parameterized to the section for each variant.  
 
-The test code makes use of new convenience methods in
+The code makes use of new convenience methods in
 `FormEntryPage` that wrap useful formulations found in `FieldListUpdateTest`. 
 
 `SelectOneResetTest` can be validated by running against the current codebase and checking that it fails (mostly) where expected. 

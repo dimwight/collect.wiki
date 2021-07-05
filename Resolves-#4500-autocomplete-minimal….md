@@ -118,6 +118,6 @@ The single test method iterates through the variants, thus visiting all sections
 The test code makes use of new convenience methods in
 `FormEntryPage` that wrap useful formulations found in `FieldListUpdateTest`. 
 
-`SelectOneResetTest` can itself be tested manually by running against the current codebase and checking that it fails (mostly) where expected. 
+`SelectOneResetTest` can be validated by running against the current codebase and checking that it fails (mostly) where expected. 
 
 It's currently somewhat of a work in progress. 

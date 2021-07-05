@@ -55,7 +55,7 @@ Partly for this reason it seems important that a resolution to this issue should
 
 So to start with I recycled `clearFollowingItemsetWidgets`:
 
--  Moved it up to `ItemsWidget`
+-  Pulled it up to `ItemsWidget`
 -  Called it from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
 
 #### _2_ Basic improvement

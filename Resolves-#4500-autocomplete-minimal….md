@@ -75,7 +75,7 @@ For field lists, a tweak to `updateFieldListQuestions` itself resets any cascade
 
 This adapts existing code of some complexity - I don't see any danger of regression, but maybe the most recent maintainer should consider?
 
-For standard views, it ought to be logically impossible but it happens somehow in the widget view, just not in the hierarchy.
+For standard views, reset on relevance ought to be logically impossible but happens somehow in the widget view, though not in the hierarchy. More puzzling still, behaviour before the update was correct but isn't now. 
 
 ## Testing
 The issue appears resolved as outlined above when changes are tested manually against the issue form (when 

@@ -1,6 +1,6 @@
 As delicately suggested by @lognaturel, here goes...
 
-Resolves #4500 (I think)
+Resolves #4500 (I hope)
 
 #### What has been done to verify that this works as intended?
 Tested with new `SelectOneResetTest`.

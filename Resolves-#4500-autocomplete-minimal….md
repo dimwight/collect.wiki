@@ -45,7 +45,7 @@ And all this should work inside groups and especially field lists.
 
 Not only may the current behaviour confuse the user, it permits saving of incoherent data.
 
-Partly for this reason it seems important that a resolution to this issue should focus on resetting the answers for a complete cascade, rather than just getting widgets to reset when rendered. 
+Partly for this reason it seems important that a resolution to this issue should focus on resetting the answers for a complete cascade, rather than just ensuring that widgets reset when rendered. 
 
 ## The update
 

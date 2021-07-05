@@ -51,7 +51,7 @@ Partly for this reason it seems important that a resolution to this issue should
 
 #### _1_ Preparatory changes
 `clearFollowingItemsetWidgets` in `SelectOneWidget`
- sort of resets succeeding cascade members, but hitherto there’s been no equivalent in `SelectOneMinimalWidget`. 
+ sort of resets succeding cascade members, but hitherto there’s been no equivalent in `SelectOneMinimalWidget`. 
 
 So to start with I recycled `clearFollowingItemsetWidgets`:
 

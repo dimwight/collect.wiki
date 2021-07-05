@@ -99,7 +99,7 @@ from #4258 - thanks @mmarciniak90. It covers
 The workbook includes these supporting sheets:
 
 - The _variants_ sheet defines section numbers in terms of the two itemset types and the two essentially different appearances.
-- The _asserts_ sheet records the expected results of testing both before and after the update.
+- The _asserts_ sheet records results of manual testing both before and after the update.
 - The _master_ sheet defines five functionally identical context blocks:
   - _A_ - top level
   - _B_ - simple group

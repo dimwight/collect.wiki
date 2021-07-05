@@ -115,7 +115,7 @@ The workbook includes these supporting sheets:
 ### Test class
 `SelectOneResetTest` borrows extensively from `ExternalSelectsTest` and `FieldListUpdateTest`. In each block it makes changes and asserts expected outcomes as set out in the workbook _asserts_ sheet. 
 
-- The `SectionVariant` `enum` defines an `itemset` based on the **type** of its section, and an `appearance` from the **appearance**.  
+- The `SectionVariant` `enum` combines an `itemset` based on the **type** of its section with an `appearance` from the **appearance**.  
 
 - The `Block` `enum` provides the appropriate strings for each `SectionVariant`.
 

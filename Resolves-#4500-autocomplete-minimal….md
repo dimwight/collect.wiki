@@ -30,8 +30,7 @@ A lot of stuff here, but both [the issue](https://github.com/getodk/collect/issu
 
 ## The issue
 A shout out to @aurdipas for a 
-_[form]_
-(https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx) 
+_[form](https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx)_ 
 that demonstrates clearly the undesired behaviour of selects with fast external itemsets. 
 - Most obviously, members of cascades using fast external itemsets often don't reset when preceding members are updated, in constrast to their behaviour with internal itemsets. 
 
@@ -89,13 +88,9 @@ For formal testing there are numerous use cases, representing combinations of:
 - 5 contexts: top-level; simple and nested groups; simple and nested field lists
 
 ### Test form
-Form 
-
-_[selectOneReset.xlsx]_ 
+The _[form](selectOneReset.xlsx)_ 
 derives from 
-
 _[selectOneExternal.zip]( https://github.com/getodk/collect/files/5630004/selectOneExternal.zip)_ 
-
 from _#4258_ - thanks @mmarciniak90. It covers
 - four cascade levels - seems the maximum in practice
 - interpolated fields before fourth levels - actually relevance selects as in the issue form

@@ -88,10 +88,10 @@ For formal testing there are numerous use cases, representing combinations of:
 - 5 contexts: top-level; simple and nested groups; simple and nested field lists
 
 ### Test form
-The _[form](selectOneReset.xlsx)_ 
+The [form](selectOneReset.xlsx)
 derives from 
 _[selectOneExternal.zip]( https://github.com/getodk/collect/files/5630004/selectOneExternal.zip)_ 
-from _#4258_ - thanks @mmarciniak90. It covers
+from #4258 - thanks @mmarciniak90. It covers
 - four cascade levels - seems the maximum in practice
 - interpolated fields before fourth levels - actually relevance selects as in the issue form
 - all the use cases, arranged in a pragmatic order

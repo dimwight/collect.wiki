@@ -8,15 +8,15 @@ The test class defines nine distinct but logically related assertions, encoded a
 The essential logic of each assertion is defined by its test number
 
 A curious feature of the tests is that they're executed in reverse order of how obvious each is. 
-### 3: All reset on _state_ change
+### 3 - All reset on _state_ change
 - When _state_ is changed, are all cascade members reset, including after an interpolated field (here _show-ward_)?
   - The most obviously critical test
   - Confirms that a cascade can be reset following a change in its (non-itemset) first member
-### 2: _Ward_ reset on _city_ change
+### 2 - _Ward_ reset on _city_ change
 - When _city_ is changed, is _ward_ as remaining cascade member reset, despite following _show-ward_?
   - Less obvious but just as critical
   - Confirms that remaining cascade members can be reset following a change in a preceding (itemset) member
-### 1: Ward reset on relevance 
+### 1 - _Ward_ reset on relevance 
 - If _show-ward_ is set to hide _ward_ and _city_ changed, is _ward_ reset when unhidden?
   - The subtlest of the tests
   - If a preceding member is changed while a question is hidden, when it reappears any existing answer is almost certainly invalid

@@ -20,7 +20,7 @@ The purport of each assertion is defined by its test number.
 - If _show-ward_ is set to hide _ward_ and then _city_ changed, is _ward_ reset when unhidden?
   - The subtlest of the tests
   - If a preceding member is changed while a question is hidden, when it reappears any existing answer is almost certainly invalid
-## The block codes
+## Block codes
 Each block tests a different  widget context, the principal distinction being between
 - **A?BC** - applied to stand-alone widget sequences and their corresponding hierarchy views 
 - **DE** - applied to widgets in field lists 

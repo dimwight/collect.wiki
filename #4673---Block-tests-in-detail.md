@@ -20,8 +20,8 @@ Each block tests the update in a different context, the principal distinction be
 - **DE** assertions - applied to widgets in field lists 
 
 ### (A)BC assertions
-- Test widget states using conventional (form)_e_(ntry) assertions 
-- Where practical, apply corresponding _h_(ierarchy) assertions for each test
+- Test widget states using conventional (form)**_e_**(ntry) assertions 
+- Where practical, apply corresponding **_h_**(ierarchy) assertions for each test
 - Not practical for the hierarchy views of the top-level **A** groups
 ### DE assertions
 - Test widget states largely by navigating between widgets

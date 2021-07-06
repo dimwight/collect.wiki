@@ -11,7 +11,7 @@ The purport of each assertion is defined by its test number.
 ### 3 - All reset on _state_ change
 - When _state_ is changed, are all cascade members reset, including after an interpolated field (here _show-ward_)?
   - The most obviously critical test
-  - Confirms that a cascade can be reset following a change in its (non-itemset) first member
+  - Confirms that a complete cascade can be reset following a change in its (non-itemset) first member
 ### 2 - _Ward_ reset on _city_ change
 - When _city_ is changed, is _ward_ as remaining cascade member reset, despite following _show-ward_?
   - Less obvious but just as critical

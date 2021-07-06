@@ -16,6 +16,6 @@ The essential logic of each test is identical across sections of the form and th
   - If a preceding member is changed while a question is hidden, when it reappears any existing answer is almost certainly invalid
 ## The block perspective
 Each block tests the update in a different context, the principal distinction being between
-- (A)BC asserts - applied to stand-alone widget sequences and their corresponding hierarchy views 
-- DE asserts - applied to widgets in field lists 
+- **(A)BC** asserts - applied to stand-alone widget sequences and their corresponding hierarchy views 
+- **DE** asserts - applied to widgets in field lists 
 

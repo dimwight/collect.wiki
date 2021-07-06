@@ -1,2 +1,2 @@
 # Overview
-The strange feature of the tests is that they're carried out in reverse order of obviousness. 
+A strange feature of the tests is that they're executed in reverse order of how obvious each is: here they are discussed in a more natural way.

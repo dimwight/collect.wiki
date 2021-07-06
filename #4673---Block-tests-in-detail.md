@@ -16,7 +16,7 @@ The purport of each assertion is defined by its test number.
 - When _city_ is changed, is _ward_ as remaining cascade member reset, despite following _show-ward_?
   - Less obvious but just as critical
   - Confirms that remaining cascade members can be reset following a change in a preceding (itemset) member
-### 1 - _Ward_ reset on relevance 
+### 1 - _Ward_ reset on unhide 
 - If _show-ward_ is set to hide _ward_ and then _city_ changed, is _ward_ reset when unhidden?
   - The subtlest of the tests
   - If a preceding member is changed while a question is hidden, when it reappears any existing answer is almost certainly invalid

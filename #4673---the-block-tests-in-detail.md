@@ -24,3 +24,5 @@ Each block tests the update in a different context, the principal distinction be
 - Where practical, apply corresponding assertions to the hierarchy view for each test
 - Not practical for the hierarchy views of the top-level **A** groups
 ### DE assertions
+- Test widget states largely by navigating between widgets
+- Don't need to test the hierarchy view since all resets are immediately visible.

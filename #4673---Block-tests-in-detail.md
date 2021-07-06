@@ -26,7 +26,7 @@ Each block tests a different  widget context, the principal distinction being be
 - **DE** - applied to widgets in field lists 
 
 ### A?BC assertions
-- Test widget states using conventional (form)**_e_**(ntry) assertions 
+- Test widget sequences using conventional (form)**_e_**(ntry) assertions 
 - Where practical, apply corresponding **_h_**(ierarchy) assertions 
 - Not practical for the hierarchy views of the top-level **A** groups
 ### DE assertions

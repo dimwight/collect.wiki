@@ -5,6 +5,6 @@ When the _state_ answer is changed, are all cascade members reset, including aft
 ### Test 2: _Ward_ reset on _city_ change
 When the _city_ answer is changed, is the _ward_ as remaining cascade member reset, despite following the _show-ward_ switch?
 ### Test 1: Ward reset on relevance 
-If the _show-ward_ switch is set to hide the _ward_ and the _city_ changed, when the _ward_ is unhidden has it been reset?
+If the _show-ward_ switch is set to hide the _ward_ and the _city_ changed, is the _ward_ reset when unhidden?
 
 

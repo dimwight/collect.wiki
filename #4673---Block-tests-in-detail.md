@@ -1,8 +1,8 @@
 # Test logic
 The test class defines nine distinct but logically related assertions, encoded as 
 (?ABC(e|h))|(DE)(1|2|3) where
-- _**123**_ is the general test number (would come first if syntax permitted)
-- (_**A**_)_**BC**_ tests a sequence of widgets in the (form)**_e_**(ntry) or **_h_**(ierarchy) views
+- _**1|2|3**_ is the general test number (would come first if syntax permitted)
+- _**?ABC**_ tests a sequence of widgets in the (form)**_e_**(ntry) or **_h_**(ierarchy) views
 - _**DE**_ tests widgets in a field list
 ## Test numbers
 The essential logic of each assertion is defined by its test number

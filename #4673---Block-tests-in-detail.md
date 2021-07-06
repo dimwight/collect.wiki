@@ -5,7 +5,7 @@ The test class defines nine distinct but logically related assertions, encoded a
 - _**A?BC**_ tests a sequence of widgets in the (form)**_e_**(ntry) or **_h_**(ierarchy) views
 - _**DE**_ tests widgets in a field list
 ## Test numbers
-The essential logic of each assertion is defined by its test number
+The purport of each assertion is defined by its test number
 
 A curious feature of the tests is that they're executed in reverse order of how obvious each is. 
 ### 3 - All reset on _state_ change

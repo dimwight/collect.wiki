@@ -1,6 +1,12 @@
-## Overview
-A curious feature of the tests is that they're executed in reverse order of how obvious each is. Here they are discussed in a more natural way.
+# Test logic
+The test class defines nine distinct but logically related assertions, encoded as 
+(?ABC(e|h))|(DE)(1|2|3) where
+- 123 is the general test number (would come first if syntax permitted)
+- ABC tests a sequence of widgets
+- DE tests widgets in a field list
 ## The form perspective
+A curious feature of the tests is that they're executed in reverse order of how obvious each is. Here they are discussed in a more natural way.
+
 The essential logic of each test is identical across sections of the form and the blocks within each section.
 ### Test 3: All reset on _state_ change
 - When _state_ is changed, are all cascade members reset, including after an interpolated field (here _show-ward_)?

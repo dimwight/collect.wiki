@@ -4,7 +4,7 @@ A curious feature of the tests is that they're executed in reverse order of how 
 The essential logic of each test is identical across sections of the form and the blocks within each section.
 ### Test 3: All reset on _state_ change
 - When _state_ is changed, are all cascade members reset, including after an interpolated field (here _show-ward_)?
-  - The most obviously critical 
+  - The most obviously critical test
   - Confirms that a cascade can be checked from its (non-itemset) first member
 ### Test 2: _Ward_ reset on _city_ change
 - When _city_ is changed, is _ward_ as remaining cascade member reset, despite following _show-ward_?

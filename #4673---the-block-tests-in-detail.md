@@ -14,5 +14,8 @@ The essential logic of each test is identical across sections of the form and th
 - If _show-ward_ is set to hide _ward_ and _city_ changed, is _ward_ reset when unhidden?
   - The subtlest of the three
   - If a preceding member is changed while a question is hidden, when it reappears any existing answer is almost certainly invalid
+## The block perspective
+Each block tests the update in a different context, the principal distinction being between
+- (A)BC asserts - applied to stand-alone widgets sequences and their corresponding hierarchy views 
 
 

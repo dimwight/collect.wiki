@@ -14,7 +14,7 @@ No obvious regression risks.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
 
-_[selectOneReset.xls]()_
+_[selectOneReset.zip](https://github.com/getodk/collect/files/6767992/selectOneReset.zip)_
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 No documentation changes (behaviour now as expected)
@@ -29,9 +29,7 @@ No documentation changes (behaviour now as expected)
 A lot of stuff here, but both [the issue](https://github.com/getodk/collect/issues/4500) and my proposed resolution have turned out to be quite complex. I thought more than once that my reach had exceeded my grasp!
 
 ## The issue
-A shout out to @aurdipas for a 
-[form](https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx)
-that demonstrates clearly the undesired behaviour of selects with fast external itemsets. 
+A shout out to @aurdipas for a [form](https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx) that demonstrates clearly the undesired behaviour of selects with fast external itemsets. 
 - Most obviously, members of cascades using fast external itemsets often don't reset when preceding members are updated, in constrast to their behaviour with internal itemsets. 
 
 - This behaviour is most glaringly apparent with minimal appearances - plain selects reset anyway when they can’t match an existing value in their current choices.
@@ -54,7 +52,6 @@ Partly for this reason it seems important that a resolution to this issue should
  sort of resets succeding cascade members, but hitherto there’s been no equivalent in `SelectOneMinimalWidget`. 
 
 So to start with I recycled `clearFollowingItemsetWidgets`:
-
 -  Pulled it up to `ItemsWidget`
 -  Called it from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
 
@@ -78,10 +75,7 @@ This adapts existing code of some complexity - I don't see any danger of regress
 For standard views, reset on relevance ought to be logically impossible but happens somehow in the widget view, though not in the hierarchy. More puzzling still, behaviour before the update was correct but isn't now. 
 
 ## Testing
-The issue appears resolved as outlined above when changes are tested manually against the issue form (when 
-[slightly modified ](Entrevista_Nacimientos_Etnicos_filtro+.zip) 
-with no cascade splitting between groups).
-
+The issue appears resolved as outlined above when changes are tested manually against the issue form (when [slightly modified ](https://github.com/getodk/collect/files/6768015/Entrevista_Nacimientos_Etnicos_filtro%2B.zip) with no cascade splitting between groups).
 For formal testing there are numerous use cases, representing combinations of:
 - 2 types of itemset: internal (as a baseline) and fast external
 - 4 appearances: plain, minimal, minimal autocomplete and just autocomplete (never used in practice?)

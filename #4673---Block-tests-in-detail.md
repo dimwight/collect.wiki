@@ -1,6 +1,6 @@
 # Test logic
 The test class defines nine distinct but logically related assertions, encoded as 
-(A?BC(e|h))|(DE)(1|2|3) where
+(A?BC)|(DE)(1|2|3)(e|h)? where
 - _**1|2|3**_ is the general test number (would come first if syntax permitted)
 - _**A?BC**_ tests a sequence of widgets in the (form)**_e_**(ntry) or **_h_**(ierarchy) views
 - _**DE**_ tests widgets in a field list

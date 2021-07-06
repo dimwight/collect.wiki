@@ -47,7 +47,7 @@ Partly for this reason it seems important that a resolution to this issue should
 
 ## The update
 
-#### _1_ Preparatory changes
+#### _1_  Preparatory changes
 `clearFollowingItemsetWidgets` in `SelectOneWidget`
  sort of resets succeding cascade members, but hitherto there’s been no equivalent in `SelectOneMinimalWidget`. 
 
@@ -55,19 +55,19 @@ So to start with I recycled `clearFollowingItemsetWidgets`:
 -  Pulled it up to `ItemsWidget`
 -  Called it from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
 
-#### _2_ Basic improvement
+#### _2_  Basic improvement
 `SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from `clearFollowingItemsetWidgets`
 - Detects fast external cascade members from their query strings
 - Skips over interpolated questions - including unrelated selects as in the issue form
 - Returns at non-question - assumes cascades aren't split between groups/repeats	
 
-#### _3_ Field lists improvement
+#### _3_  Field lists improvement
 The basic fix aborts silently when the cascade is in a field list as in the issue form.
 In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
 
 In this improvement it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` as the functionality is identical.
 
-#### _4_ Relevance reset 
+#### _4_  Relevance reset 
 For field lists, a tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when it's added to the view.  
 
 This adapts existing code of some complexity - I don't see any danger of regression, but maybe the most recent maintainer should consider?
@@ -76,16 +76,14 @@ For standard views, reset on relevance ought to be logically impossible but happ
 
 ## Testing
 The issue appears resolved as outlined above when changes are tested manually against the issue form (when [slightly modified ](https://github.com/getodk/collect/files/6768015/Entrevista_Nacimientos_Etnicos_filtro%2B.zip) with no cascade splitting between groups).
+
 For formal testing there are numerous use cases, representing combinations of:
 - 2 types of itemset: internal (as a baseline) and fast external
 - 4 appearances: plain, minimal, minimal autocomplete and just autocomplete (never used in practice?)
 - 5 contexts: top-level; simple and nested groups; simple and nested field lists
 
 ### Test form
-The [form](selectOneReset.xlsx)
-derives from 
-_[selectOneExternal.zip]( https://github.com/getodk/collect/files/5630004/selectOneExternal.zip)_ 
-from #4258 - thanks @mmarciniak90. It covers
+The [form](https://github.com/getodk/collect/files/6767992/selectOneReset.zip) derives from _[selectOneExternal.zip]( https://github.com/getodk/collect/files/5630004/selectOneExternal.zip)_ from #4258 - thanks @mmarciniak90. It covers
 - four cascade levels - seems the maximum in practice
 - interpolated fields before fourth levels - actually relevance selects as in the issue form
 - all the use cases, arranged in a pragmatic order

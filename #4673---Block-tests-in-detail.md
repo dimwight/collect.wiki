@@ -22,7 +22,7 @@ The purport of each assertion is defined by its test number.
   - If a preceding member is changed while a question is hidden, when the question is unhidden any existing answer is almost certainly invalid
 ## Block codes
 Each block tests a different  widget context, the principal distinction being between
-- **A?BC** - applied to stand-alone widget sequences and their corresponding hierarchy views 
+- **A?BC** - applied to widget sequences and their corresponding hierarchy views 
 - **DE** - applied to widgets in field lists 
 
 ### A?BC assertions

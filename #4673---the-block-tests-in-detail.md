@@ -10,5 +10,7 @@ A strange feature of the tests is that they're executed in reverse order of how 
   - Confirms that remaining cascade members can be checked from a preceding itemset member
 ### Test 1: Ward reset on relevance 
 - If _show-ward_ is set to hide _ward_ and _city_ changed, is _ward_ reset when unhidden?
+  - The subtlest of the three
+  - If a preceding member is changed while a question is hidden, when it reappears any existing answer is almost certainly invalid
 
 

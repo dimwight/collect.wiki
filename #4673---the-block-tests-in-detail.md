@@ -1,5 +1,6 @@
 ## Overview
-A strange feature of the tests is that they're executed in reverse order of how obvious each is. Here they are discussed in a more natural way.
+A curious feature of the tests is that they're executed in reverse order of how obvious each is. Here they are discussed in a more natural way.
+## The global view
 ### Test 3: All reset on _state_ change
 - When _state_ is changed, are all cascade members reset, including after an interpolated field (here _show-ward_)?
   - The most obviously critical 

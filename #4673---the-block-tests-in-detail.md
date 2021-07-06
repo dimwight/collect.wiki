@@ -1,6 +1,6 @@
 ## Overview
 A curious feature of the tests is that they're executed in reverse order of how obvious each is. Here they are discussed in a more natural way.
-## The global view
+## The form perspective
 The essential logic of each test is identical across sections of the form and the blocks within each section.
 ### Test 3: All reset on _state_ change
 - When _state_ is changed, are all cascade members reset, including after an interpolated field (here _show-ward_)?

@@ -19,8 +19,8 @@ Each block tests the update in a different context, the principal distinction be
 - **(A)BC** assertions - applied to stand-alone widget sequences and their corresponding hierarchy views 
 - **DE** assertions - applied to widgets in field lists 
 
-### (A)BC asserts
+### (A)BC assertions
 - Test widget states using conventional assertions
 - Where practical, apply corresponding assertions to the hierarchy view for each test
 - Not practical for the hierarchy views of the top-level **A** groups
-### DE asserts
+### DE assertions

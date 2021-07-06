@@ -7,7 +7,7 @@ Anyone who feels this PR is scantily documented should be delighted at the follo
 - _**DE**_ tests widgets in a field list
 ## Test numbers
 The purport of each assertion is defined by its test number.
-- A curious feature of the tests is that they're executed in reverse order of how obvious each is. 
+- A quirk of the tests is that they're executed in reverse order of how obvious each is. 
 ### 3 - All reset on _state_ change
 - When _state_ is changed, are all cascade members reset, including after an interpolated field (here _show-ward_)?
   - The most obviously critical test

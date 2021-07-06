@@ -2,7 +2,7 @@ Anyone who feels this PR is scantily documented will be glad of the following ex
 
 ## The encoding 
 `SelectOneResetTest` defines nine distinct but logically related tests, encoded as _**((A?BC)|(DE))(1|2|3)(e|h)?**_ where
-- _**1|2|3**_ is the general test number (would come first if syntax permitted)
+- _**1|2|3**_ is the general test number (would come first if C syntax permitted)
 - _**A?BC**_ tests a sequence of widgets in the (form)**_e_**(ntry) or **_h_**(ierarchy) views
 - _**DE**_ tests widgets in a field list
 ## Test numbers

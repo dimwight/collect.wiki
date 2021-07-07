@@ -7,7 +7,7 @@ Anyone who feels this PR is scantily documented will be glad of the following ex
 - _**A?BC**_ tests a sequence of widgets in the (form)**_e_**(ntry) or **_h_**(ierarchy) views 
   - ie in blocks A to C of each section of the test form
 - _**DE**_ tests widgets in a field list
-  - for blocks D and E
+  - in blocks D and E
 ## Test numbers
 The purport of each assertion is defined by its test number.
 - A quirk of the tests is that they're executed in reverse order of how obvious each is. 

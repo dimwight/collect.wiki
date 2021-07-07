@@ -2,7 +2,7 @@ Anyone who feels this PR is scantily documented will be glad of the following ex
 ## The encoding 
 `SelectOneResetTest` implicitly defines nine distinct but logically related tests.
 
-(See also the _asserts_ sheet of the form in
+(See also the _asserts_ support sheet of the form in
 _[selectOneReset.zip](https://github.com/getodk/collect/files/6767992/selectOneReset.zip)_)
 
 These are flagged in `//` comments by IDs encoded as _**((A?BC)|(DE))(1|2|3)(e|h)?**_ where

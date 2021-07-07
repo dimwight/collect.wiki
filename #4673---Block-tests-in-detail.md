@@ -17,7 +17,7 @@ A quirk of the tests is that they're executed in reverse order of how obvious ea
 ### 3 - All reset on _state_ change
 - When _state_ is changed, are all cascade members reset, including after an interpolated field (here _show-ward_)?
   - Confirms that a complete cascade can be reset following a change in its (non-itemset) first member
-  - The most obviously critical test
+  - The most obvious check
 ### 2 - _Ward_ reset on _city_ change
 - When _city_ is changed, is _ward_ as remaining cascade member reset, despite following _show-ward_?
   - Confirms that remaining cascade members can be reset following a change in a preceding (itemset) member

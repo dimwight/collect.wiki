@@ -11,7 +11,7 @@ Anyone who feels this PR is scantily documented will be glad of the following ex
 ## Test numbers
 The purport of each test is defined by its number.
 
-A quirk of the tests is that they're executed in reverse order of how obvious each is, so here described in their logical order. 
+A quirk of the tests is that they're executed in reverse order of how obvious each is, so here described in their natural order. 
 ### 3 - All reset on _state_ change
 - When _state_ is changed, are all cascade members reset, including after an interpolated field (here _show-ward_)?
   - Confirms that a complete cascade can be reset following a change in its (non-itemset) first member

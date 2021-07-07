@@ -3,10 +3,8 @@ Anyone who feels this PR is scantily documented will be glad of the following ex
 ## The encoding 
 `SelectOneResetTest` implicitly defines nine distinct but logically related tests.
 
-These are flagged in `//` comments by 
-s
- encoded as _**((A?BC)|(DE))(1|2|3)(e|h)?**_ where
-- _**1|2|3**_ is the general test number 
+These are flagged in `//` comments by IDs encoded as _**((A?BC)|(DE))(1|2|3)(e|h)?**_ where
+- _**1|2|3**_ is a logical test number 
   - would come first if C syntax permitted, which matters because during development the IDs were `enum`s
 - _**A?BC**_ tests a sequence of widgets in the (form)**_e_**(ntry) or **_h_**(ierarchy) views 
   - ie in blocks A to C of each section of the test form

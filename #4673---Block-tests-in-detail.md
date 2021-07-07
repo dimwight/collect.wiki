@@ -24,7 +24,7 @@ A quirk of the tests is that they're executed in reverse order of how obvious ea
   - Less obvious than _**3**_ but just as critical
 ### 1 - _Ward_ reset on unhide 
 - If _show-ward_ is set to hide _ward_ and then _city_ changed, is _ward_ reset when unhidden?
-  - If a preceding member is changed while a question is hidden, when the question is unhidden any existing answer is almost certainly invalid
+  - If a preceding member is changed while a question is hidden, then when the question is unhidden any existing answer will almost certainly have become invalid
   - The subtlest of the tests but addresses what looks like a frequently-occurring issue
 ## Block codes
 Each block tests a different  widget context, the principal distinction being between

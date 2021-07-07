@@ -16,11 +16,11 @@ The purport of each test is defined by its number.
 A quirk of the tests is that they're executed in reverse order of how obvious each is, so here described in their natural order. 
 ### 3 - All reset on _state_ change
 - When _state_ is changed, are all cascade members reset, including after an interpolated field (here _show-ward_)?
-  - Confirms that a complete cascade can be reset following change in its (non-itemset) first member
+  - Confirms that a complete cascade will be reset following change in its (non-itemset) first member
   - The most obvious check
 ### 2 - _Ward_ reset on _city_ change
 - When _city_ is changed, is _ward_ as remaining cascade member reset, despite following _show-ward_?
-  - Confirms that remaining cascade members can be reset following change in a preceding (itemset) member
+  - Confirms that remaining cascade members will be reset following change in a preceding (itemset) member
   - Less obvious than _**3**_ but just as critical
 ### 1 - _Ward_ reset on unhide 
 - If _show-ward_ is set to hide _ward_ and then _city_ changed, is _ward_ reset when unhidden?

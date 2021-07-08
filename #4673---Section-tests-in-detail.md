@@ -1,6 +1,6 @@
 Anyone who feels this PR is scantily documented will welcome the explanation now added above of the cryptic test IDs scattered across `SelectOneResetTest`.
 ## Section tests
-For each section of the form in _[selectOneReset.zip](https://github.com/getodk/collect/files/6767992/selectOneReset.zip)_), `SelectOneResetTest` performs nine distinct but logically related tests. 
+For each section of the form in _[selectOneReset.zip](https://github.com/getodk/collect/files/6767992/selectOneReset.zip)_, `SelectOneResetTest` performs nine distinct but logically related tests. 
 
 Each test is flagged in the code of `SelectOneResetTest` with an ID in a `//` comment. 
 

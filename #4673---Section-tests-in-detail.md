@@ -1,6 +1,6 @@
 Anyone who feels this PR is scantily documented will welcome the explanation now added above of the cryptic test IDs scattered across `SelectOneResetTest`.
-## Block tests
-For each block of the form, `SelectOneResetTest` runs nine distinct but logically related tests, which are fully detailed in the _asserts_ support sheet of the form in _[selectOneReset.zip](https://github.com/getodk/collect/files/6767992/selectOneReset.zip)_)
+## Section tests
+In each section of the form `SelectOneResetTest` runs nine distinct but logically related tests, which are fully detailed in the _asserts_ support sheet of the form in _[selectOneReset.zip](https://github.com/getodk/collect/files/6767992/selectOneReset.zip)_)
 ### Encoding 
 The tests are flagged in `//` comments by IDs encoded as _**((A?BC)|(DE))(1|2|3)(e|h)?**_ where
 - _**1|2|3**_ is a logical test number 

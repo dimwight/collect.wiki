@@ -2,7 +2,7 @@ Anyone who feels this PR is scantily documented will welcome the explanation now
 ## Section tests
 For each section of the [test form](https://github.com/getodk/collect/files/6767992/selectOneReset.zip), `SelectOneResetTest` performs nine distinct but logically related tests. 
 
-Each test is flagged in the code of `SelectOneResetTest` by an ID in a `//` comment. 
+Each test is flagged in the code by an ID in a `//` comment. 
 
 Expected results tests are given in the _asserts_ support sheet of the form source.
 ### Encoding of IDs

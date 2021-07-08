@@ -8,7 +8,7 @@ Expected results of the tests are given in the _asserts_ support sheet of the fo
 ### Encoding of IDs
 IDs are encoded as _**((A?BC)|(DE))(1|2|3)(e|h)?**_ where
 - _**1|2|3**_ is a logical test number 
-  - would come first if C syntax permitted, which matters because during development the IDs were `enums`
+  - would come first if C syntax permitted (during development the IDs were `enums`)
 - _**A?BC**_ tests a sequence of widgets in the (form)**_e_**(ntry) or **_h_**(ierarchy) views 
   - ie in blocks A to C of each section of the test form
 - _**DE**_ tests widgets in a field list

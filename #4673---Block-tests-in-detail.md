@@ -12,7 +12,7 @@ The tests are flagged in `//` comments by IDs encoded as _**((A?BC)|(DE))(1|2|3)
 ## Test numbers
 The purport of each test is defined by its number.
 
-A quirk of the tests is that they're executed in reverse order of how obvious each is, so here described in their natural order. 
+A quirk of the tests is that they're executed in reverse order of how obvious they are, so here described in their natural order. 
 ### _**3**_ - All reset on _state_ change
 - When _state_ is changed, are all cascade members reset, including after an interpolated field (here _show-ward_)?
   - Confirms that a complete cascade will be reset following change in its (non-itemset) first member

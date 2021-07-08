@@ -1,5 +1,6 @@
+## Block tests
 Anyone who feels this PR is scantily documented will be glad of the following explanation of the cryptic test IDs scattered across `SelectOneResetTest`.
-## Overview 
+### Overview 
 For each block of the form`SelectOneResetTest` runs nine distinct but logically related tests, which are fully detailed in the _asserts_ support sheet of the form in _[selectOneReset.zip](https://github.com/getodk/collect/files/6767992/selectOneReset.zip)_)
 
 The tests are flagged in `//` comments by IDs encoded as _**((A?BC)|(DE))(1|2|3)(e|h)?**_ where
@@ -9,31 +10,31 @@ The tests are flagged in `//` comments by IDs encoded as _**((A?BC)|(DE))(1|2|3)
   - ie in blocks A to C of each section of the test form
 - _**DE**_ tests widgets in a field list
   - in blocks D and E
-## Test numbers
+### Test numbers
 The purport of each test is defined by its number.
 
 A quirk of the tests is that they're executed in reverse order of how obvious they are, so here described in their natural order. 
-### _**3**_ - All reset on _state_ change
+#### _**3**_ - All reset on _state_ change
 - When _state_ is changed, are all cascade members reset, including after an interpolated field (here _show-ward_)?
   - Confirms that a complete cascade will be reset following change in its (non-itemset) first member
   - The most obvious check
-### _**2**_ - _Ward_ reset on _city_ change
+#### _**2**_ - _Ward_ reset on _city_ change
 - When _city_ is changed, is _ward_ as remaining cascade member reset, despite following _show-ward_?
   - Confirms that remaining cascade members will be reset following change in a preceding (itemset) member
   - Less obvious than _**3**_ but just as critical
-### _**1**_ - _Ward_ reset on unhide 
+#### _**1**_ - _Ward_ reset on unhide 
 - If _show-ward_ is set to hide _ward_ and then _city_ changed, is _ward_ reset when unhidden?
   - If a preceding member is changed while a question is hidden, then when the question is unhidden any existing answer will almost certainly be invalid
   - The subtlest of the tests but addresses what looks like a frequently-occurring issue
-## Block codes
+### Block codes
 Each block tests a different  widget context, the principal distinction being between
 - **A?BC** - applied to widget sequences and their corresponding hierarchy views 
 - **DE** - applied to widgets in field lists 
 
-### _**A?BC**_ assertions
+#### _**A?BC**_ assertions
 - Test widget sequences using conventional (form)**_e_**(ntry) assertions 
 - Where practical, apply corresponding **_h_**(ierarchy) assertions 
 - Not practical for the hierarchy views of the top-level **_A_** groups
-### _DE_ assertions
+#### _DE_ assertions
 - Test widget states largely by navigating between widgets
 - Don't need to test the hierarchy view since all resets are immediately visible.

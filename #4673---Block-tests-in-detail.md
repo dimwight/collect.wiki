@@ -31,10 +31,10 @@ Each block tests a different  widget context, the principal distinction being be
 - **A?BC** - applied to widget sequences and their corresponding hierarchy views 
 - **DE** - applied to widgets in field lists 
 
-### A?BC assertions
+### _**A?BC**_ assertions
 - Test widget sequences using conventional (form)**_e_**(ntry) assertions 
 - Where practical, apply corresponding **_h_**(ierarchy) assertions 
-- Not practical for the hierarchy views of the top-level **A** groups
-### DE assertions
+- Not practical for the hierarchy views of the top-level **_A_** groups
+### _DE_ assertions
 - Test widget states largely by navigating between widgets
 - Don't need to test the hierarchy view since all resets are immediately visible.

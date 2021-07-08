@@ -1,5 +1,5 @@
 Anyone who feels this PR is scantily documented will be glad of the following explanation of the cryptic test IDs scattered across `SelectOneResetTest`.
-## The encoding 
+## Overview 
 `SelectOneResetTest` implicitly defines nine distinct but logically related tests, which are explicitly detailed in the _asserts_ support sheet of the form in
 _[selectOneReset.zip](https://github.com/getodk/collect/files/6767992/selectOneReset.zip)_)
 

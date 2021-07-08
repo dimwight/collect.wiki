@@ -3,7 +3,7 @@ Anyone who feels this PR is scantily documented will be glad of the following ex
 `SelectOneResetTest` implicitly defines nine distinct but logically related tests, which are explicitly detailed in the _asserts_ support sheet of the form in
 _[selectOneReset.zip](https://github.com/getodk/collect/files/6767992/selectOneReset.zip)_)
 
-These are flagged in `//` comments by IDs encoded as _**((A?BC)|(DE))(1|2|3)(e|h)?**_ where
+The tests are flagged in `//` comments by IDs encoded as _**((A?BC)|(DE))(1|2|3)(e|h)?**_ where
 - _**1|2|3**_ is a logical test number 
   - would come first if C syntax permitted, which matters because during development the IDs were `enums`
 - _**A?BC**_ tests a sequence of widgets in the (form)**_e_**(ntry) or **_h_**(ierarchy) views 

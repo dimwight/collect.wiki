@@ -35,5 +35,5 @@ Each block tests a different  widget context, the principal distinction being be
 - Where practical, apply corresponding **_h_**(ierarchy) assertions 
 - Not practical for the hierarchy views of the top-level **_A_** groups
 #### _DE_ assertions
-- Test widget states largely by navigating between widgets
+- Mostly test by navigating the expected states of widgets in the view
 - Don't need to test the hierarchy view since all resets are immediately visible.

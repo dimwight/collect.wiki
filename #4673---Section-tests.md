@@ -4,7 +4,7 @@ For each variant section of the [test form](https://github.com/getodk/collect/fi
 
 Each test is flagged in the code by an ID in a `//` comment. 
 
-Expected results of the tests are given in the _asserts_ support sheet of the form source.
+Expected results of the tests are given in the _asserts_ support sheet of the source form.
 ### Encoding of IDs
 IDs are encoded as _**((A?BC)|(DE))(1|2|3)(e|h)?**_ where
 - _**1|2|3**_ is a logical test number 

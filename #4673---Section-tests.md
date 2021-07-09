@@ -36,9 +36,9 @@ Each block tests a different  widget context, the principal distinction being be
 
 #### _**A?BC**_ assertions
 - Test widget sequences using conventional (form)**_e_**(ntry) assertions 
-- Where practical, apply corresponding **_h_**(ierarchy) assertions 
-- Not practical for the hierarchy views of the top-level **_A_** groups
+- Where practical, apply corresponding **_h_**(ierarchy) assertions.
+- Not practical for the hierarchy views of the top-level **_A_** groups.
 #### _DE_ assertions
-- no point in testing both views as each displays all results
-- _**DE(1|2)e**_ test by navigating the expected states of widgets in the field list
-- _**DE3h**_ uses the hierarchy view for ease of coding
+- Nothing is gained by testing both views as each displays all results.
+- _**DE(1|2)e**_ test by navigating the expected states of widgets in the field list.
+- _**DE3h**_ uses the hierarchy view for ease of coding.

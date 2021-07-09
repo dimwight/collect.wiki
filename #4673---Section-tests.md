@@ -11,7 +11,7 @@ IDs are encoded as _**((A?BC)|(DE))(1|2|3)(e|h)?**_ where
   - would come first if C syntax permitted (during development the IDs were `enums`)
 - _**A?BC**_ tests a sequence of widgets in the (form)**_e_**(ntry) or **_h_**(ierarchy) views 
   - ie in blocks A to C of each section
-- _**DE**_ tests widgets in a field list
+- _**DE**_ tests the behaviour of widgets in a field list
   - in blocks D and E
 ### Test numbers
 The purport of each test is defined by its number.

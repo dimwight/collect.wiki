@@ -32,7 +32,7 @@ A lot of stuff here, but both [the issue](https://github.com/getodk/collect/issu
 A shout out to @aurdipas for a [form](https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx) that demonstrates clearly the undesired behaviour of selects with fast external itemsets. 
 - Most obviously, members of cascades using fast external itemsets often don't reset when preceding members are updated, in constrast to their behaviour with internal itemsets. 
 
-- This behaviour is most glaringly apparent with minimal appearances _, especially in field lists_ - plain selects reset anyway when they can’t match an existing value in their current choices.
+- This behaviour is most glaringly apparent with minimal appearances, especially in field lists - plain selects reset anyway when they can’t match an existing value in their current choices.
 
 Desirable if less obvious behaviours also implied by the form are that
 
@@ -67,7 +67,7 @@ In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the nex
 
 In this improvement it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` as the functionality is identical.
 
-#### _4_  Relevance reset 
+#### _4_  Relevance reset (on unhide)
 For field lists, a tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when it's added to the view.  
 
 This adapts existing code of some complexity - I don't see any danger of regression, but maybe the most recent maintainer should consider?
@@ -105,7 +105,7 @@ The workbook includes these supporting sheets:
   - 2 and 3 - fast external itemsets
 
 ### Test class
-`SelectOneResetTest` borrows extensively from `ExternalSelectsTest` and `FieldListUpdateTest`. In each block it makes changes and asserts expected outcomes as set out in the workbook _asserts_ sheet. 
+`SelectOneResetTest` borrows extensively from `FieldListUpdateTest`. In each block it makes changes and asserts expected outcomes as set out in the workbook _asserts_ sheet. 
 
 - The `SectionVariant` `enum` combines an `itemset` based on the **type** of its section with an `appearance` from the **appearance**.  
 

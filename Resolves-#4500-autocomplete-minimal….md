@@ -1,22 +1,7 @@
-# Design notes
-A lot of stuff here, but both [the issue](https://github.com/getodk/collect/issues/4500) and my proposed resolution have turned out to be quite complex. I thought more than once that my reach had exceeded my grasp!
+# Design notes - update
 
 ## The issue
-A shout out to @aurdipas for a [form](https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx) that demonstrates clearly the undesired behaviour of selects with fast external itemsets. 
-- Most obviously, members of cascades using fast external itemsets often don't reset when preceding members are updated, in constrast to their behaviour with internal itemsets. 
-
-- This behaviour is most glaringly apparent with minimal appearances, especially in field lists - plain selects reset anyway when they can’t match an existing value in their current choices.
-
-Desirable if less obvious behaviours also implied by the form are that
-
-- Members should reset even when unrelated fields are interpolated in the cascade.
-- Members hidden when non-relevant should be reset when made visible.
-
-And all this should work inside groups and especially field lists.
-
-Not only may the current behaviour confuse the user, it permits saving of incoherent data.
-
-Partly for this reason it seems important that a resolution to this issue should focus on resetting the answers for a complete cascade, rather than just ensuring that widgets reset when rendered. 
+No change from the previous analysis
 
 ## The update
 

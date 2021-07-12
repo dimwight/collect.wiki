@@ -26,8 +26,9 @@ In the update,
 For field lists, code previously in `updateFieldListQuestions` in `FormEntryActivity` has a close relative `resetUnhidden` called as needed from `checkFastExternalCascadeInFieldList`; thus minimising any regression risk. 
 ## Testing
 ### Test form
-The [form workbook](https://github.com/getodk/collect/files/6767992/selectOneReset+.zip) has one small but significant change.
-- The _asserts_ sheet reflects the further improved behaviour of the update
+The [form workbook](https://github.com/getodk/collect/files/6767992/selectOneReset+.zip) has small but significant changes in the _asserts_ sheet
+- Reflects the further improved behaviour of the update
+- Assert codes fully specified
 - For this draft PR the form still just implements the four core variants:
   - 0 and 1 - internal itemsets with plain and minimal appearances
   - 2 and 3 - fast external itemsets

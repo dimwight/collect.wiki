@@ -30,8 +30,7 @@ In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the nex
 In this improvement it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` as the functionality is identical.
 
 #### 'Unhide' reset 
-For field lists, code previously in `updateFieldListQuestions` itself has an e
-
+For field lists, code previously in `updateFieldListQuestions` itself has a close relative `resetUnhidden` called as needed from `checkFastExternalCascadeInFieldList`; thus minimising any regression risk in `FormEntryActivity`. 
 
 
 ## Testing

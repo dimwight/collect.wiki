@@ -18,8 +18,7 @@ As previously,
 
 In the update,
 - Limits the members of the cascade to (the maximum likely?) four.
-- As in `clearFollowingItemsetWidgets`, resets any succeeding FEI 
-   - thus resetting any about to be hidden	
+- As in `clearFollowingItemsetWidgets`, resets any succeeding FEI such as any about to be hidden	
 
 #### _3_  Field lists improvement
 The basic fix aborts silently when the cascade is in a field list as in the issue form.

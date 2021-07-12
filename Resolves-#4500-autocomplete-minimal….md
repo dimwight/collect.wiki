@@ -17,8 +17,10 @@ As previously,
 - Returns at non-question - assumes cascades aren't split between groups/repeats
 
 In the update,
-- Limits the members of the cascade to (the maximum likely?) four. ?Or just relies on one cascade per group?
-- As in `clearFollowingItemsetWidgets`, resets any succeeding FEI such as any about to be hidden	
+- As in `clearFollowingItemsetWidgets`, resets any succeeding FEI question such as any about to be hidden	
+- Because it therefore doesn't know when to stop, effectively sets a (not unreasonable) limit of one cascade per group
+  - Trade off is completely correct behaviour
+
 
 #### _3_  Field lists improvement
 The basic fix aborts silently when the cascade is in a field list as in the issue form.

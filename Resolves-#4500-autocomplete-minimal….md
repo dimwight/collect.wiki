@@ -6,15 +6,12 @@ No change from the previous analysis
 ## The update
 
 #### _1_  Preparatory changes
-`clearFollowingItemsetWidgets` in `SelectOneWidget`
- sort of resets succeding cascade members, but hitherto there’s been no equivalent in `SelectOneMinimalWidget`. 
-
-So to start with I recycled `clearFollowingItemsetWidgets`:
--  Pulled it up to `ItemsWidget`
--  Called it from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
+Unchanged
 
 #### _2_  Basic improvement
-`SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from `clearFollowingItemsetWidgets`
+`SelectOneWidgetUtils` still has `checkFastExternalCascade`, still called from `clearFollowingItemsetWidgets`.
+
+As previously, 
 - Detects fast external cascade members from their query strings
 - Skips over interpolated questions - including unrelated selects as in the issue form
 - Returns at non-question - assumes cascades aren't split between groups/repeats	

@@ -14,7 +14,10 @@ Unchanged
 As previously, 
 - Detects fast external cascade members from their query strings
 - Skips over interpolated questions - including unrelated selects as in the issue form
-- Returns at non-question - assumes cascades aren't split between groups/repeats	
+- Returns at non-question - assumes cascades aren't split between groups/repeats
+
+In the update,
+- Limits the members of the cascade to (the maximum likely?) four	
 
 #### _3_  Field lists improvement
 The basic fix aborts silently when the cascade is in a field list as in the issue form.

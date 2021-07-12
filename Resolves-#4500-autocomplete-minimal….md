@@ -20,7 +20,7 @@ In the update,
 - Because it therefore doesn't know when to stop, effectively sets a (not unreasonable) limit of one cascade per group. 
   - Trade off is completely correct behaviour
 ####  Field lists 
-`checkFastExternalCascadeInFieldList` can't follow the logic of `checkFastExternalCascade` because the way questions from different cascades share the same view. 
+`checkFastExternalCascadeInFieldList` can't follow the logic of `checkFastExternalCascade` because the way questions from different cascades share the same view. Its iteration through the view questions quits if it encounters a query name not matching the latest found.
 #### 'Unhide' reset 
 For field lists, code previously in `updateFieldListQuestions` in `FormEntryActivity` has a close relative `resetUnhidden` called as needed from `checkFastExternalCascadeInFieldList`; thus minimising any regression risk. 
 ## Testing

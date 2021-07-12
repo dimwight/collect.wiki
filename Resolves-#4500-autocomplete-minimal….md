@@ -9,9 +9,8 @@ No change from the previous analysis
 Unchanged
 
 #### _2_  Basic improvement
-`SelectOneWidgetUtils` still has `checkFastExternalCascade`, still called from `clearFollowingItemsetWidgets`.
+`SelectOneWidgetUtils` still has `checkFastExternalCascade`, still called from `clearFollowingItemsetWidgets`. Largely reverted to the original logic, with the addition of skipping interpolations. 
 
-Largely reverted to 5he
 As previously, 
 - Detects fast external cascade members from their query strings
 - Skips over interpolated questions - including unrelated selects as in the issue form
@@ -19,15 +18,12 @@ As previously,
 
 In the update,
 - As in `clearFollowingItemsetWidgets`, resets any succeeding FEI question such as any about to be hidden	
-- Because it therefore doesn't know when to stop, effectively sets a (not unreasonable) limit of one cascade per group
+- Because it therefore doesn't know when to stop, effectively sets a (not unreasonable) limit of one cascade per group. 
   - Trade off is completely correct behaviour
 
 
 ####  Field lists 
-The basic fix aborts silently when the cascade is in a field list as in the issue form.
-In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
-
-In this improvement it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` as the functionality is identical.
+`checkFastExternalCascadeInFieldList` can't follow the logic of `checkFastExternalCascade` because the way questions from different cascades share the same view. 
 
 #### 'Unhide' reset 
 For field lists, code previously in `updateFieldListQuestions` in `FormEntryActivity` has a close relative `resetUnhidden` called as needed from `checkFastExternalCascadeInFieldList`; thus minimising any regression risk. 

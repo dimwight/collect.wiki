@@ -30,8 +30,7 @@ In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the nex
 In this improvement it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` as the functionality is identical.
 
 #### 'Unhide' reset 
-For field lists, code previously in `updateFieldListQuestions` itself has a close relative `resetUnhidden` called as needed from `checkFastExternalCascadeInFieldList`; thus minimising any regression risk in `FormEntryActivity`. 
-
+For field lists, code previously in `updateFieldListQuestions` in `FormEntryActivity` has a close relative `resetUnhidden` called as needed from `checkFastExternalCascadeInFieldList`; thus minimising any regression risk. 
 
 ## Testing
 The issue appears resolved as outlined above when changes are tested manually against the issue form (when [slightly modified ](https://github.com/getodk/collect/files/6768015/Entrevista_Nacimientos_Etnicos_filtro%2B.zip) with no cascade splitting between groups).

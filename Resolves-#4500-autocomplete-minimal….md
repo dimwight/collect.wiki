@@ -29,25 +29,11 @@ For field lists, code previously in `updateFieldListQuestions` in `FormEntryActi
 The [form workbook](https://github.com/getodk/collect/files/6767992/selectOneReset+.zip) has small but significant changes in the _asserts_ sheet
 - Reflects the further improved behaviour of the update
 - Assert codes fully specified
-- For this draft PR the form still just implements the four core variants:
+- Still just implements the four core variants:
   - 0 and 1 - internal itemsets with plain and minimal appearances
   - 2 and 3 - fast external itemsets
-
 ### Test class
-`SelectOneResetTest` borrows extensively from `FieldListUpdateTest`. In each block it makes changes and asserts expected outcomes as set out in the workbook _asserts_ sheet. 
-
-- The `SectionVariant` `enum` combines an `itemset` based on the **type** of its section with an `appearance` from the **appearance**.  
-
-- The `Block` `enum` provides the appropriate strings for each `SectionVariant`.
-
-The single test method iterates through the variants, thus visiting all sections of the prefilled form, and runs test code parameterized to the section for each variant.  
-
-The code makes use of new convenience methods in
-`FormEntryPage` that wrap useful formulations found in `FieldListUpdateTest`. 
-
-`SelectOneResetTest` can be validated by running against the current codebase and checking that it fails (mostly) where expected. 
-
-It's currently somewhat of a work in progress. 
+`SelectOneResetTest` is now less of a work in progress, covering all tests specified in the workbook.
 
 ----
 As delicately suggested by @lognaturel, here goes...

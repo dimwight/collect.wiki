@@ -5,8 +5,7 @@ No change from the previous analysis
 
 ## The update
 
-#### _1_  Preparatory changes
-Unchanged
+_**Preparatory changes**_ are unaffected
 
 #### _2_  Basic improvement
 `SelectOneWidgetUtils` still has `checkFastExternalCascade`, still called from `clearFollowingItemsetWidgets`. Largely reverted to the original logic, with the addition of skipping interpolations. 

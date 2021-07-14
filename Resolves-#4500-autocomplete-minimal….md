@@ -30,9 +30,9 @@ A lot of stuff here, but both [the issue](https://github.com/getodk/collect/issu
 
 ## The issue
 A shout out to @aurdipas for a [form](https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx) that demonstrates clearly the undesired behaviour of selects with fast external itemsets. 
-- Most obviously, members of cascades using fast external itemsets often don't reset when preceding members are updated, in constrast to their behaviour with internal itemsets. 
+- Most obviously, members of cascades using fast external itemsets don't reset (or at best not immediately) when preceding members are updated, in constrast to their behaviour with internal itemsets. 
 
-- This behaviour is most glaringly apparent with minimal appearances, especially in field lists - plain selects reset anyway when they can’t match an existing value in their current choices.
+- This behaviour is most glaringly apparent with minimal appearances, especially in field lists - plain select widgets do reset when they can’t match an existing value in their current choices.
 
 Desirable if less obvious behaviours also implied by the form are that
 

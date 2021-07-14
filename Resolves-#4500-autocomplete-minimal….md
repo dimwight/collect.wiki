@@ -109,7 +109,7 @@ The workbook includes these supporting sheets:
 
 ### Test class
 `SelectOneResetTest` borrows extensively from `FieldListUpdateTest`. In each block it makes changes and asserts expected outcomes as set out in the workbook _asserts_ sheet. Each test is identified in the code and the log trace as detailed 
-in ?Test codes below. 
+in _**Section tests**_ below. 
 
 - The `SectionVariant` `enum` combines an `itemset` based on the **type** of its section with an `appearance` from the **appearance**.  
 

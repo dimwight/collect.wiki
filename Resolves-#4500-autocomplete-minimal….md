@@ -108,7 +108,8 @@ The workbook includes these supporting sheets:
   - 2 and 3 - fast external itemsets
 
 ### Test class
-`SelectOneResetTest` borrows extensively from `FieldListUpdateTest`. In each block it makes changes and asserts expected outcomes as set out in the workbook _asserts_ sheet. 
+`SelectOneResetTest` borrows extensively from `FieldListUpdateTest`. In each block it makes changes and asserts expected outcomes as set out in the workbook _asserts_ sheet. Each test is identified in the code and the log trace as detailed 
+in ?Test codes below. 
 
 - The `SectionVariant` `enum` combines an `itemset` based on the **type** of its section with an `appearance` from the **appearance**.  
 
@@ -120,5 +121,3 @@ The code makes use of new convenience methods in
 `FormEntryPage` that wrap useful formulations found in `FieldListUpdateTest`. 
 
 `SelectOneResetTest` can be validated by running against the current codebase and checking that it fails (mostly) where expected. 
-
-It's currently somewhat of a work in progress. 

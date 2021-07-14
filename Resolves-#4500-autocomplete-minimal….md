@@ -59,10 +59,12 @@ So to start with I recycled `clearFollowingItemsetWidgets`:
 
 #### Widget sequences (one per view)
 `SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from `clearFollowingItemsetWidgets`, of which it extends the original algorithm. 
-- Detects fast external cascade members from their query strings
-- Skips over interpolated questions - including unrelated selects as in the issue form
-- Returns at non-question or on encountering a new cascade
-- Like its predecessor, has the helpful side-effect that it resets answers that are about to be hidden	
+
+The new method
+- detects fast external cascade members from their query strings
+- skips over interpolated questions - including unrelated selects as in the issue form
+- returns at non-question or on encountering a new cascade
+- like its predecessor, has the helpful side-effect that it resets answers that are about to be hidden	
 
 #### Field lists
 The basic fix aborts silently when the cascade is in a field list as in the issue form.

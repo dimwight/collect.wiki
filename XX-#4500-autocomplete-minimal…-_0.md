@@ -1,3 +1,5 @@
+X #4500 autocomplete minimal… _0
+
 As delicately suggested by @lognaturel, here goes...
 
 Resolves #4500 (I hope)

@@ -85,8 +85,8 @@ For formal testing there are numerous use cases, representing combinations of:
 
 ### Test form
 The ?[form](https://github.com/getodk/collect/files/6767992/selectOneReset.zip) derives from _[selectOneExternal.zip]( https://github.com/getodk/collect/files/5630004/selectOneExternal.zip)_ from #4258 - thanks @mmarciniak90. It covers
-- four cascade levels - seems the maximum in practice
-- interpolated fields before fourth levels - actually relevance selects as in the issue form
+- four cascade members - seems the maximum in practice
+- interpolated fields before fourth members - actually relevance selects as in the issue form
 - use cases broken up into
   - sections covering each combination of itemset and appearance 
   - each section split into blocks covering the contexts 

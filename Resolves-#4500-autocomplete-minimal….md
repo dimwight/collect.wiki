@@ -1,6 +1,6 @@
-**NOTE** This documents a new and improved version of the PR as submitted below.
-
 Resolves #4500
+
+**NOTE** This documents a new and improved version of the PR as submitted below.
 
 #### What has been done to verify that this works as intended?
 Tested with new `SelectOneResetTest`.

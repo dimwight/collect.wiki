@@ -73,7 +73,7 @@ In this improvement it calls `checkFastExternalCascadeInFieldList`, also living 
 
 The algorithm used is identical, except that
 - it iterates through questions not indexes
-- answers are reset when unhidden
+- answers are reset when _unhidden_
 
 ## Testing
 The issue appears resolved as outlined above when changes are tested manually against the issue form (when [slightly modified ](https://github.com/getodk/collect/files/6768015/Entrevista_Nacimientos_Etnicos_filtro%2B.zip) with no cascade splitting between groups).

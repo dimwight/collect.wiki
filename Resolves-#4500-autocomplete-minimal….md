@@ -73,13 +73,6 @@ The algorithm used is identical, except that
 - it iterates through answers not model indexes
 - answers are reset when unhidden
 
-#### _4_  Relevance reset (on unhide)
-For field lists, a tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when it's added to the view.  
-
-This adapts existing code of some complexity - I don't see any danger of regression, but maybe the most recent maintainer should consider?
-
-For standard views, reset on relevance ought to be logically impossible but happens somehow in the widget view, though not in the hierarchy. More puzzling still, behaviour before the update was correct but isn't now. 
-
 ## Testing
 The issue appears resolved as outlined above when changes are tested manually against the issue form (when [slightly modified ](https://github.com/getodk/collect/files/6768015/Entrevista_Nacimientos_Etnicos_filtro%2B.zip) with no cascade splitting between groups).
 

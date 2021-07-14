@@ -39,7 +39,7 @@ Desirable if less obvious behaviours also implied by the form are that
 - Members should reset even when unrelated fields are interpolated in the cascade.
 - Members hidden when non-relevant should be reset when made visible.
 
-And all this should work inside groups and especially field lists.
+And all this should work inside groups and especially field lists; the hierarchy views should be reset immediately upon each change.
 
 Not only may the current behaviour confuse the user, it permits saving of incoherent data.
 

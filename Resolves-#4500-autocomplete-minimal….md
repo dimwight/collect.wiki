@@ -43,11 +43,11 @@ And all this should work inside groups and especially field lists; the hierarchy
 
 Not only may the current behaviour confuse the user, it permits saving of incoherent data.
 
-Partly for this reason it seems important that a resolution to this issue should focus on resetting the answers for a complete cascade, rather than just ensuring that widgets reset when rendered. 
+So a resolution to this issue must focus on resetting the answers for a complete cascade, rather than just ensuring that widgets reset when rendered. 
 
 ## The update
 
-#### _1_  Preparatory changes
+#### Preparatory changes
 `clearFollowingItemsetWidgets` in `SelectOneWidget`
  sort of resets succeding cascade members, but hitherto there’s been no equivalent in `SelectOneMinimalWidget`. 
 
@@ -55,7 +55,7 @@ So to start with I recycled `clearFollowingItemsetWidgets`:
 -  Pulled it up to `ItemsWidget`
 -  Called it from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
 
-#### _2_  Basic improvement
+#### Widget sequences (one per view)
 `SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from `clearFollowingItemsetWidgets`
 - Detects fast external cascade members from their query strings
 - Skips over interpolated questions - including unrelated selects as in the issue form

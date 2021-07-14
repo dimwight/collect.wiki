@@ -1,4 +1,4 @@
-**NOTE** This documents a new and hopefully improved version of the PR as submitted below.
+**NOTE** This documents a new and improved version of the PR as submitted below.
 
 Resolves #4500
 

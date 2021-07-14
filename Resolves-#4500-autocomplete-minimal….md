@@ -108,14 +108,15 @@ The workbook includes these supporting sheets:
   - 2 and 3 - fast external itemsets
 
 ### Test class
-`SelectOneResetTest` borrows extensively from `FieldListUpdateTest`. In each block it makes changes and asserts expected outcomes as set out in the workbook _asserts_ sheet. Each test is identified in the code and the log trace as detailed 
-in _**Section tests**_ below. 
+`SelectOneResetTest` borrows extensively from `FieldListUpdateTest`. In each block it makes changes and asserts expected outcomes as set out in the workbook _asserts_ sheet. 
 
 - The `SectionVariant` `enum` combines an `itemset` based on the **type** of its section with an `appearance` from the **appearance**.  
 
 - The `Block` `enum` provides the appropriate strings for each `SectionVariant`.
 
-The single test method iterates through the variants, thus visiting all sections of the prefilled form, and runs test code parameterized to the section for each variant.  
+The single test method iterates through the variants, thus visiting all sections of the prefilled form, and runs tests against each context block. 
+
+Tests are identified in the code and the log trace as detailed in _**Block tests**_ below. 
 
 The code makes use of new convenience methods in
 `FormEntryPage` that wrap useful formulations found in `FieldListUpdateTest`. 

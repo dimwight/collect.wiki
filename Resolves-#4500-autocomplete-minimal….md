@@ -47,7 +47,7 @@ So a resolution to this issue must focus on resetting the answers for a complete
 
 ## The update
 
-#### Preparatory changes
+#### Preparatory changes (unchanged from previous version)
 `clearFollowingItemsetWidgets` in `SelectOneWidget`
  sort of resets succeding cascade members, but hitherto there’s been no equivalent in `SelectOneMinimalWidget`. 
 
@@ -62,7 +62,7 @@ So to start with I recycled `clearFollowingItemsetWidgets`:
 - Returns at non-question or on encountering a new cascade
 - Like its predecessor, has the helpful side-effect that it resets answers that are about to be hidden	
 
-#### Field lists improvement
+#### Field lists
 The basic fix aborts silently when the cascade is in a field list as in the issue form.
 
 In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 

@@ -114,9 +114,9 @@ The workbook includes these supporting sheets:
 
 - The `Block` `enum` provides the appropriate strings for each `SectionVariant`.
 
-The single test method iterates through the variants, thus visiting all sections of the prefilled form, and runs tests against each context block. 
+The single test method iterates through the variants, thus visiting all sections of the prefilled form and running tests against the context blocks comprising each section. 
 
-Tests are identified in the code and the log trace as detailed in _**Block tests**_ below. 
+Tests are identified in the code and the log trace as detailed in _**Section tests**_ below. 
 
 The code makes use of new convenience methods in
 `FormEntryPage` that wrap useful formulations found in `FieldListUpdateTest`. 

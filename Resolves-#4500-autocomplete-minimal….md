@@ -72,7 +72,7 @@ In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the nex
 In this improvement it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils`. 
 
 The algorithm used is identical, except that
-- it iterates through answers not model indexes
+- it iterates through questions not indexes
 - answers are reset when unhidden
 
 ## Testing
@@ -83,8 +83,10 @@ For formal testing there are numerous use cases, representing combinations of:
 - 4 appearances: plain, minimal, minimal autocomplete and just autocomplete (never used in practice?)
 - 5 contexts: top-level; simple and nested groups; simple and nested field lists
 
+Each combination can potentially have its own section of the form, comprised of blocks exemplifying each context in turn. 
+
 ### Test form
-The [form](https://github.com/getodk/collect/files/6767992/selectOneReset.zip) derives from _[selectOneExternal.zip]( https://github.com/getodk/collect/files/5630004/selectOneExternal.zip)_ from #4258 - thanks @mmarciniak90. It covers
+The ?[form](https://github.com/getodk/collect/files/6767992/selectOneReset.zip) derives from _[selectOneExternal.zip]( https://github.com/getodk/collect/files/5630004/selectOneExternal.zip)_ from #4258 - thanks @mmarciniak90. It covers
 - four cascade levels - seems the maximum in practice
 - interpolated fields before fourth levels - actually relevance selects as in the issue form
 - all the use cases, arranged in a pragmatic order

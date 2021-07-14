@@ -1,6 +1,6 @@
-As delicately suggested by @lognaturel, here goes...
+**NOTE** This documents a new and hopefully improved version of the PR as submitted below.
 
-Resolves #4500 (I hope)
+Resolves #4500
 
 #### What has been done to verify that this works as intended?
 Tested with new `SelectOneResetTest`.
@@ -10,11 +10,11 @@ See design notes below.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Improvement to behaviour from user perspective. 
-No obvious regression risks. 
+No apparent regression risks. 
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
 
-_[selectOneReset.zip](https://github.com/getodk/collect/files/6767992/selectOneReset.zip)_
+?_[selectOneReset.zip](https://github.com/getodk/collect/files/6767992/selectOneReset.zip)_
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 No documentation changes (behaviour now as expected)
@@ -26,7 +26,7 @@ No documentation changes (behaviour now as expected)
 
 -----
 # Design notes
-A lot of stuff here, but both [the issue](https://github.com/getodk/collect/issues/4500) and my proposed resolution have turned out to be quite complex. I thought more than once that my reach had exceeded my grasp!
+A lot of stuff here, but both [the issue](https://github.com/getodk/collect/issues/4500) and the proposed resolution have turned out to be quite complex. Z
 
 ## The issue
 A shout out to @aurdipas for a [form](https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx) that demonstrates clearly the undesired behaviour of selects with fast external itemsets. 

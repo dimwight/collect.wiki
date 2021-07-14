@@ -64,9 +64,14 @@ So to start with I recycled `clearFollowingItemsetWidgets`:
 
 #### _3_  Field lists improvement
 The basic fix aborts silently when the cascade is in a field list as in the issue form.
+
 In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
 
-In this improvement it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` as the functionality is identical.
+In this improvement it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils`. 
+
+The algorithm used is identical, except that
+- it iterates through answers not model indexes
+- answers are reset when unhidden
 
 #### _4_  Relevance reset (on unhide)
 For field lists, a tweak to `updateFieldListQuestions` itself resets any cascade member controlled by **relevant** when it's added to the view.  

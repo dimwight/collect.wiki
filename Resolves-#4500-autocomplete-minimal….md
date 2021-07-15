@@ -102,7 +102,7 @@ The workbook includes these supporting sheets:
   - _E_ - nested field list
 - It includes two alternative **type** and four **appearance** columns, and prefills **defaults** ready for testing of reset behaviour.
 - These are propagated in the _survey_ sheet into sections testing the various combinations of appearances and itemsets.
-- For this draft PR the form just implements the four core variants:
+- For this draft PR the form implements just the four core variants:
   - 0 and 1 - internal itemsets with plain and minimal appearances
   - 2 and 3 - fast external itemsets
 

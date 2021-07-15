@@ -54,16 +54,16 @@ So a resolution to this issue must focus on resetting the answers for a complete
 So to start with I recycled `clearFollowingItemsetWidgets`:
 - Pulled it up to `ItemsWidget`
 - Called it from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
-- For this version moved these calls to better (!) sites 
+- For this update version moved these calls to better (!) sites 
 
 #### Widget sequences (one per view)
 `SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from `clearFollowingItemsetWidgets`, of which it extends the original algorithm. 
 
-The new method
-- detects fast external cascade members from their query strings
-- skips over interpolated questions - including unrelated selects as in the issue form
-- returns at non-question or on encountering a new cascade
-- like its predecessor, has the helpful side-effect that it resets questions that are about to be hidden	
+In this update version the new method is further improved:
+- Detects fast external cascade members from their query strings
+- Skips over interpolated questions - including unrelated selects as in the issue form
+- Returns at non-question or on encountering a new cascade
+- Like its predecessor, has the helpful side-effect that it resets questions that are about to be hidden	
 
 #### Field lists
 The basic fix aborts silently when the cascade is in a field list as in the issue form.
@@ -72,7 +72,7 @@ In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the nex
 
 In this improvement it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils`. 
 
-The algorithm used is identical, except that questions are reset when _unhidden_.
+For this update version the same algorithm is used as in `checkFastExternalCascade`; questions are reset when _unhidden_.
 
 ## Testing
 The issue appears resolved as outlined above when changes are tested manually against the issue form (when [slightly modified ](https://github.com/getodk/collect/files/6768015/Entrevista_Nacimientos_Etnicos_filtro%2B.zip) with no cascade splitting between groups).

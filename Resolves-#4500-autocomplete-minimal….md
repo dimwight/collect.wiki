@@ -1,6 +1,6 @@
 Resolves #4500
 
-**NOTE** This documents a new and improved version of the PR as submitted below.
+**NOTE** This documents an improved version of the PR as submitted below.
 
 #### What has been done to verify that this works as intended?
 Tested with new `SelectOneResetTest`.
@@ -48,14 +48,13 @@ So a resolution to this issue must focus on resetting the answers for a complete
 ## The update
 
 #### Preparatory changes 
-(Unchanged from the previous version.)
-
 `clearFollowingItemsetWidgets` in `SelectOneWidget`
  sort of resets succeding cascade members, but hitherto there’s been no equivalent in `SelectOneMinimalWidget`. 
 
 So to start with I recycled `clearFollowingItemsetWidgets`:
--  Pulled it up to `ItemsWidget`
--  Called it from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
+- Pulled it up to `ItemsWidget`
+- Called it from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
+- For this version moved these calls to better (!) sites 
 
 #### Widget sequences (one per view)
 `SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from `clearFollowingItemsetWidgets`, of which it extends the original algorithm. 

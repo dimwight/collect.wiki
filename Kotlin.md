@@ -4,11 +4,8 @@ Couldn't understand the stated cause, but even less the solution.
 
 1. I accepted the upgrade to the latest Kotlin plugin 1.5.21 because I hoped it would stop some spurious editor warnings. 
 1. I was then unable to run any Collect unit tests, with errors such as:
-collect [testDebug]:
-w: Runtime JAR files in the classpath should have the same version. [These files were found in the classpath:[none!]
-SelectOneWidgetTest, All in collect.collect_app:
-e: org.jetbrains.kotlin.backend.common.BackendException: Backend Internal error: Exception during file facade code generation]
-So I took the hint and updated build.gradle [ from
+<collect [testDebug]:w: Runtime JAR files in the classpath should have the same version.>
+1. So I took the hint and updated build.gradle [ from
 ext.kotlin_version='1.4.30']
 to
 ext.kotlin_version='1.5.21'

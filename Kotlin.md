@@ -2,7 +2,7 @@ Thought an expert such as yourself might be interested/amused by yet another AS 
 
 Couldn't understand the stated cause, even less the solution.
 
-1. I accepted the upgrade to the latest Kotlin plugin 1.5.21 because I hoped it would stop some spurious editor warnings. 
+1. I accepted the upgrade to the latest Kotlin plugin 1.5.21 in the vain hope it would stop some spurious editor warnings. 
 1. I was then unable to run any Collect unit tests, with errors such as:
 `collect [testDebug]:w: Runtime JAR files in the classpath should have the same version.`
 1. So I took the hint and updated build.gradle to

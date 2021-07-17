@@ -1,6 +1,6 @@
 Thought an expert such as yourself might be interested/amused by yet another AS problem I've encountered but fortunately resolved. 
 
-Couldn't understand the stated cause, but even less the solution.
+Couldn't understand the stated cause, even less the solution.
 
 1. I accepted the upgrade to the latest Kotlin plugin 1.5.21 because I hoped it would stop some spurious editor warnings. 
 1. I was then unable to run any Collect unit tests, with errors such as:

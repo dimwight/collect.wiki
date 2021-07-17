@@ -1,4 +1,4 @@
-Thought an expert such as yourself might be interested/amused by a yet another AS problem I've encountered but fortunately resolved. 
+Thought an expert such as yourself might be interested/amused by yet another AS problem I've encountered but fortunately resolved. 
 
 Couldn't understand the stated cause, but even less the solution.
 

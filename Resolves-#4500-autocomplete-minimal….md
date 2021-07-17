@@ -75,7 +75,7 @@ In this improvement it calls `checkFastExternalCascadeInFieldList`, also living 
 ## Testing
 The issue appears resolved as outlined above when changes are tested manually against the issue form (when [slightly modified ](https://github.com/getodk/collect/files/6768015/Entrevista_Nacimientos_Etnicos_filtro%2B.zip) with no cascade splitting between groups).
 
-For formal testing there are numerous use cases, representing combinations of:
+For formal testing there are numerous potential use cases, representing combinations of:
 - 2 types of itemset: internal (as a baseline) and fast external
 - 4 appearances: plain, minimal, minimal autocomplete and just autocomplete (never used in practice?)
 - 5 contexts: top-level; simple and nested groups; simple and nested field lists
@@ -83,7 +83,7 @@ For formal testing there are numerous use cases, representing combinations of:
 ### Test form
 The ?[form](https://github.com/getodk/collect/files/6767992/selectOneReset.zip) derives from _[selectOneExternal.zip]( https://github.com/getodk/collect/files/5630004/selectOneExternal.zip)_ from #4258 - thanks @mmarciniak90. It covers
 - four cascade members - seems the maximum in practice
-- interpolated fields before fourth members - actually relevance selects as in the issue form
+- interpolated fields - actually relevance selects before fourth members as in the issue form
 - use cases broken up into
   - sections covering each combination of itemset and appearance 
   - each section split into blocks covering the contexts 

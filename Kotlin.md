@@ -14,4 +14,4 @@ Couldn't understand the stated cause, even less the solution.
 1. Problem solved!
 1. Reinstating the class reliably recreates the problem.
 
-Any ideas about what was happening?
+Any ideas about what is happening?

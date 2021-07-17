@@ -17,7 +17,7 @@ No apparent regression risks.
 ?_[selectOneReset.zip](https://github.com/getodk/collect/files/6767992/selectOneReset.zip)_
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
-No documentation changes (behaviour now as expected)
+Perhaps form design advice could specify the benefits and limitations of the improved behaviour?
 
 #### Before submitting this PR, please make sure you have:
 - [x ] run `./gradlew checkAll` and confirmed all checks still pass OR confirm CircleCI build passes and run `./gradlew connectedDebugAndroidTest` locally.

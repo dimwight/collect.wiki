@@ -37,7 +37,7 @@ A shout out to @aurdipas for a [form](https://github.com/getodk/collect/files/62
 Desirable if less obvious behaviours also implied by the form are that
 
 - Members should reset even when unrelated fields are interpolated in the cascade.
-- Members hidden when non-relevant should be reset when made visible.
+- Members hidden by an interpolated select when non-relevant should be reset once unhidden.
 
 And all this should work inside groups and especially field lists; the hierarchy views should be reset immediately upon each change.
 

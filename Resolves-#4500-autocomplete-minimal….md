@@ -63,16 +63,14 @@ In this update version the new method is further improved:
 - Detects fast external cascade members from their query strings
 - Skips over interpolated questions - including unrelated selects as in the issue form
 - Returns at non-question or on encountering a new cascade
-- Like its predecessor, has the helpful side-effect that it resets questions that are about to be hidden	
+- Like the code it derives from, has the helpful side-effect of resetting questions that are about to be hidden by an interpolated select
 
 #### Field lists
 The basic fix aborts silently when the cascade is in a field list as in the issue form.
 
 In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
 
-In this improvement it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils`. 
-
-For this update version the same algorithm is used as in `checkFastExternalCascade`; questions are reset when _unhidden_.
+In this improvement it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils`, and implementing the same algorithm as `checkFastExternalCascade`; hidden questions are reset when _unhidden_.
 
 ## Testing
 The issue appears resolved as outlined above when changes are tested manually against the issue form (when [slightly modified ](https://github.com/getodk/collect/files/6768015/Entrevista_Nacimientos_Etnicos_filtro%2B.zip) with no cascade splitting between groups).

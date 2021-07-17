@@ -12,4 +12,5 @@ Couldn't understand the stated cause, even less the solution.
 1. I checked the folder path, it existed and was writable within Windows.
 1. Just to gather some more data, I tracked down the test class complained of and deleted it. 
 1. Problem solved!
+
 Any ideas about what was happening?

@@ -1,6 +1,6 @@
 Resolves #4500
 
-**NOTE** This documents an improved version of #4673 now closed.
+This documents a revisioni of #4673 now closed.
 
 #### What has been done to verify that this works as intended?
 Tested with new `SelectOneResetTest`.

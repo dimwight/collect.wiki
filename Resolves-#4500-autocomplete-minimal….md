@@ -54,7 +54,6 @@ So a resolution to this issue must focus on resetting the answers for a complete
 So to start with I recycled `clearFollowingItemsetWidgets`:
 - Pulled it up to `ItemsWidget`
 - Called it from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
-- For this update version moved these calls to better (!) sites 
 
 #### Widget sequences (one per view)
 `SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from `clearFollowingItemsetWidgets`, of which it extends the original algorithm. 

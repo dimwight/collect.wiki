@@ -56,7 +56,7 @@ So to start with I recycled `clearFollowingItemsetWidgets`:
 - Called it from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
 
 #### Widget sequences (one per view)
-`SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from `clearFollowingItemsetWidgets`, of which it extends the original algorithm. 
+`SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from a stub `clearFollowingItemsetWidgets`, of which it extends the original algorithm. 
 
 The new method:
 - Detects fast external cascade members from their query strings

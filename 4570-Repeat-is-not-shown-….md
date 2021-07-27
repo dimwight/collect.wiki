@@ -12,6 +12,7 @@ A particular decision is needed for the corner case where all repeats are empty 
 
 What I've done is to make a click in such circumstances 'fall through' directly to the selection page, mimicking the result of clicking a relevant repeat.
 
-A first step was to master the existing logic for the easy cases of the non-empty _Beans_ repeat.
+Addressing the other cases of the empty first repeat required
+- mastering the existing logic for the easy cases of the non-empty _Beans_ repeat.
 
  

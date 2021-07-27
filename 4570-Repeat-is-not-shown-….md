@@ -13,9 +13,9 @@ Addressing most such cases required
 - tracing how the current code gets diverted by the empty repeat
 - ensuring that it gets back on track
 
-A particular decision was needed for the corner case where all repeats are empty - assuming they are to be shown nonetheless in the preceding view, what should happen when they're clicked?
+A particular decision was needed for the corner case where all repeats are empty - assuming they are to have a heading nonetheless in the preceding view, what should happen when that's clicked?
 
-What I've done is to make a click in such circumstances 'fall through' directly to the selection page, mimicking the result of clicking a relevant repeat.
+What I've done is to make the view in such circumstances 'fall through' directly to the selection page, mimicking the result of clicking a relevant repeat.
 
 
  

@@ -6,3 +6,6 @@ Hardly a Javarosa issue as an empty repeat is indeed not relevant, and simple to
 
 However now there's something to click, clicking gives problematic results with the pesky empty repeat. 
 
+The current design assumes that the first repeat can never be empty, as will in most form designs be the case. However this is not so when as here the repeats derive from a multiple selection. The challenge is to ensure logical appearance when the first repeat is empty. 
+
+ 

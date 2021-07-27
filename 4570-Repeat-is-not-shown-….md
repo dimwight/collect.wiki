@@ -14,5 +14,7 @@ What I've done is to make a click in such circumstances 'fall through' directly 
 
 Addressing the other cases of the empty first repeat required
 - mastering the existing logic for the easy cases of the non-empty _Beans_ repeat.
+- tracing how the current code gets diverted by the empty repeat
+- ensuring that it gets back on track
 
  

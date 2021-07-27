@@ -8,4 +8,6 @@ However now there's something to click, clicking gives problematic results with 
 
 The current design assumes that the first repeat can never be empty, as will in most form designs be the case. However this is not so when as here the repeats derive from a multiple selection. The challenge is to ensure logical appearance when the first repeat is empty. 
 
+A particular decision is needed for the corner case where all repeats are empty - if they are to be shown at all in the preceding view, what should happen when they're clicked?
+
  

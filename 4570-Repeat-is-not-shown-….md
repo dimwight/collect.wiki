@@ -10,4 +10,6 @@ The current design assumes that the first repeat can never be empty, as will in 
 
 A particular decision is needed for the corner case where all repeats are empty - if they are to be shown at all in the preceding view, what should happen when they're clicked?
 
+What I've done is to make a click in such circumstances 'fall through' directly to the selection page, mimicking the result of clicking a relevant repeat.
+
  

@@ -1,19 +1,17 @@
-Closes #
-
-<!-- 
-Thank you for contributing to ODK Collect!
-
-Before sending this PR, please read
-https://github.com/getodk/collect/blob/master/CONTRIBUTING.md
--->
+Closes #4570
 
 #### What has been done to verify that this works as intended?
+Tested manually and with 
 
 #### Why is this the best possible solution? Were any other approaches considered?
+Minimal fix, 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
+Doesn't show any regression when tested before and after with _testDebug_ and _connectedDebugAndroidTest_
+
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
+(working title) added to
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 

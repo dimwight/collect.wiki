@@ -1,1 +1,0 @@
-Taking a preliminary look at [#4569](https://github.com/getodk/collect/issues/4569) and its friends and relations. Could be interesting, useful, narrower scope than #4500?

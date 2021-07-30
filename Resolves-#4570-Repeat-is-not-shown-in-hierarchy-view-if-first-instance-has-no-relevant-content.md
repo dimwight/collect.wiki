@@ -1,7 +1,7 @@
 Closes #4570
 
 #### What has been done to verify that this works as intended?
-Tested manually and with (working title) added to
+Tested manually and with `empty_first_repeat` (working title) added to `FormHierarchyTest`.
 
 #### Why is this the best possible solution? Were any other approaches considered?
 Simple fix that

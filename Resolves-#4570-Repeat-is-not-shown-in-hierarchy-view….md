@@ -1,4 +1,4 @@
-Closes #4570
+Intended to close #4570
 
 #### What has been done to verify that this works as intended?
 Tested manually and with new test `empty_first_repeat` (placeholder name, help needed for a suitable final one) added to `FormHierarchyTest`.

@@ -1,4 +1,4 @@
-Intended to close #4570
+Closes #4570?
 
 #### What has been done to verify that this works as intended?
 Tested manually and with new test added to `FormHierarchyTest` (`empty_first_repeat` is a placeholder name, help needed for a suitable final one).
@@ -9,10 +9,10 @@ Trivial fix to ensure that
 - relevant repeats are nonetheless listed correctly 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-Somewhat to my surprise, doesn't show any regression when tested before and after with **testDebug** and **connectedDebugAndroidTest**.
+Somewhat to my surprise, doesn't show any regression when tested before and after with `testDebug` and `connectedDebugAndroidTest`.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-[This form](https://github.com/getodk/collect/files/6906392/empty_first_repeat.xlsx) generates _empty_first_repeat.xml_ as committed. 
+[This form](https://github.com/getodk/collect/files/6906648/empty_first_repeat.xlsx) generates _empty_first_repeat.xml_ as committed. 
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 No, behaviour is now as expected.

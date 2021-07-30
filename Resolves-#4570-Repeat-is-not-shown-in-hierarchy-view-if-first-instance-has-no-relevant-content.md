@@ -4,7 +4,9 @@ Closes #4570
 Tested manually and with (working title) added to
 
 #### Why is this the best possible solution? Were any other approaches considered?
-Minimal fix, 
+Simple fix that
+- ensures repeats appear in hierarchy view even if the first is empty
+- relevant repeats are nonetheless listed correctly 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Doesn't show any regression when tested before and after with _testDebug_ and _connectedDebugAndroidTest_

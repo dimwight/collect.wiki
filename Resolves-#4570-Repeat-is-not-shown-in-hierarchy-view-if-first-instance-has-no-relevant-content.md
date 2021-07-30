@@ -11,7 +11,7 @@ Simple fix that
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Doesn't show any regression when tested before and after with _testDebug_ and _connectedDebugAndroidTest_
 #### Do we need any specific form for testing your changes? If so, please attach one.
-This [form](#4570.xslx) generates ?.XML as committed
+This [form](#4570.xslx) generates empty_first_repeat.XML as committed
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 No, behaviour is now as expected.

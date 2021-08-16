@@ -1,11 +1,4 @@
-https://github.com/getodk/collect/issues/4059
+Proposal for closing #4059 
 
-{person{age child{name}} person{age child{name}}}}
-
-{person{age child{name}} person{age child{name} child{name}}}}
-
-{person{age child{name}} person{age child{name} child{name}} person{age}}}
-
-
-## Testing
-`NestedRepeatTest` loads the form specified in _NestedRepeats.xlsx_
+This is very much a draft PR, if only because it's on the wrong repository.
+I have tried forking javarosa but can't even build it as Checkstyle complains about Windows line endings. 

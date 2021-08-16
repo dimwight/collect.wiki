@@ -4,7 +4,7 @@ This is very much a draft PR, if only because it's on the wrong repository.
 I tried forking Javarosa but can't build it as Checkstyle complains about Windows line endings. 
 
 So as a workaround I've cloned to Collect the classes that seem to need attention, then committed my proposed changes. 
-This approach has at least the merit of being testable within Collect more or less as described in the issue. 
+This approach has at least the merit of being testable within Collect more or less as described in #4059. 
 
 ## The issue
 Logging the state of the form instance shows that the essential issue is indeed in Javarosa. The initial instance tree is created with its nested repeat(s), but subsequent repeats are not. 

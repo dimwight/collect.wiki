@@ -23,7 +23,7 @@ This small change has the desired effect and should be safe from regression.
 
 ## The code
 As noted above
-- the first commit is of clones of Javarosa classes
+- the first commit is of clones of Javarosa classes - incidentally with some tens of fixes to address PMD complaints
 - the second is of the proposed changes
 - the third is of the test class and form
 

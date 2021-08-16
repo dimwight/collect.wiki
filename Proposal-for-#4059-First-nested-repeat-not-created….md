@@ -7,7 +7,7 @@ So as a workaround I've cloned to Collect the classes that seem to need attentio
 This approach has at least the merit of being testable within Collect more or less as described in #4059. 
 
 ## The issue
-Logging the state of the form instance shows that the essential issue is indeed in Javarosa. The initial instance tree is created with its nested repeat(s), but subsequent repeats are not. 
+Logging the state of the form instance shows that the crucial code is indeed in Javarosa. The initial instance tree is created with its nested repeat(s), but subsequent repeats are not. 
 
 Stepping through creation of a repeat shows that in the template tree acquired in `FormDef.createNewRepeat`, the root has the expected descendants.
 However when called via `FormInstance.copyNode`, `TreeElement.deepCopy` fails to copy these descendants because their multiplicity is `INDEX_TEMPLATE` ie -2; even if it did they would not subsequently be indexable. 

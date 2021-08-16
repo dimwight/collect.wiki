@@ -1,7 +1,7 @@
 Proposal for resolving #4059 
 
 This is very much a draft PR, if only because it's on the wrong repository.
-I tried forking Javarosa but can't even build it as Checkstyle complains about Windows line endings. 
+I tried forking Javarosa but can't build it as Checkstyle complains about Windows line endings. 
 
 So as a workaround I've cloned to Collect the classes that seem to need attention, then committed my proposed changes. 
 This approach has at least the merit of being testable within Collect on the same terms as those described in the issue. 

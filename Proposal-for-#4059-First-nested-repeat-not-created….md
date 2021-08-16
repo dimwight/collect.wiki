@@ -17,7 +17,7 @@ The obvious solution is to clone the template tree while setting multiplicities 
 
 Both `FormInstance.copyNode` and `TreeElement.deepCopy` have multiple call sites, so modifying either will most likely (certainly?) result in regression.
 
-However in `FormDef.createNewRepeat`, we can pass to `FormInstance.copyNode` a copy of the template with multiplicities set, created using an analogue in `TreeElement` of `deepCopy`. (The subsequent copying in `FormInstance.copyNode` will then be redundant but harmless.)
+However in `FormDef.createNewRepeat`, we can pass to `FormInstance.copyNode` a copy of the template with multiplicities set, created using an analogue in `TreeElement` of `deepCopy`. (The subsequent copying in `FormInstance.copyNode` will then be harmlessly redundant.)
 
 This small change has the desired effect and should be safe from regression.
 

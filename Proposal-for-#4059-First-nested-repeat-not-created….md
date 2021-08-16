@@ -23,9 +23,9 @@ This small change has the desired effect and should be safe from regression.
 
 ## The code
 As noted above
-- the first commit is of clones of the two Javarosa classes - incidentally generating some tens of PMD complaints 
-- the second is of the proposed changes
-- the third is of the test class and form
+- the first commit clones the two Javarosa classes - incidentally generating some tens of PMD complaints 
+- the second makes the proposed changes
+- the third comprises the test class and form
 
 ## Testing
 `NestedRepeatTest` loads the form specified in `NestedRepeats.xlsx`, incidentally demonstrating that the fix works for at least one further level of nesting.

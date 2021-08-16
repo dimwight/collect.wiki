@@ -13,11 +13,11 @@ Stepping through creation of a repeat shows that in the template tree acquired i
 However when called via `FormInstance.copyNode`, `TreeElement.deepCopy` fails to copy these because their multiplicity is `INDEX_TEMPLATE` ie -2; even if it did they would not subsequently be indexable. 
 
 ## The fix
-The obvious solution is to clone the template tree and set multiplicities to `DEFAULT_MULTIPLICITY` ie 0: this will be correct for all nested repeats and the appropriate value for the repeat root is set in `FormInstance.copyNode`.
+The obvious solution is to clone the template tree and set multiplicities to `DEFAULT_MULTIPLICITY` ie 0: this will be correct for all nested repeats and the appropriate value for the repeat root is set in `copyNode`.
 
-Both `FormInstance.copyNode` and `TreeElement.deepCopy` have multiple call sites, so modifying either will most likely (certainly?) result in regression.
+Both `copyNode` and `deepCopy` have multiple call sites, so modifying either will most likely (certainly?) result in regression.
 
-However in `FormDef.createNewRepeat`, we can pass to `FormInstance.copyNode` a copy of the template with multiplicities set, created using an analogue in `TreeElement` of `deepCopy`. (The subsequent copying in `FormInstance.copyNode` will then be harmlessly redundant.)
+However in `createNewRepeat`, we can pass to `copyNode` a clone of the template with adjusted multiplicities, created using an analogue in `TreeElement` of `deepCopy`. (The subsequent copying in `FormInstance.copyNode` will then be harmlessly redundant.)
 
 This small change has the desired effect and should be safe from regression.
 

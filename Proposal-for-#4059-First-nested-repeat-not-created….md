@@ -17,7 +17,7 @@ The obvious solution is to clone the template tree and set multiplicities to `DE
 
 Both `copyNode` and `deepCopy` have multiple call sites, so modifying either will most likely (certainly?) result in regression.
 
-However in `createNewRepeat`, we can pass to `copyNode` a clone of the template with adjusted multiplicities, created using an analogue in `TreeElement` of `deepCopy`. (The subsequent copying in `FormInstance.copyNode` will then be harmlessly redundant.)
+However in `createNewRepeat`, we can pass to `copyNode` a clone of the template with adjusted multiplicities, created using an analogue in `TreeElement` of `deepCopy`. (The subsequent copying in `copyNode` will then be harmlessly redundant.)
 
 This small change has the desired effect and should be safe from regression.
 

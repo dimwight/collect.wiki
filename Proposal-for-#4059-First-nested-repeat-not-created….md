@@ -1,3 +1,10 @@
+Incidentally, being well aware there's a lot going on with Collect at the moment, I'm not expecting reviews of my offerings anytime soon. 
+
+When someone does have time to look at them, can I suggest in the following order? 
+- #4762 is childishly simple
+- #?4059 (this) is essentially simple but complicated by the repository issue
+- #4712 is a bit of a magnum opus, especially the testing
+
 Proposal for resolving #4059 
 
 This is very much a draft PR since it's on the wrong repository.

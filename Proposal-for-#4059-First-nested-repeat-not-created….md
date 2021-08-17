@@ -2,7 +2,7 @@ Incidentally, being well aware there's a lot going on with Collect at the moment
 
 When someone does have time to look at them, can I suggest in the following order? 
 - #4762 is childishly simple
-- #?4059 (this) is essentially simple but complicated by the repository issue
+- #4797 (this) is essentially simple but complicated by the repository issue
 - #4712 is a bit of a magnum opus, especially the testing
 
 Proposal for resolving #4059 

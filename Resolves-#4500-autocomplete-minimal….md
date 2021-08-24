@@ -44,7 +44,7 @@ Not only may the current behaviour confuse the user, it permits saving of incohe
 
 So a resolution to this issue must focus on resetting the answers for a complete cascade, rather than just ensuring that widgets reset when rendered. 
 
-## The update
+## The resolution
 
 #### Preparatory changes 
 `clearFollowingItemsetWidgets` in `SelectOneWidget`

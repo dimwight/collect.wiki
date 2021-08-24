@@ -1,3 +1,4 @@
+https://github.com/getodk/collect/pull/4712
 Resolves #4500
 
 This documents a revision of #4673 now closed.

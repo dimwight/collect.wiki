@@ -1,4 +1,4 @@
-Resolves #4500 (with _**updates**_ as below)
+Resolves #4500 (with _**updates**_ as below).
 
 This documents a revision of #4673 now closed.
 

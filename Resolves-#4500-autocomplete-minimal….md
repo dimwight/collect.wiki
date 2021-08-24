@@ -63,7 +63,7 @@ The new method (_now `doCascadeCheck`_):
 - Skips over interpolated questions - including unrelated selects as in the issue form
 - Like the code it derives from, has the helpful side-effect of resetting questions that are about to be hidden by an interpolated select
 
-_**UPDATE** Or in the case of field-lists, that have just been unhidden_
+_**UPDATE** Or in the case of field lists, that have just been unhidden_
 
 #### Field lists
 The basic fix aborts silently when the cascade is in a field list as in the issue form.

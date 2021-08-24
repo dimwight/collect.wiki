@@ -72,9 +72,7 @@ The basic fix aborts silently when the cascade is in a field list as in the issu
 
 In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
 
-In this improvement it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils`, and implementing the same algorithm as `checkFastExternalCascade`; except that hidden questions are reset when _unhidden_.
-
-_**UPDATE** Now also calls `doCascadeCheck`_
+In this improvement it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils`, and implementing the same algorithm as `checkFastExternalCascade` (_**UPDATE** Now by calling `doCascadeCheck`_); except that hidden questions are reset when _unhidden_.
 
 ## Testing
 The issue appears resolved as outlined above when changes are tested manually against the issue form (when [slightly modified ](https://github.com/getodk/collect/files/6768015/Entrevista_Nacimientos_Etnicos_filtro%2B.zip) with no cascade splitting between groups).

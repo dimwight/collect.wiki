@@ -1,9 +1,9 @@
 #### Widget sequences (one per view)
 `SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from a stub `clearFollowingItemsetWidgets`, of which it extends the original algorithm. 
 
-_UPDATE: now in turn not much more than a stub calling the `private` `doCascadeCheck` which implements the algorithm)_.
+_UPDATE now in turn not much more than a stub calling the `private` `doCascadeCheck` which does the heavy lifting)_.
 
-The new method (_ie `doCascadeCheck`_):
+The new method (_now `doCascadeCheck`_):
 - Detects fast external cascade members from their query strings
 - Returns at non-question or on encountering a new cascade
 - Skips over interpolated questions - including unrelated selects as in the issue form
@@ -15,6 +15,7 @@ The basic fix aborts silently when the cascade is in a field list as in the issu
 In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
 
 In this improvement it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils`, and implementing the same algorithm as `checkFastExternalCascade`; except that hidden questions are reset when _unhidden_.
+_UPDATE Now also calls `doCascadeCheck`, with exactly the same behaviour_
 
 # Design notes
 A lot of stuff here, but both [the issue](https://github.com/getodk/collect/issues/4500) and the proposed resolution have turned out to be quite complex. (_**UPDATE**_: resolution now somewhat less so).

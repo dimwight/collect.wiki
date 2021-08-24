@@ -59,7 +59,7 @@ So to start with I recycled `clearFollowingItemsetWidgets`:
 
 _**UPDATE** Now in turn not much more than a stub calling `doCascadeCheck` which does the heavy lifting_.
 
-The new method (_now `doCascadeCheck`_):
+The new method (_**UPDATE** Now `doCascadeCheck`_):
 - Detects fast external cascade members from their query strings
 - Returns at non-question or on encountering a new cascade
 - Skips over interpolated questions - including unrelated selects as in the issue form

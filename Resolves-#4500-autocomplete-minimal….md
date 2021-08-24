@@ -1,3 +1,5 @@
+Resolves #4500 (with _**updates**_ as below)
+
 This documents a revision of #4673 now closed.
 
 #### What has been done to verify that this works as intended?
@@ -121,5 +123,3 @@ The code makes use of new convenience methods in
 `FormEntryPage` that wrap useful formulations found in `FieldListUpdateTest`. 
 
 `SelectOneResetTest` can be validated by running against the current codebase and checking that it fails where expected. 
-Resolves #4500 (and _**updated**_ as below)
-

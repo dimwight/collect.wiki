@@ -25,7 +25,7 @@ Perhaps form design advice could specify the benefits and limitations of the imp
 
 -----
 # Design notes
-A lot of stuff here, but both [the issue](https://github.com/getodk/collect/issues/4500) and the proposed resolution have turned out to be quite complex - though the resolution has been progressively simplified in these revisions. 
+A lot of stuff here, as both [the issue](https://github.com/getodk/collect/issues/4500) and the proposed resolution have turned out to be quite complex - though the resolution has been progressively simplified in these revisions. 
 
 ## The issue
 A shout out to @aurdipas for a [form](https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx) that demonstrates clearly the undesired behaviour of selects with fast external itemsets. 
@@ -65,6 +65,7 @@ The latter method extends the algorithm from the current `clearFollowingItemsetW
 - detecting fast external cascade members from their query strings
 - returning at non-question or on encountering a new cascade
 - skipping interpolated questions - including unrelated selects as in the issue form
+
 Like the code it derives from, it has the helpful side-effect of resetting questions that are about to be hidden by an interpolated select.
 
 #### Field lists
@@ -72,7 +73,7 @@ _Updated in this revision_
 
 The new `checkFastExternalCascade` aborts silently when the cascade is in a field list as in the issue form, while in `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
 
-In this improvement it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` and (as of this revision) also calling `doCascadeCheck`; of which the side-effect in this context ais that hidden questions are reset when _unhidden_.
+In this improvement it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` and (as of this revision) also calling `doCascadeCheck`; of which the side-effect in a field list is that hidden questions are reset when _unhidden_.
 
 ## Testing
 The issue appears resolved as outlined above when changes are tested manually against the issue form (when [slightly modified ](https://github.com/getodk/collect/files/6768015/Entrevista_Nacimientos_Etnicos_filtro%2B.zip) with no cascade splitting between groups).

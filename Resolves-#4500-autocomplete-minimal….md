@@ -67,12 +67,10 @@ The latter method extends the algorithm from the current `clearFollowingItemsetW
 - skipping interpolated questions - including unrelated selects as in the issue form
 Like the code it derives from, it has the helpful side-effect of resetting questions that are about to be hidden by an interpolated select.
 
-_**UPDATE** Or in the case of field lists, that have just been unhidden_.
-
 #### Field lists
-The basic fix aborts silently when the cascade is in a field list as in the issue form.
+_Updated in this revision_
 
-In `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
+The new `checkFastExternalCascade` aborts silently when the cascade is in a field list as in the issue form, while in `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
 
 In this improvement it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils`, and implementing the same algorithm as `checkFastExternalCascade` (_**UPDATE** Now by calling `doCascadeCheck`_); except that hidden questions are reset when _unhidden_.
 

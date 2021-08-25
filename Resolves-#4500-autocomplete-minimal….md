@@ -25,7 +25,7 @@ Perhaps form design advice could specify the benefits and limitations of the imp
 
 -----
 # Design notes
-A lot of stuff here, as both [the issue](https://github.com/getodk/collect/issues/4500) and the proposed resolution have turned out to be quite complex - though the resolution has been progressively simplified as this PR has been revised. 
+A lot of stuff here, as both [the issue](https://github.com/getodk/collect/issues/4500) and the proposed resolution have turned out to be quite complex - though the resolution has been progressively simplified in revisions of this PR. 
 
 ## The issue
 A shout out to @aurdipas for a [form](https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx) that demonstrates clearly the undesired behaviour of selects with fast external itemsets. 

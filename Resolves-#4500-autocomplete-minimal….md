@@ -71,7 +71,7 @@ Like the code it derives from, it has the helpful side-effect of resetting quest
 #### Field lists
 _Updated in this revision_
 
-The new `checkFastExternalCascade` aborts silently when the cascade is in a field list as in the issue form, while in `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
+The new `checkFastExternalCascade` aborts silently when the cascade is in a field list as in the issue form; in `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
 
 In this improvement it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` and (as of this revision) also calling `doCascadeCheck`; of which the side-effect in a field list is that hidden questions are reset when _unhidden_.
 

@@ -59,9 +59,7 @@ So to start with I recycled `clearFollowingItemsetWidgets`:
 #### Widget sequences (one per view)
 _Updated in this revision_
 
-`SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from a stub `clearFollowingItemsetWidgets`, of which it 
-in the private `doCascadeCheck`.
-
+`SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from a stub `clearFollowingItemsetWidgets` and itself calling the private `doCascadeCheck`.
 
 The latter method extends the algorithm from the current `clearFollowingItemsetWidgets` by
 - detecting fast external cascade members from their query strings

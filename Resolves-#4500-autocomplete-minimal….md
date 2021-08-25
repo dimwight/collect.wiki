@@ -81,7 +81,7 @@ _Unchanged as of this revision_
 The issue appears resolved as outlined above when changes are tested manually against the issue form (when [slightly modified ](https://github.com/getodk/collect/files/6768015/Entrevista_Nacimientos_Etnicos_filtro%2B.zip) with no cascade splitting between groups).
 
 For formal testing there are numerous potential use cases, representing combinations of:
-- 2 types of itemset: internal (as a baseline) and fast external
+- 2 types of itemset: internal (as a baseline and to validate the testing code) and fast external
 - 4 appearances: plain, minimal, minimal autocomplete and just autocomplete (never used in practice?)
 - 5 contexts: top-level; simple and nested groups; simple and nested field lists
 

@@ -1,6 +1,6 @@
-Resolves #4500 (with _**updates**_ as below).
+Resolves #4500 
 
-This documents a revision of #4673 now closed.
+This documents a revision of #4712 now closed.
 
 #### What has been done to verify that this works as intended?
 Tested with new `SelectOneResetTest`.
@@ -25,7 +25,7 @@ Perhaps form design advice could specify the benefits and limitations of the imp
 
 -----
 # Design notes
-A lot of stuff here, but both [the issue](https://github.com/getodk/collect/issues/4500) and the proposed resolution have turned out to be quite complex (_**UPDATE** though the resolution not as complex as I first thought_). 
+A lot of stuff here, but both [the issue](https://github.com/getodk/collect/issues/4500) and the proposed resolution have turned out to be quite complex - though the resolution has been progressively simplified in these revisions. 
 
 ## The issue
 A shout out to @aurdipas for a [form](https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx) that demonstrates clearly the undesired behaviour of selects with fast external itemsets. 
@@ -47,6 +47,8 @@ So a resolution to this issue must focus on resetting the answers for a complete
 ## The resolution
 
 #### Preparatory changes 
+_Unchanged as of this revision_
+
 `clearFollowingItemsetWidgets` in `SelectOneWidget`
  sort of resets succeding cascade members, but hitherto there’s been no equivalent in `SelectOneMinimalWidget`. 
 
@@ -55,15 +57,17 @@ So to start with I recycled `clearFollowingItemsetWidgets`:
 - Called it from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
 
 #### Widget sequences (one per view)
-`SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from a stub `clearFollowingItemsetWidgets`, of which it extends the original algorithm. 
+_Updated in this revision_
 
-_**UPDATE** Now in turn not much more than a stub calling `doCascadeCheck` which does the heavy lifting_.
+`SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from a stub `clearFollowingItemsetWidgets`, of which it 
+in the private `doCascadeCheck`.
 
-The new method (_**UPDATE** now `doCascadeCheck`_):
-- Detects fast external cascade members from their query strings
-- Returns at non-question or on encountering a new cascade
-- Skips over interpolated questions - including unrelated selects as in the issue form
-- Like the code it derives from, has the helpful side-effect of resetting questions that are about to be hidden by an interpolated select
+
+The latter method extends the algorithm from the current `clearFollowingItemsetWidgets` by
+- detecting fast external cascade members from their query strings
+- returning at non-question or on encountering a new cascade
+- skipping interpolated questions - including unrelated selects as in the issue form
+Like the code it derives from, it has the helpful side-effect of resetting questions that are about to be hidden by an interpolated select.
 
 _**UPDATE** Or in the case of field lists, that have just been unhidden_.
 

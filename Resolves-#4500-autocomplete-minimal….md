@@ -73,7 +73,7 @@ _Updated in this revision_
 
 The new `checkFastExternalCascade` aborts silently when the cascade is in a field list as in the issue form; in `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
 
-In this improvement `FormEntryActivity` calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` and (as of this revision) also calling `doCascadeCheck`; of which the side-effect in a field list is that hidden questions are reset when _unhidden_.
+In this improvement `FormEntryActivity` calls `checkFastExternalCascadeInFieldList` also in `SelectOneWidgetUtils` and (as of this revision) also calling `doCascadeCheck`; of which the side-effect in a field list is that hidden questions are reset when _unhidden_.
 
 ## Testing
 _Unchanged as of this revision_

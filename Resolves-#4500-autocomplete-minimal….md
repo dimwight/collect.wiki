@@ -25,7 +25,7 @@ Perhaps form design advice could specify the benefits and limitations of the imp
 
 -----
 # Design notes
-A lot of stuff here, as both [the issue](https://github.com/getodk/collect/issues/4500) and the proposed resolution have turned out to be quite complex - though the resolution has been progressively simplified in these revisions. 
+A lot of stuff here, as both [the issue](https://github.com/getodk/collect/issues/4500) and the proposed resolution have turned out to be quite complex - though the resolution has been progressively simplified as this PR has been revised. 
 
 ## The issue
 A shout out to @aurdipas for a [form](https://github.com/getodk/collect/files/6246387/Entrevista_Nacimientos_Etnicos_filtro.xlsx) that demonstrates clearly the undesired behaviour of selects with fast external itemsets. 
@@ -61,9 +61,9 @@ _Updated in this revision_
 
 `SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from a stub `clearFollowingItemsetWidgets` and itself calling the private `doCascadeCheck`.
 
-The latter method extends the algorithm from the current `clearFollowingItemsetWidgets` by
+This last method extends the algorithm from the current `clearFollowingItemsetWidgets` by
 - detecting fast external cascade members from their query strings
-- returning at non-question or on encountering a new cascade
+- quitting at a non-question or on encountering a new cascade
 - skipping interpolated questions - including unrelated selects as in the issue form
 
 Like the code it derives from, it has the helpful side-effect of resetting questions that are about to be hidden by an interpolated select.
@@ -76,6 +76,8 @@ The new `checkFastExternalCascade` aborts silently when the cascade is in a fiel
 In this improvement it calls `checkFastExternalCascadeInFieldList`, also living in `SelectOneWidgetUtils` and (as of this revision) also calling `doCascadeCheck`; of which the side-effect in a field list is that hidden questions are reset when _unhidden_.
 
 ## Testing
+_Unchanged as of this revision_
+
 The issue appears resolved as outlined above when changes are tested manually against the issue form (when [slightly modified ](https://github.com/getodk/collect/files/6768015/Entrevista_Nacimientos_Etnicos_filtro%2B.zip) with no cascade splitting between groups).
 
 For formal testing there are numerous potential use cases, representing combinations of:
@@ -114,7 +116,7 @@ The workbook includes these supporting sheets:
 
 - The `Block` `enum` provides the appropriate strings for each `SectionVariant`.
 
-The single test method iterates through the variants, thus visiting all sections of the prefilled form and running logically equivalent tests against the context blocks comprising each section. 
+The single test method iterates through the variants, thus visiting all sections of the prefilled form and running logically equivalent tests on the context blocks comprising each section. 
 
 Tests are identified in the code as detailed in the workbook _asserts_ sheet. 
 

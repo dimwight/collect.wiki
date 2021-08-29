@@ -82,8 +82,8 @@ The issue appears resolved as outlined above when changes are tested manually ag
 
 For formal testing there are numerous potential use cases, representing combinations of:
 - 2 types of itemset: internal (as a baseline and to validate the testing code) and fast external
-- 4 appearances: plain, minimal, minimal autocomplete and just autocomplete (never used in practice?)
-- 5 contexts: top-level; simple and nested groups; simple and nested field lists
+- 4 appearances: plain, minimal, minimal autocomplete and just autocomplete (not used in practice?)
+- 5 contexts: top-level; simple and nested groups; simple and nested field lists (nested not used in practice?)
 
 ### Test form
 The [form](https://github.com/getodk/collect/files/6854731/selectOneReset.zip) derives from _[selectOneExternal.zip]( https://github.com/getodk/collect/files/5630004/selectOneExternal.zip)_ from #4258 - thanks @mmarciniak90. It covers

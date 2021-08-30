@@ -1,8 +1,8 @@
 https://github.com/getodk/collect/issues/3027
 
-FormHierarchyActivity.onQuestionClicked
-ODKView.setFocus
-fieldListActiveIndex
-FormController.getFieldListActiveIndex
-FormController.setFieldListActiveIndex
-
+`FormHierarchyActivity`
+`onQuestionClicked`
+`ODKView`
+`setFocus`
+`FormController`
+`fieldListActiveIndex`

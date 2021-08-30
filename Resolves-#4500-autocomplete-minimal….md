@@ -13,7 +13,7 @@ Improvement to behaviour from user perspective.
 No apparent regression risks. 
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-_[selectOneReset.zip](https://github.com/getodk/collect/files/6854731/selectOneReset.zip)_
+_[selectOneReset.zip]()_
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 Perhaps form design advice could specify the benefits and limitations of the improved behaviour?

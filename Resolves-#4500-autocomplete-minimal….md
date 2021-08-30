@@ -1,3 +1,50 @@
+## Testing
+_Updated for this revision_
+
+The issue appears resolved as outlined above when changes are tested manually against the issue form (when [slightly modified ]() with no cascade splitting between groups or nested field list).
+
+For formal testing there are numerous potential use cases, representing combinations of:
+- 2 types of itemset: internal (as a baseline and to validate the testing code) and fast external
+- 4 appearances: plain, minimal, minimal autocomplete and (not used in practice?) plain autocomplete
+- 2 contexts: widget sequences and field lists
+
+### Test form
+The [form]() derives from _[selectOneExternal.zip]( https://github.com/getodk/collect/files/5630004/selectOneExternal.zip)_ from #4258 - thanks @mmarciniak90. It covers
+- four cascade members - seems the maximum in practice
+- interpolated fields - actually relevance selects before last members as in the issue form
+- use cases broken up into
+  - sections covering each combination of itemset and appearance 
+  - each section split into blocks for each context
+
+The workbook includes these supporting sheets:
+
+- The _variants_ sheet defines section numbers in terms of the two itemset types and the two essentially different appearances.
+- The _asserts_ sheet records results of testing both before and after the update.
+- The _master_ sheet defines two functionally identical context blocks:
+  - _A_ - widget sequences (one per page)
+  - _B_ - field list
+- It includes two alternative **type** and four **appearance** columns, and prefills **defaults** ready for testing of reset behaviour.
+- These are propagated in the _survey_ sheet into sections testing the various combinations of appearances and itemsets.
+- For this draft PR the form implements just the four core variants:
+  - 0 and 1 - internal itemsets with plain and minimal appearances
+  - 2 and 3 - fast external itemsets
+
+### Test class
+`SelectOneResetTest` borrows extensively from `FieldListUpdateTest`. In each block it makes changes and asserts expected outcomes as set out in the workbook _asserts_ sheet. 
+
+- The `SectionVariant` `enum` combines an `itemset` based on the **type** of its section with an `appearance` from the **appearance**.  
+
+- The `Block` `enum` provides the appropriate strings for each `SectionVariant`.
+
+The single test method iterates through the variants, thus visiting all sections of the prefilled form and running logically equivalent tests on the context blocks comprising each section. 
+
+Tests are identified in the code as detailed in the workbook _asserts_ sheet. 
+
+The code makes use of new convenience methods in
+`FormEntryPage` that wrap useful formulations found in `FieldListUpdateTest`. 
+
+`SelectOneResetTest` can be validated by running against the current codebase and checking that it fails where expected. Its progress can be monitored by filtering the log on 'SelectOne' which also picks up the traces from `SelectOneWidgetUtils`.  
+
 Resolves #4500 
 
 This documents a revision of #4712 now closed.
@@ -75,52 +122,3 @@ The new `checkFastExternalCascade` aborts silently when the cascade is in a fiel
 
 In this improvement `FormEntryActivity` calls `checkFastExternalCascadeInFieldList`, also in `SelectOneWidgetUtils` and also (as of this revision) calling `doCascadeCheck`; of which the side-effect in a field list is that hidden questions are reset when _unhidden_.
 
-## Testing
-_Unchanged as of this revision_
-
-The issue appears resolved as outlined above when changes are tested manually against the issue form (when [slightly modified ](https://github.com/getodk/collect/files/6768015/Entrevista_Nacimientos_Etnicos_filtro%2B.zip) with no cascade splitting between groups).
-
-For formal testing there are numerous potential use cases, representing combinations of:
-- 2 types of itemset: internal (as a baseline and to validate the testing code) and fast external
-- 4 appearances: plain, minimal, minimal autocomplete and just autocomplete (not used in practice?)
-- 5 contexts: top-level; simple and nested groups; simple and nested field lists (nested not used in practice?)
-
-### Test form
-The [form](https://github.com/getodk/collect/files/6854731/selectOneReset.zip) derives from _[selectOneExternal.zip]( https://github.com/getodk/collect/files/5630004/selectOneExternal.zip)_ from #4258 - thanks @mmarciniak90. It covers
-- four cascade members - seems the maximum in practice
-- interpolated fields - actually relevance selects before last members as in the issue form
-- use cases broken up into
-  - sections covering each combination of itemset and appearance 
-  - each section split into blocks covering the contexts 
-
-The workbook includes these supporting sheets:
-
-- The _variants_ sheet defines section numbers in terms of the two itemset types and the two essentially different appearances.
-- The _asserts_ sheet records results of testing both before and after the update.
-- The _master_ sheet defines five functionally identical context blocks:
-  - _A_ - top level
-  - _B_ - simple group
-  - _C_ - nested group
-  - _D_ - field list
-  - _E_ - nested field list
-- It includes two alternative **type** and four **appearance** columns, and prefills **defaults** ready for testing of reset behaviour.
-- These are propagated in the _survey_ sheet into sections testing the various combinations of appearances and itemsets.
-- For this draft PR the form implements just the four core variants:
-  - 0 and 1 - internal itemsets with plain and minimal appearances
-  - 2 and 3 - fast external itemsets
-
-### Test class
-`SelectOneResetTest` borrows extensively from `FieldListUpdateTest`. In each block it makes changes and asserts expected outcomes as set out in the workbook _asserts_ sheet. 
-
-- The `SectionVariant` `enum` combines an `itemset` based on the **type** of its section with an `appearance` from the **appearance**.  
-
-- The `Block` `enum` provides the appropriate strings for each `SectionVariant`.
-
-The single test method iterates through the variants, thus visiting all sections of the prefilled form and running logically equivalent tests on the context blocks comprising each section. 
-
-Tests are identified in the code as detailed in the workbook _asserts_ sheet. 
-
-The code makes use of new convenience methods in
-`FormEntryPage` that wrap useful formulations found in `FieldListUpdateTest`. 
-
-`SelectOneResetTest` can be validated by running against the current codebase and checking that it fails where expected. Its progress can be monitored by filtering the log on 'SelectOne' which also picks up the traces from `SelectOneWidgetUtils`.  

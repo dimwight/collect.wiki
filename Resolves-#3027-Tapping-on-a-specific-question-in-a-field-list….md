@@ -4,10 +4,10 @@ https://github.com/getodk/collect/issues/3027
 
 ### Use cases
 
-- hierarchy to form entry
-- form entry back to hierarchy
-- scrolling through form entry
-- interaction in form entry
+### Hierarchy to form entry
+### Form entry back to hierarchy
+### Scrolling through form entry
+### Interaction in form entry
 
 `FormHierarchyActivity`  `onQuestionClicked`
 

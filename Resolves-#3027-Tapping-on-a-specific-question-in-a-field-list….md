@@ -18,7 +18,6 @@ https://github.com/getodk/collect/issues/3027
 
 ### Form entry back to hierarchy
 `FormEntryMenuDelegate` `onOptionsItemSelected`
-
 `item.getItemId() == R.id.menu_goto`
 
 ### Scrolling through form entry

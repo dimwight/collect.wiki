@@ -7,13 +7,7 @@ I've worked around this by adding to `FormController` a `fieldListActiveIndex` f
 
 Its setter `setFieldListActiveIndex` is obvious. Less obvious is that parameter `andClear` passed to `getFieldListActiveIndex` can will reset `fieldListActiveIndex`. Though this makes possible a NPE, this this seems to me preferable to the likelihood (which did actually occur) of an obscure bug caused by return of a valid but stale value. 
 
-
-Once the use case detailed in #3027 has been addressed as below, some others become apparent. 
-
-
-
-
-
+Once the use case detailed in #3027 has been addressed as below, others become apparent. 
 
 ### Hierarchy to form entry (original use case)
 In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldListActiveIndex` with its `index` parameter. 

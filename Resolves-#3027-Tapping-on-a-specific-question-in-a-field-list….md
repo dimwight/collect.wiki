@@ -1,19 +1,19 @@
 https://github.com/getodk/collect/issues/3027
 
 ## Design notes
-
-### Use cases
-
-### Hierarchy to form entry
+Key enabling change - 
 `FormController` `fieldListActiveIndex`
 `setFieldListActiveIndex`
-`getAndClearFieldListActiveIndex`
 
-`FormHierarchyActivity`  `onQuestionClicked`
-`setFieldListActiveIndex`
+`getFieldListActiveIndex` can be set with parameter `andClear` to reset `fieldListActiveIndex`. This clearly makes a NPE possible, but this seems preferable to an obscure bug caused by `getFieldListActiveIndex ` returning a valid but stale value. 
 
-`ODKView` `setFocus`
-`getAndClearFieldListActiveIndex`
+### Hierarchy to form entry
+
+
+In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldListActiveIndex`. 
+
+Then in `ODKView`, `setFocus` can call 
+`getFieldListActiveIndex`
 
 
 ### Form entry back to hierarchy

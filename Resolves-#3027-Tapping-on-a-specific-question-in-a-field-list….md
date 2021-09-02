@@ -5,7 +5,7 @@ Key enabling change -
 `FormController` `fieldListActiveIndex`
 `setFieldListActiveIndex`
 
-`getFieldListActiveIndex` can be set with parameter `andClear` to reset `fieldListActiveIndex`. This clearly makes a NPE possible, but this seems preferable to an obscure bug caused by `getFieldListActiveIndex ` returning a valid but stale value. 
+`getFieldListActiveIndex` can be set with parameter `andClear` to reset `fieldListActiveIndex`. This clearly makes a NPE possible, but this seems preferable to the likelihood (which did actually occur) of an obscure bug caused by `getFieldListActiveIndex ` returning a valid but stale value. 
 
 ### Hierarchy to form entry
 

@@ -1,7 +1,7 @@
 https://github.com/getodk/collect/issues/3027
 
 ## Design notes
-An oddity of `FormEntryView` is that when it indexes to a field-list group it doesn't then index into the questions within it. 
+An quirk of `FormEntryView` is that when it hits a field-list group it doesn't then index into the questions within it. 
 
 All resolutions depend on the addition to `FormController` of a `fieldListActiveIndex` field, which provides for an index to be passed between `FormHierarchyActivity` and `FormEntryView` activities.
 

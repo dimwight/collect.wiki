@@ -9,16 +9,14 @@ Its setter `setFieldListActiveIndex` is obvious. Less obvious is that parameter 
 
 Once the use case detailed in #3027 has been addressed as below, others become apparent. 
 
-### Hierarchy to form entry (original use case)
-In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldListActiveIndex` with its `index` parameter. Then in `ODKView`, `setFocus` can call `getFieldListActiveIndex` and set focus to the right widget. 
+### Use case 1 - Hierarchy to form entry 
+In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldListActiveIndex` with its `index` parameter. Then in `ODKView`, `setFocus` can call `getFieldListActiveIndex` and set focus to the appropriate question widget. 
 
+### Use case 2 - Form entry back to hierarchy
+Sorting out out 1 only makes it more obvious that having successfully focused on a question, returning to the `FormHierarchyActivity` doesn't retrace your previous steps. However in `FormEntryMenuDelegate`, when `onOptionsItemSelected` gets to `item.getItemId() == R.id.menu_goto` it can retrieve the index for the current question (in whichever way set - see cases 1, 3, 4) and 
 
-### Form entry back to hierarchy
-`FormEntryMenuDelegate` `onOptionsItemSelected`
-`item.getItemId() == R.id.menu_goto`
-
-### Scrolling through form entry
-### Interaction in form entry
+### Use case 1 - Scrolling through form entry
+### Use case 1 - Interaction in form entry
 
 
 

@@ -5,11 +5,15 @@ https://github.com/getodk/collect/issues/3027
 ### Use cases
 
 ### Hierarchy to form entry
+`FormController` `fieldListActiveIndex`
+
 `FormHierarchyActivity`  `onQuestionClicked`
+`setFieldListActiveIndex`
 
 `ODKView` `setFocus`
+`getAndClearFieldListActiveIndex`
 
-`FormController` `fieldListActiveIndex`
+
 ### Form entry back to hierarchy
 `FormEntryMenuDelegate` `onOptionsItemSelected`
 

@@ -10,10 +10,7 @@ Its setter `setFieldListActiveIndex` is obvious. Less obvious is that parameter 
 Once the use case detailed in #3027 has been addressed as below, others become apparent. 
 
 ### Hierarchy to form entry (original use case)
-In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldListActiveIndex` with its `index` parameter. 
-
-Then in `ODKView`, `setFocus` can call 
-`getFieldListActiveIndex`
+In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldListActiveIndex` with its `index` parameter. Then in `ODKView`, `setFocus` can call `getFieldListActiveIndex` and set focus to the right widget. 
 
 
 ### Form entry back to hierarchy

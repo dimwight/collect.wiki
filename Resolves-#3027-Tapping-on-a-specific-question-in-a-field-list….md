@@ -6,6 +6,8 @@ https://github.com/getodk/collect/issues/3027
 
 ### Hierarchy to form entry
 `FormController` `fieldListActiveIndex`
+`setFieldListActiveIndex`
+`getAndClearFieldListActiveIndex`
 
 `FormHierarchyActivity`  `onQuestionClicked`
 `setFieldListActiveIndex`

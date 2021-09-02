@@ -13,10 +13,10 @@ Once the use case detailed in #3027 has been addressed as below, others become a
 In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldListActiveIndex` with its `index` parameter. Then in `ODKView`, `setFocus` can call `getFieldListActiveIndex` and set focus to the appropriate question widget. 
 
 ### Use case 2 - Form entry back to hierarchy
-Sorting out out 1 only makes it more obvious that having successfully focused on a question, returning to the `FormHierarchyActivity` doesn't retrace your previous steps. However in `FormEntryMenuDelegate`, when `onOptionsItemSelected` gets to `item.getItemId() == R.id.menu_goto` it can retrieve the index for the current question (in whichever way set - see cases 1, 3, 4) and 
+Sorting out out 1 only makes it more obvious that having successfully focused on a question, returning to `FormHierarchyActivity` doesn't retrace your previous steps. However in `FormEntryMenuDelegate`, when `onOptionsItemSelected` gets to `item.getItemId() == R.id.menu_goto` it can retrieve the index for the current question (in whichever way set - see cases 1, 3, 4) and adjust the model index appropriately. 
 
-### Use case 1 - Scrolling through form entry
-### Use case 1 - Interaction in form entry
+### Use case 3 - Scrolling through form entry
+### Use case 4 - Interaction in form entry
 
 
 

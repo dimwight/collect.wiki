@@ -11,7 +11,7 @@ Its setter `setFieldListActiveIndex` is obvious. Less obvious is that
 Once the use case so clearly detailed by @lognaturel in #3027 has been addressed as below, others become hard to miss. 
 
 ### Use case 1 - Hierarchy to form entry 
-In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldListActiveIndex` with the `index` parameter. Then in `ODKView`, `setFocus` can call `getFieldListActiveIndex` and give focus to the appropriate question widget. 
+In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldListActiveIndex` with the `index` parameter. Then in `ODKView`, `setFocus` calls `getFieldListActiveIndex` and gives focus to the appropriate question widget. 
 
 ### Use case 2 - Form entry back to hierarchy
 Sorting out out the basic use case only makes it more obvious that having successfully focused on a question, returning to `FormHierarchyActivity` doesn't retrace your previous steps. However in `FormEntryMenuDelegate`, when `onOptionsItemSelected` gets to `menu_goto` it can retrieve with `getFieldListActiveIndex` the index for the current question (in whichever way set - see cases 1, 3, 4) and adjust the model index appropriately. 

@@ -8,7 +8,7 @@ I've worked around this by adding to `FormController` a `fieldListActiveIndex` f
 Its setter `setFieldListActiveIndex` is obvious. Less obvious is that 
 `getFieldListActiveIndex` resets `fieldListActiveIndex` by default, which minimises the chance (which has in fact occurred) of an obscure bug caused by a valid but stale value. 
 
-Once the use case detailed in #3027 has been addressed as below, others become apparent. 
+Once the use case so clearly detailed by @lognaturel in #3027 has been addressed as below, others become hard to miss. 
 
 ### Use case 1 - Hierarchy to form entry 
 In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldListActiveIndex` with the `index` parameter. Then in `ODKView`, `setFocus` can call `getFieldListActiveIndex` and give focus to the appropriate question widget. 

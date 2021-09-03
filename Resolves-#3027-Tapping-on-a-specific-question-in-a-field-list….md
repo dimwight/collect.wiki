@@ -17,7 +17,7 @@ In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldListActiveInd
 Sorting out out the basic use case only makes it more obvious that having successfully focused on a question, returning to `FormHierarchyActivity` doesn't retrace your previous steps. However in `FormEntryMenuDelegate`, when `onOptionsItemSelected` gets to `menu_goto` it can retrieve with `getFieldListActiveIndex` the index for the current question (in whichever way set - see cases 1, 3, 4) and adjust the model index appropriately. 
 
 ### Use case 3 - Scrolling through form entry
-And what if the user scrolls up and down then clicks _Go to Prompt_, but `FormHierarchyActivity` doesn't respond to this change in attention? The fix to this is more complicated, starting in `SwipeHandler` where in `onScroll` a `Timer` and `TimerTask` wait for scrolling to stop before calling the new `onViewScrolled` in `ODKView`. This takes a guess at the new focus of the user's attention by calling `setFieldListActiveIndex` for the first question where the top label is  least partially visible. 
+And what if the user scrolls up and down then clicks _Go to Prompt_, but `FormHierarchyActivity` doesn't respond to this change in attention? The fix to this is more complicated, starting in `SwipeHandler` where in `onScroll` a `Timer` and `TimerTask` wait for scrolling to stop before calling the new `onViewScrolled` in `ODKView`. This takes a guess at the latest focus of the user's attention by calling `setFieldListActiveIndex` for the first question where the top label is  least partially visible. 
 ### Use case 4 - Interaction in form entry
 
 

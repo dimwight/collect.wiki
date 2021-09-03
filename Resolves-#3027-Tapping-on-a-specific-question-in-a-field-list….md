@@ -5,7 +5,8 @@ An quirk of `FormEntryView` is that when it hits a field-list group it doesn't t
 
 I've worked around this by adding to `FormController` a `fieldListActiveIndex` field, which can be used to record an index within a field-list group that can then be passed between `FormHierarchyActivity` and `FormEntryView` activities.
 
-Its setter `setFieldListActiveIndex` is obvious, less obvious is that `andClear` passed to `getFieldListActiveIndex` can reset `fieldListActiveIndex`. Though this makes possible a `null` return, this seems to me preferable to the potential (which did actually occur) for an obscure bug caused by return of a valid but stale value. 
+Its setter `setFieldListActiveIndex` is obvious, less obvious is that 
+`getFieldListActiveIndex` resets `fieldListActiveIndex` by default. Though this makes possible a `null` return, this seems to me preferable to the potential (which has in fact occurred) for obscure bugs caused by return of a valid but stale value. 
 
 Once the use case detailed in #3027 has been addressed as below, others become apparent. 
 

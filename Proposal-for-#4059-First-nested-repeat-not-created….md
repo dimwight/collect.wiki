@@ -4,12 +4,13 @@ To be exact, I
 1. Followed instructions at
 https://github.com/getodk/javarosa,
 to fork and download project to Intellij.
-2. Ran Gradle build
+2. Ran `gradle build`
 3. Execution failed for task ':checkstyleJmh'.
-> Checkstyle rule violations were found. See the report at: file:///C:/Users/dimwi/javarosa/build/reports/checkstyle/jmh.html
-Do not use Windows line endings
+> Checkstyle rule violations were found. L
+See the report at: file:///...jmh.html
   Checkstyle files with violations: 18
   Checkstyle violations by severity: [error:1984]
+Do not use Windows line endings
 
 
 

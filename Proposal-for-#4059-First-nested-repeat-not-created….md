@@ -1,16 +1,17 @@
 >  a clean check out or only once you've added/changed code? 
 
-To be exact, I
-1. Followed instructions at
+To be exact, 
+1. I followed instructions at
 https://github.com/getodk/javarosa,
 to fork and download project to Intellij.
-2. Ran `gradle build`
-3. Task failed with these messages:
+2. I ran `gradle build`.
+3. The build failed with these messages:
 
 >Execution failed for task ':checkstyleJmh'.
-> Checkstyle rule violations were found. See the report at: file:///...jmh.html
+>Checkstyle rule violations were found. See the report at: file:///...jmh.html
 >Checkstyle files with violations: 18
 >Checkstyle violations by severity: [error:1984]
+
 All the errors were `Do not use Windows line endings`
 
 

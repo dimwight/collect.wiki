@@ -5,12 +5,14 @@ To be exact, I
 https://github.com/getodk/javarosa,
 to fork and download project to Intellij.
 2. Ran `gradle build`
-3. Execution failed for task ':checkstyleJmh'.
+3. Task failed with these messages:
+
+>Execution failed for task ':checkstyleJmh'.
 > Checkstyle rule violations were found. 
 
-See the report at: file:///...jmh.html
-Checkstyle files with violations: 18
-Checkstyle violations by severity: [error:1984]
+>See the report at: file:///...jmh.html
+>Checkstyle files with violations: 18
+>Checkstyle violations by severity: [error:1984]
 Do not use Windows line endings
 
 

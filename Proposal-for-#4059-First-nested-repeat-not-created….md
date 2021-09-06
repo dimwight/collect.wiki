@@ -1,9 +1,17 @@
-Incidentally, being well aware there's a lot going on with Collect at the moment, I'm not expecting reviews of my offerings anytime soon. 
+>  a clean check out or only once you've added/changed code? 
 
-When someone does have time to look at them, can I suggest in the following order? 
-- #4762 is childishly simple
-- #4797 (this) is essentially simple but complicated by the repository issue
-- #4712 is a bit of a magnum opus, especially the testing
+To be exact, I
+1. Followed instructions at
+https://github.com/getodk/javarosa,
+to fork and download project to Intellij.
+2. Ran Gradle build
+3. Execution failed for task ':checkstyleJmh'.
+> Checkstyle rule violations were found. See the report at: file:///C:/Users/dimwi/javarosa/build/reports/checkstyle/jmh.html
+Do not use Windows line endings
+  Checkstyle files with violations: 18
+  Checkstyle violations by severity: [error:1984]
+
+
 
 Proposal for resolving #4059 
 

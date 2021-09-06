@@ -9,7 +9,9 @@ to fork and download project to Intellij.
 
 >Execution failed for task ':checkstyleJmh'.
 >Checkstyle rule violations were found. See the report at: file:///...jmh.html
+
 >Checkstyle files with violations: 18
+
 >Checkstyle violations by severity: [error:1984]
 
 All the errors were `Do not use Windows line endings`

@@ -16,6 +16,8 @@ to fork and download project to Intellij.
 
 All the errors were `Do not use Windows line endings`
 
+To my eye the most appropriate solution would be to remove Checkstyle from the build, is this not possible?
+
 
 
 Proposal for resolving #4059 

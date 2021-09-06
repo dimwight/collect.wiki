@@ -9,11 +9,8 @@ to fork and download project to Intellij.
 > Checkstyle rule violations were found. 
 
 See the report at: file:///...jmh.html
-
 Checkstyle files with violations: 18
-
 Checkstyle violations by severity: [error:1984]
-
 Do not use Windows line endings
 
 

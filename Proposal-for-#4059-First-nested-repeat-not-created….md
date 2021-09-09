@@ -21,8 +21,8 @@ So I tried the following:
 1. Deleted my _javarosa_ project and cloned it again. 
 1. Ran `build` which now passes both Checkstyle tasks. 
 
-So now I can close this PR with thanks for your assistance, having opened #? on the right repository. 
-
+So now I can close this PR with thanks for your assistance, having raised Javarosa #? based on 
+your #4059
 ----------------------------------------------------------------
 
 

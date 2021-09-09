@@ -1,22 +1,12 @@
->  a clean check out or only once you've added/changed code? 
+Turns out your suggestions were helpful in that they put me on the right track, however the actual anwer came out different. 
 
-To be exact, 
-1. I followed instructions at
-https://github.com/getodk/javarosa,
-to fork and download project to Intellij.
-2. I ran `gradle build`.
-3. The build failed with these messages:
+On the principle of RTFM if all else files, I dived into the daunting Git book and found at https://git-scm.com/docs/git-config the following: 
+> core.autocrlf
 
->Execution failed for task ':checkstyleJmh'.
->Checkstyle rule violations were found. See the report at: file:///...jmh.html
+>Setting this variable to "true" is the same as setting the text attribute to "auto" on all files and core.eol to "crlf". Set to true if you want to have CRLF line endings in your working directory and the repository has LF line endings. _This variable can be set to input, in which case no output conversion is performed_.
 
->Checkstyle files with violations: 18
+So it didn't look like it would do the trick. 
 
->Checkstyle violations by severity: [error:1984]
-
-All the errors were `Do not use Windows line endings`
-
-To my eye the most appropriate solution would be to remove Checkstyle from the build, is this not possible?
 
 
 

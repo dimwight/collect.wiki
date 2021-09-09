@@ -3,15 +3,21 @@ Turns out your suggestions were helpful in that they put me on the right track, 
 On the principle of RTFM if all else fails, I dived into the daunting Git book and found at https://git-scm.com/docs/git-config the following: 
 > core.autocrlf
 
->Setting this variable to "true" is the same as setting the text attribute to "auto" on all files and core.eol to "crlf". Set to true if you want to have CRLF line endings in your working directory and the repository has LF line endings. _This variable can be set to input, in which case no output conversion is performed_.
+>Setting this variable to "true" is the same as setting the text attribute to "auto" on all files and core.eol to "crlf". Set to true if you want to have CRLF line endings in your working directory and the repository has LF line endings. This variable can be set to input, in which case no output conversion is performed.
 
 So it didn't look like it would do the trick as it makes no promises about working files which are what Checkstyle fails on. 
 
 However on the same page is the following:
 >core.eol
 
->Sets the line ending type to use in the working directory for files that are marked as text (either by having the text attribute set, or by having text=auto and Git auto-detecting the contents as text). 
-Alternatives are lf, crlf and native, which uses the platform’s native line ending. 
+>Sets the line ending type to use in the working directory for files that are marked as text (either by having the text attribute set, or by having text=auto and Git auto-detecting the contents as text). Alternatives are lf, crlf and native, which uses the platform’s native line ending. 
+
+So I tried `git config --global core.eol lf` which got me past both Checkstyle tasks.
+
+
+
+
+
 
 
 

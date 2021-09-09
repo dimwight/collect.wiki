@@ -7,7 +7,7 @@ On the principle of RTFM if all else fails, I searched the Git book for `autocrl
 
 However this makes no promises about working files which are what Checkstyle was failing on. 
 
-However on the same page is the following:
+But then on the same page is the following:
 >core.eol
 >
 >Sets the _line ending type to use in the working directory_ for files that are marked as text (either by having the text attribute set, or by having text=auto and Git auto-detecting the contents as text). Alternatives are _lf_ ...this value is ignored if core.autocrlf is set to true or input

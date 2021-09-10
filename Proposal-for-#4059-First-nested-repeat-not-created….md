@@ -18,9 +18,8 @@ This seemed much more promising and indeed does the trick.
 So now I was ready to close this PR with thanks for your assistance, except that as a next stage I wanted to test my updated Javarosa code in Collect as described above. 
 
 Unfortunately [these instructions](https://github.com/getodk/collect#debugging-javarosa)
-tripped me up at step 2 with the issue described [here]
-(https://stackoverflow.com/questions/63227624/import-source-code-module-in-android-studio-is-not-working). 
-In the absence of any error message it does seem likely that I need to prepare my Javarosa folder somehow before trying to import it. 
+tripped me up at step 2 with the issue described [here](https://stackoverflow.com/questions/63227624/import-source-code-module-in-android-studio-is-not-working). 
+In the absence of any error message it does seem likely that I need to prepare my Javarosa folder somehow before trying to import into Collect. 
 
 Any thoughts?
 

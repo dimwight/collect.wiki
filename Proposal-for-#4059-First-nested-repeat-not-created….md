@@ -15,8 +15,7 @@ ignored if core.autocrlf is set to true or input
 
 This seemed much more promising and indeed does the trick.
 
-So now I can close this PR with thanks for your assistance, having raised Javarosa #? based on 
-your #4059
+So now I was ready to close this PR with thanks for your assistance, except that as a next stage I wanted to test my updated Javarosa code in Collect as described above. Unfortunately following the instructions at ? brings me up against another problem, well described [here]( https://stackoverflow.com/questions/63227624/import-source-code-module-in-android-studio-is-not-working)
 
 ----------------------------------------------------------------
 

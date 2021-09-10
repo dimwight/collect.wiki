@@ -1,6 +1,6 @@
 Turns out your suggestions were helpful in that they put me on the right track, however the actual anwer came out different. 
 
-On the principle of RTFM if all else fails, I searched the Git book for `autocrlf` and found at https://git-scm.com/docs/git-config the following: 
+On looking `autocrlf` up in the Git book I found at https://git-scm.com/docs/git-config the following: 
 
 > _core.autocrlf_...Setting this variable to "true" is the same as setting the text attribute to "auto" on all files and core.eol to "crlf"... 
 to have CRLF line endings in your working directory... 
@@ -15,7 +15,16 @@ ignored if core.autocrlf is set to true or input
 
 This seemed much more promising and indeed does the trick.
 
-So now I was ready to close this PR with thanks for your assistance, except that as a next stage I wanted to test my updated Javarosa code in Collect as described above. Unfortunately following the instructions at ? brings me up against another problem, well described [here]( https://stackoverflow.com/questions/63227624/import-source-code-module-in-android-studio-is-not-working)
+So now I was ready to close this PR with thanks for your assistance, except that as a next stage I wanted to test my updated Javarosa code in Collect as described above. 
+
+Unfortunately following [these instructions](https://github.com/getodk/collect#debugging-javarosa)
+brings me up against another problem, well described [here]
+(https://stackoverflow.com/questions/63227624/import-source-code-module-in-android-studio-is-not-working). 
+In the absence of any error message it does seem likely that I need to prepare my Javarosa folder somehow before trying to import it?
+
+Any thoughts?
+
+
 
 ----------------------------------------------------------------
 

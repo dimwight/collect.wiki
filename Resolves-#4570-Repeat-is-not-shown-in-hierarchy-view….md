@@ -5,7 +5,8 @@ In `FormHierarchyActivity`, when `refreshView` hits `EVENT_REPEAT` it is ready t
 
 Before proceeding either way it checks if the repeat is empty. If it is,
 - in case _A_, the current logic assumes that if the first repeat in a group is empty, any subsequent repeats will be as well and the whole group should be skipped. 
-- in case _B_ it should clearly skip the empty repeat which has no content to display or edit
+- in case _B_ it should clearly skip the empty repeat which has no content to display or edit. 
+
 Issue #4570 addressed in this PR arises from the corner case _A_
 where repeats derive from a multiple select. The first may well be empty while those following are not - the group should definitely be displayed. 
 

@@ -1,7 +1,7 @@
 Please note that I've updated the PR as follows.
-- In `FormHierarchyActivity`, `refreshView` has
-- In `FormHierarchyTest`, `empty_first_repeat`  has
-- In _empty_first_repeat.xml_ has
+- In `FormHierarchyActivity`, `refreshView` has been lightly reworked to make the logic clearer.
+- In `FormHierarchyTest`, `empty_first_repeat` (just a placeholder for a more descriptive name) has been extended to check inside the group picker.
+- In _empty_first_repeat.xml_ the choice list has been truncated to simplify debugging.
 #
 Hi @seadowg, an overview as promised of the issue and my proposed resolution. 
 

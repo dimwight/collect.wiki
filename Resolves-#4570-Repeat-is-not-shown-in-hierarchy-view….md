@@ -1,10 +1,7 @@
 Please note that I've updated the PR as follows.
-#### _empty_first_repeat.xml_ 
-has
-#### `FormHierarchyTest` 
-has
-#### `FormHierarchyActivity` 
-has
+-  In `FormHierarchyActivity`, `refreshView` has
+- `FormHierarchyTest` has
+- _empty_first_repeat.xml_ has
 #
 Hi @seadowg, an overview as promised of the issue and my proposed resolution. 
 

@@ -1,6 +1,4 @@
-Hi @seadowg, an overview as promised of the issue and my proposed resolution.
-
-Anyway, here's what I think is going on.
+Hi @seadowg, an overview as promised of the issue and my proposed resolution. 
 
 In `FormHierarchyActivity`, when `refreshView` hits `EVENT_REPEAT` it is ready to add a `HierarchyElement` for one of two cases.
 

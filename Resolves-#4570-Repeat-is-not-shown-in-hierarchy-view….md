@@ -1,7 +1,7 @@
 Please note that I've updated the PR as follows.
--  In `FormHierarchyActivity`, `refreshView` has
-- `FormHierarchyTest` has
-- _empty_first_repeat.xml_ has
+- In `FormHierarchyActivity`, `refreshView` has
+- In `FormHierarchyTest`, `empty_first_repeat`  has
+- In _empty_first_repeat.xml_ has
 #
 Hi @seadowg, an overview as promised of the issue and my proposed resolution. 
 

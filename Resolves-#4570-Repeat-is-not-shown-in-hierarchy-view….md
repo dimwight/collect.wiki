@@ -9,7 +9,7 @@ Before proceeding either way `refreshView` checks if the repeat is empty. If it 
 - in case _A_, the current logic assumes that if the first repeat in a group is empty, any subsequent repeats will be as well so the whole group should be skipped. 
 - in case _B_ it should clearly skip the empty repeat which has no content to display or edit. 
 
-Issue #4570 arises from the corner case _A_
+Issue #4570 arises from the corner case of _A_
 where repeats derive from a multiple select. The first may well be empty while those following are not - the group should definitely be displayed. 
 
 For this PR the existing logic is refined such that the first repeat is never skipped even when empty, so its group is always displayed. The unlikely case that all repeats in a group are empty simply results in a harmless (and maybe expressive) empty picker. 

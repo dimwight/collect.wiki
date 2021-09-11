@@ -1,7 +1,7 @@
 Please note that I've updated the PR as follows.
-`empty_first_repeat.xml`
-`FormHierarchyTest`
-`FormHierarchyActivity`
+#### _empty_first_repeat.xml_ has
+#### `FormHierarchyTest` has
+#### `FormHierarchyActivity` has
 #
 Hi @seadowg, an overview as promised of the issue and my proposed resolution. 
 

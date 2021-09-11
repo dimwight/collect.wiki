@@ -1,14 +1,14 @@
-In FormHierarchyActivity, when refreshView hits EVENT_REPEAT L598/604 it is ready to add a HierarchyElement for one of two cases.
+In `FormHierarchyActivity`, when `refreshView` hits `EVENT_REPEAT` it is ready to add a `HierarchyElement` for one of two cases.
 
-- A - (the default) if the repeat is the first in its group, display the group details L649ff
-- or B - (set by shouldShowRepeatGroupPicker) display the repeat in a picker view L623ff
+- _A_ (the default) if the repeat is the first in its group, display the group details; or
+- _B_ (set by `shouldShowRepeatGroupPicker()`) display the repeat in a picker view.
 Before proceeding either way it checks if the repeat is empty. If it is,
-- in case A, the current logic assumes that if the first repeat in a group is empty, any subsequent repeats will be as well and the whole group should be skipped. 
-- in case B it should clearly skip the empty repeat which has no content to display or edit
-The issue addressed in this PR arises in the corner case A
-where repeats derive from a multiple select. The first can easily be empty while those following are not, and the group should definitely be displayed. 
+- in case _A_, the current logic assumes that if the first repeat in a group is empty, any subsequent repeats will be as well and the whole group should be skipped. 
+- in case _B_ it should clearly skip the empty repeat which has no content to display or edit
+Issue #4570 addressed in this PR arises from the corner case _A_
+where repeats derive from a multiple select. The first may well be empty while those following are not - the group should definitely be displayed. 
 
-For this PR the logic is modified to ensure that the first repeat is never skipped even when empty, so its group is always displayed. The unlikely case that all repeats in a group are empty simply results in a harmless (and maybe expressive) empty picker. 
+For this PR the existing logic is refined such that the first repeat is never skipped even when empty, so its group is always displayed. The unlikely case that all repeats in a group are empty simply results in a harmless (and maybe expressive) empty picker. 
 
 #
 Closes #4570?

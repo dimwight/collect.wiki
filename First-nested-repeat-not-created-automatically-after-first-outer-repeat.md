@@ -2,7 +2,7 @@ I had a thought - switch to the instructions for building a jar and referencing 
 1. To start with I deliberately broke the Collect build by opening _Dependencies.kt_ and changing the value of `javarosa` to the name of my new jar.
 1. In _collect_app/build.gradle_, found the `dependencies` section.
 1. Took a guess that I needed to update the `implementation(Dependencies.javarosa)` block. 
-1. Pasted in the suggested code, deliberately not changing the dummy path and hoping for just a complaint about the bad path
+1. Pasted in the suggested code, deliberately not changing the dummy path and hoping for just a complaint about the bad path.
 1. Instead got `Could not find method compile()`.
 
 #

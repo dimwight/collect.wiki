@@ -1,4 +1,4 @@
-I had a thought - switch to the instructions for building a jar and referencing it in Collect. I built my jar, but didn't get on with setting the path.
+I had a thought - switch to the instructions for building a jar and referencing it in Collect. I built my jar, but didn't succeed in setting the path.
 1. To start with I deliberately broke the Collect build by opening _Dependencies.kt_ and changing the value of `javarosa` to the name of my new jar.
 1. In _collect_app/build.gradle_, found the `dependencies` section.
 1. Took a guess that I needed to update the `implementation(Dependencies.javarosa)` block. 

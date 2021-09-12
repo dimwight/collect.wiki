@@ -5,7 +5,7 @@ I had a thought - switch to the instructions for building a jar and referencing 
 1. Pasted in the suggested code, deliberately not changing the dummy path and hoping for just a complaint about the bad path.
 1. Instead got `Could not find method compile()`.
 1. [Apparently](https://stackoverflow.com/questions/20700053/how-to-add-local-jar-file-dependency-to-build-gradle-file/20700183#20700183) 
- "Gradle updates have deprecated `compile` ...in favor of `implementation` ..."
+ "Gradle updates have deprecated `compile` ...in favor of `implementation` ..." which suggests the instructions are a bit dated.
 
 #
 I'm raising this because I looked at Collect #4059 and it seems the solution is indeed on the Javarosa side. 

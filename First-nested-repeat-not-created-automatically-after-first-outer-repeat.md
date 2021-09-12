@@ -1,6 +1,7 @@
 I had a thought - try the instructions for building a jar and referencing it in Collect. I built my jar, but didn't get on with setting the path in _build.gradle_ (presumably the one in _collect_app_ is meant?).
 1. Found the `dependencies` section.
-1. Pasted in the suggested code >`compile files('/path/to/javarosa/build/libs/javarosa-x.y.z-SNAPSHOT.jar')`
+1. Pasted in the suggested code 
+>`compile files('/path/to/javarosa/build/libs/javarosa-x.y.z-SNAPSHOT.jar')`
 
 #
 I'm raising this because I looked at Collect #4059 and it seems the solution is indeed on the Javarosa side. 

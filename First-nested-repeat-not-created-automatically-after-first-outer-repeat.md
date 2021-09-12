@@ -1,4 +1,4 @@
-I had a thought - try the instructions for building a jar and referencing it in collect. I built my jar, but didn't get on with setting the path in Collect.
+I had a thought - try the instructions for building a jar and referencing it in Collect. I built my jar, but didn't get on with setting the path in build.gradle (presumably the one in collect_app is meant?).
 #
 I'm raising this because I looked at Collect #4059 and it seems the solution is indeed on the Javarosa side. 
 

@@ -2,7 +2,8 @@ I had a thought - try the instructions for building a jar and referencing it in 
 1. Found the `dependencies` section.
 1. Pasted in the suggested code, deliberately not changing the dummy path:
 >`compile files('/path/to/javarosa/build/libs/javarosa-x.y.z-SNAPSHOT.jar')`
-1. Hoped for a complaint about the bad path, but got instead 
+1. Hoped for just a complaint about the bad path, but got instead 
+>`Could not find method compile()`
 
 #
 I'm raising this because I looked at Collect #4059 and it seems the solution is indeed on the Javarosa side. 

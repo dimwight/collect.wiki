@@ -9,7 +9,7 @@ Tested with new `SelectOneResetTest`.
 See design notes below.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-Improvement to behaviour from user perspective. 
+More logical behaviour from user perspective. 
 No apparent regression risks. 
 
 #### Do we need any specific form for testing your changes? If so, please attach one.

@@ -114,7 +114,7 @@ The workbook includes these supporting sheets:
 
 The single test method iterates through the variants, thus visiting all sections of the prefilled form and running logically equivalent tests on the context blocks comprising each section. 
 
-Tests are identified in the code as detailed in the workbook _asserts_ sheet. 
+Tests are identified in the code as detailed in the workbook _asserts_ sheet. The test code makes allowance for the failure of standard selects to reset on hide/unhide (asserts (A|B)1e).
 
 The code makes use of new convenience methods in
 `FormEntryPage` that wrap useful formulations found in `FieldListUpdateTest`. 

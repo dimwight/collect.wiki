@@ -49,8 +49,7 @@ So a resolution to this issue must focus on resetting the answers for a complete
 #### Preparatory changes 
 _Unchanged as of this revision_
 
-`clearFollowingItemsetWidgets` in `SelectOneWidget`
- sort of resets succeding cascade members, but hitherto there’s been no equivalent in `SelectOneMinimalWidget`. 
+In `SelectOneWidget`, `clearFollowingItemsetWidgets` sort of resets succeding cascade members, but hitherto there’s been no equivalent in `SelectOneMinimalWidget`. 
 
 So to start with I recycled `clearFollowingItemsetWidgets`:
 - Pulled it up to `ItemsWidget`

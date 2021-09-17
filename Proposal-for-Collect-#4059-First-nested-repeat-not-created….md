@@ -1,4 +1,4 @@
-Closes Collect #4059
+Addresses Collect #4059
 
 #### What has been done to verify that this works as intended?
 

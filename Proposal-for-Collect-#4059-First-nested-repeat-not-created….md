@@ -1,3 +1,7 @@
+Hi @seadowg, you may like to know that I eventually worked out something that in the latest AS version works quite elegantly. Can document this if anyone is interested. 
+
+Since #4059 was yours originally, do take a look at the revised version of this PR now on JR as #?
+###
 Addresses Collect #4059
 
 #### What has been done to verify that this works as intended?

@@ -9,7 +9,7 @@ Addresses Collect #4059
 Verified in Collect as described in (closed) #4797. 
 
 #### Why is this the best possible solution? Were any other approaches considered?
-Seems a natural and effective fix for the issue raised.
+Seems a natural and effective fix for the issue raised: no evident fix in Collect.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Now behaves as a user would naturally expect; code changes have been deliberately isolated (see **Design notes** below) to avoid regression risk.

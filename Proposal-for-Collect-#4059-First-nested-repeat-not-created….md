@@ -9,9 +9,10 @@ Addresses Collect #4059
 Verified in Collect as described in (closed) #4797. 
 
 #### Why is this the best possible solution? Were any other approaches considered?
-Seems a n
+Seems a natural and effective fix for the issue raised.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
+Now behaves as a user would naturally expect;
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
 

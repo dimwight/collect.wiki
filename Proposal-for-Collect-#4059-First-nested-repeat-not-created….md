@@ -12,7 +12,7 @@ Verified in Collect as described in (closed) #4797.
 Seems a natural and effective fix for the issue raised.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-Now behaves as a user would naturally expect;
+Now behaves as a user would naturally expect; code changes have been deliberately isolated (see **Design notes** below) to avoid regression risk.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
 

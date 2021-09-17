@@ -1,37 +1,14 @@
-Turns out your suggestions were helpful in that they put me on the right track, however the actual anwer came out different. 
+Closes Collect #4059
 
-On looking `autocrlf` up in the Git book I found at https://git-scm.com/docs/git-config the following: 
+#### What has been done to verify that this works as intended?
 
-> _core.autocrlf_...Setting this variable to "true" is the same as setting the text attribute to "auto" on all files and core.eol to "crlf"... 
-to have CRLF line endings in your working directory... 
-can be set to _input_, in which case no output conversion is performed.
+#### Why is this the best possible solution? Were any other approaches considered?
 
-So this makes no promises about working files which are what Checkstyle was failing on. 
+#### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 
-But on the same page is the following:
->_core.eol_...
-Sets the line ending type to use in the working directory for files that are marked as text... 
-ignored if core.autocrlf is set to true or input
+#### Do we need any specific form for testing your changes? If so, please attach one.
 
-This seemed much more promising and indeed does the trick.
-
-So now I was ready to close this PR with thanks for your assistance, except that as a next stage I wanted to test my updated Javarosa code in Collect.
-
-Unfortunately [these instructions](https://github.com/getodk/collect#debugging-javarosa)
-tripped me up at step 2 with the issue described [here](https://stackoverflow.com/questions/63227624/import-source-code-module-in-android-studio-is-not-working). 
-In the absence of any error message it does seem likely that I need to prepare my Javarosa folder somehow before trying to import into Collect. 
-
-Any thoughts?
-
-
-
-----------------------------------------------------------------
-
-
-
-
-
-
+#### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 
 Proposal for resolving #4059 
 

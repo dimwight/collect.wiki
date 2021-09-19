@@ -14,8 +14,7 @@ Now behaves as a user would naturally expect; code changes have been deliberatel
 Defined in _[NestedRepeats.xlsx](https://github.com/getodk/collect/files/7000892/NestedRepeats.xlsx)_ (derived from @seadowg form in #4059)
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
-Don't think so.
-
+No update needed?
 ### The issue
 Logging the state of the form instance shows that the key code is in JR. The initial instance tree is created with its nested repeat(s), but subsequent repeats are not. 
 

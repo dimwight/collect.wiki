@@ -1,3 +1,29 @@
+## Design notes
+
+### The issue
+Logging the state of the form instance shows that the crucial code is indeed in Javarosa. The initial instance tree is created with its nested repeat(s), but subsequent repeats are not. 
+
+Stepping through creation of a repeat shows that in the template tree acquired in `FormDef.createNewRepeat` the root has the right descendants.
+However when called via `FormInstance.copyNode`, `TreeElement.deepCopy` fails to copy these because their multiplicity is `INDEX_TEMPLATE` ie -2; even if it did copy them their multiplicities would stop them being indexable. 
+
+### The fix
+The obvious solution is to clone the template tree and set multiplicities to `DEFAULT_MULTIPLICITY` ie 0: this will be correct for all nested repeats and the appropriate value for the repeat root is set in `copyNode`.
+
+Both `copyNode` and `deepCopy` have multiple call sites, so modifying either will most likely (certainly?) result in regression.
+
+However in `createNewRepeat` we can pass to `copyNode` a clone of the template with adjusted multiplicities, created using an analogue in `TreeElement` of `deepCopy`. (The subsequent copying in `copyNode` will then be harmlessly redundant.)
+
+This small change has the desired effect and should be safe from regression.
+
+### The code
+As noted above
+- the first commit clones the two Javarosa classes - incidentally generating some tens of PMD complaints 
+- the second makes the proposed changes
+- the third comprises the test class and form
+
+### Testing
+`NestedRepeatTest` loads the form specified in
+_[NestedRepeats.xlsx](https://github.com/getodk/collect/files/6998812/NestedRepeats.xlsx)_, incidentally demonstrating that the fix works for at least one further level of nesting.
 Addresses Collect #4059
 
 #### What has been done to verify that this works as intended?
@@ -16,32 +42,6 @@ Defined in _?.xlsx_
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 Don't think so.
 
-# Design notes
-
-## The issue
-Logging the state of the form instance shows that the crucial code is indeed in Javarosa. The initial instance tree is created with its nested repeat(s), but subsequent repeats are not. 
-
-Stepping through creation of a repeat shows that in the template tree acquired in `FormDef.createNewRepeat` the root has the right descendants.
-However when called via `FormInstance.copyNode`, `TreeElement.deepCopy` fails to copy these because their multiplicity is `INDEX_TEMPLATE` ie -2; even if it did copy them their multiplicities would stop them being indexable. 
-
-## The fix
-The obvious solution is to clone the template tree and set multiplicities to `DEFAULT_MULTIPLICITY` ie 0: this will be correct for all nested repeats and the appropriate value for the repeat root is set in `copyNode`.
-
-Both `copyNode` and `deepCopy` have multiple call sites, so modifying either will most likely (certainly?) result in regression.
-
-However in `createNewRepeat` we can pass to `copyNode` a clone of the template with adjusted multiplicities, created using an analogue in `TreeElement` of `deepCopy`. (The subsequent copying in `copyNode` will then be harmlessly redundant.)
-
-This small change has the desired effect and should be safe from regression.
-
-## The code
-As noted above
-- the first commit clones the two Javarosa classes - incidentally generating some tens of PMD complaints 
-- the second makes the proposed changes
-- the third comprises the test class and form
-
-## Testing
-`NestedRepeatTest` loads the form specified in
-_[NestedRepeats.xlsx](https://github.com/getodk/collect/files/6998812/NestedRepeats.xlsx)_, incidentally demonstrating that the fix works for at least one further level of nesting.
 #
 Hi @seadowg, you'll be interested to know I finally worked out my own solution to this, which works quite elegantly in the latest AS. Can document this if anyone is interested. 
 

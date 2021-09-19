@@ -1,7 +1,7 @@
 Addresses Collect #4059
 
 #### What has been done to verify that this works as intended?
-Verified in Collect as described in (closed) #4797. Tests `FormNavigationTestCase` and `TriggerableDagTest` have been updated to respect the new behaviour.
+Verified in Collect as described in (closed) #4797. Tests `FormNavigationTestCase` and `TriggerableDagTest` have been updated to match the new behaviour.
 
 #### Why is this the best possible solution? Were any other approaches considered?
 Seems a natural and effective fix for the issue raised: no evident fix in Collect.

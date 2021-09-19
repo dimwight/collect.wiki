@@ -16,7 +16,7 @@ Defined in _[NestedRepeats.xlsx](https://github.com/getodk/collect/files/7000892
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 No update needed?
 ### The issue
-Tracing the state of the form instance shows that the key code is in JR. The initial instance is created with nested repeat(s), but subsequent repeats are empty to start with. 
+Tracing the state of the form instance as repeats are added shows that the key code is in JR. The initial instance is created with nested repeat(s), but subsequent repeats are empty to start with. 
 
 Stepping through adding a repeat shows that in the template tree acquired in `FormDef.createNewRepeat` the root has the right descendants.
 However when called via `FormInstance.copyNode`, `TreeElement.deepCopy` fails to copy these because their multiplicity is `INDEX_TEMPLATE` ie -2; even if it did copy them their multiplicities would stop them being indexable. 

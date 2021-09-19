@@ -1,4 +1,4 @@
-Hi @seadowg, you'll be interested to know I eventually worked out an almost bizarre solution that nonetheless works quite elegantly in the latest AS. Can document this if anyone is interested. 
+Hi @seadowg, you'll be interested to know I finally worked out my own solution to this, which works quite elegantly in the latest AS. Can document this if anyone is interested. 
 
 Since #4059 was yours originally, do take a look at the revised version of this PR now on JR as #?
 

@@ -1,7 +1,7 @@
 Addresses Collect #4059
 
 #### What has been done to verify that this works as intended?
-Verified in Collect as described in (closed) #4797. 
+Verified in Collect as described in (closed) #4797. Tests ? and ? have been updated to handle the new behaviour.
 
 #### Why is this the best possible solution? Were any other approaches considered?
 Seems a natural and effective fix for the issue raised: no evident fix in Collect.
@@ -14,14 +14,9 @@ Now behaves as a user would naturally expect; code changes have been deliberatel
 Defined in _?.xlsx_
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
+Don't think so.
 
-Proposal for resolving #4059 
-
-This is very much a draft PR since it's on the wrong repository.
-I tried forking Javarosa but can't build it due to Checkstyle complaining about Windows line endings. 
-
-As a workaround I cloned to Collect the classes that seem to need attention, then committed my proposed changes on top of them. 
-This approach has at least the merit of being testable within Collect more or less as described in #4059. 
+#Design notes
 
 ## The issue
 Logging the state of the form instance shows that the crucial code is indeed in Javarosa. The initial instance tree is created with its nested repeat(s), but subsequent repeats are not. 

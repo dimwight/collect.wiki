@@ -1,8 +1,3 @@
-Hi @seadowg, you'll be interested to know I finally worked out my own solution to this, which works quite elegantly in the latest AS. Can document this if anyone is interested. 
-
-Since #4059 was yours originally, do take a look at the revised version of this PR now on JR as #?
-
-#
 Addresses Collect #4059
 
 #### What has been done to verify that this works as intended?
@@ -52,3 +47,9 @@ As noted above
 ## Testing
 `NestedRepeatTest` loads the form specified in
 _[NestedRepeats.xlsx](https://github.com/getodk/collect/files/6998812/NestedRepeats.xlsx)_, incidentally demonstrating that the fix works for at least one further level of nesting.
+#
+Hi @seadowg, you'll be interested to know I finally worked out my own solution to this, which works quite elegantly in the latest AS. Can document this if anyone is interested. 
+
+Since #4059 was yours originally, do take a look at the revised version of this PR now on JR as #?
+
+#

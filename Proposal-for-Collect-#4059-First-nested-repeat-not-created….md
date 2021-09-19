@@ -9,7 +9,7 @@ However when called via `FormInstance.copyNode`, `TreeElement.deepCopy` fails to
 ### The fix
 The obvious solution is to clone the template tree and set multiplicities to `DEFAULT_MULTIPLICITY` ie 0: this will be correct for all nested repeats and the appropriate value for the repeat root is set in `copyNode`.
 
-Both `copyNode` and `deepCopy` have multiple call sites, so modifying either will most likely (certainly?) result in regression.
+Both `copyNode` and `deepCopy` have multiple call sites, so modifying either will most likely result in regression.
 
 However in `createNewRepeat` we can pass to `copyNode` a clone of the template with adjusted multiplicities, created using an analogue in `TreeElement` of `deepCopy`. (The subsequent copying in `copyNode` will then be harmlessly redundant.)
 

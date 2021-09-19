@@ -6,14 +6,13 @@ This documents a revision of #4712 now closed.
 Tested with new `SelectOneResetTest`.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-See design notes below.
+See 'Design notes' below.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-More logical behaviour from user perspective. 
-No apparent regression risks. 
+More logical behaviour from user perspective. No apparent regression risks. 
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-_[selectOneReset.zip]()_
+_[selectOneReset.xlsx]()_
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 Perhaps form design advice could specify the benefits and limitations of the improved behaviour?
@@ -23,7 +22,6 @@ Perhaps form design advice could specify the benefits and limitations of the imp
 - [x ] verified that any code or assets from external sources are properly credited in comments and/or in the [about file](https://github.com/getodk/collect/blob/master/collect_app/src/main/assets/open_source_licenses.html).
 - [x ] verified that any new UI elements use theme colors. [UI Components Style guidelines](https://github.com/getodk/collect/blob/master/CONTRIBUTING.md#ui-components-style-guidelines)
 
------
 # Design notes
 A lot of stuff here, as both [the issue](https://github.com/getodk/collect/issues/4500) and the proposed resolution have turned out to be quite complex - though the resolution has been progressively simplified in revisions of this PR. 
 
@@ -44,7 +42,7 @@ Not only may the current behaviour confuse the user, it permits saving of incohe
 
 So a resolution to this issue must focus on resetting the answers for a complete cascade, rather than just ensuring that widgets reset when rendered. 
 
-## The resolution
+## The improvement
 
 #### Preparatory changes 
 _Unchanged as of this revision_
@@ -52,13 +50,13 @@ _Unchanged as of this revision_
 In `SelectOneWidget`, `clearFollowingItemsetWidgets` sort of resets succeding cascade members, but hitherto there’s been no equivalent in `SelectOneMinimalWidget`. 
 
 So to start with I recycled `clearFollowingItemsetWidgets`:
-- Pulled it up to `ItemsWidget`
+- Pulled it up to `ItemsWidget` (now just a stub - see below)
 - Called it from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
 
 #### Widget sequences (one per view)
 _Updated in this revision_
 
-`SelectOneWidgetUtils` now has `checkFastExternalCascade`, called (for now) from a stub `clearFollowingItemsetWidgets` and itself calling the private `doCascadeCheck`.
+`SelectOneWidgetUtils` now has `checkFastExternalCascade`, called from the stub `clearFollowingItemsetWidgets` and itself calling the private `doCascadeCheck`.
 
 This last method extends the algorithm from the current `clearFollowingItemsetWidgets` by
 - detecting fast external cascade members from their query strings
@@ -70,7 +68,7 @@ Like the code it derives from, it has the helpful side-effect of resetting quest
 #### Field lists
 _Updated in this revision_
 
-The new `checkFastExternalCascade` aborts silently when the cascade is in a field list as in the issue form; in `FormEntryActivity`, `updateFieldListQuestions` currently resets only the next cascade member (possibly as a side effect?). 
+The new `checkFastExternalCascade` aborts silently when the cascade is in a field list as in the issue form; in the current `FormEntryActivity`, `updateFieldListQuestions` resets only the next cascade member (possibly as a side effect?). 
 
 In this improvement `FormEntryActivity` calls `checkFastExternalCascadeInFieldList`, also in `SelectOneWidgetUtils` and also (as of this revision) calling `doCascadeCheck`; of which the side-effect in a field list is that hidden questions are reset when _unhidden_.
 
@@ -79,7 +77,7 @@ _Updated for this revision_
 
 The issue appears resolved as outlined above when changes are tested manually against the issue form (when [slightly modified ]() with no cascade splitting between groups or nested field list).
 
-For formal testing there are numerous potential use cases, representing combinations of:
+For formal testing there are a number of use cases to consider, representing combinations of:
 - 2 types of itemset: internal (as a baseline and to validate the testing code) and fast external
 - 4 appearances: plain, minimal, minimal autocomplete and (not used in practice?) plain autocomplete
 - 2 contexts: widget sequences and field lists
@@ -97,8 +95,8 @@ The workbook includes these supporting sheets:
 - The _variants_ sheet defines section numbers in terms of the two itemset types and the two essentially different appearances.
 - The _asserts_ sheet records results of testing both before and after the update.
 - The _master_ sheet defines two functionally identical context blocks:
-  - _A_ - widget sequences (one per page)
-  - _B_ - field list
+  - _A_ - widget sequence (one per view)
+  - _B_ - field-list
 - It includes two alternative **type** and four **appearance** columns, and prefills **defaults** ready for testing of reset behaviour.
 - These are propagated in the _survey_ sheet into sections testing the various combinations of appearances and itemsets.
 - For this draft PR the form implements just the four core variants:

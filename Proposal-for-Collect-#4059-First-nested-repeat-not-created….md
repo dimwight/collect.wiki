@@ -17,7 +17,7 @@ Defined in _[NestedRepeats.xlsx](https://github.com/getodk/collect/files/7000892
 Don't think so.
 
 ### The issue
-Logging the state of the form instance shows that the crucial code is indeed in Javarosa. The initial instance tree is created with its nested repeat(s), but subsequent repeats are not. 
+Logging the state of the form instance shows that the key code is in JR. The initial instance tree is created with its nested repeat(s), but subsequent repeats are not. 
 
 Stepping through creation of a repeat shows that in the template tree acquired in `FormDef.createNewRepeat` the root has the right descendants.
 However when called via `FormInstance.copyNode`, `TreeElement.deepCopy` fails to copy these because their multiplicity is `INDEX_TEMPLATE` ie -2; even if it did copy them their multiplicities would stop them being indexable. 

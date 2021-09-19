@@ -15,15 +15,6 @@ However in `createNewRepeat` we can pass to `copyNode` a clone of the template w
 
 This small change has the desired effect and should be safe from regression.
 
-### The code
-As noted above
-- the first commit clones the two Javarosa classes - incidentally generating some tens of PMD complaints 
-- the second makes the proposed changes
-- the third comprises the test class and form
-
-### Testing
-`NestedRepeatTest` loads the form specified in
-_[NestedRepeats.xlsx](https://github.com/getodk/collect/files/6998812/NestedRepeats.xlsx)_, incidentally demonstrating that the fix works for at least one further level of nesting.
 Addresses Collect #4059
 
 #### What has been done to verify that this works as intended?

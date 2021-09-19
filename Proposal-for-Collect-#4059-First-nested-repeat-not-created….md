@@ -7,7 +7,7 @@ Verified in Collect as described in (closed) #4797. Tests `FormNavigationTestCas
 Seems a natural and effective fix for the issue raised: no evident fix in Collect.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-Now behaves as a user would naturally expect; code changes have been deliberately isolated (see **Design notes** below) to avoid regression risk.
+Now behaves as a user would naturally expect; code changes have been deliberately isolated (see **The fix** below) to avoid regression risk.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
 
@@ -15,15 +15,14 @@ Defined in _[NestedRepeats.xlsx](https://github.com/getodk/collect/files/7000892
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 Don't think so.
-## Design notes
 
-### The issue
+## The issue
 Logging the state of the form instance shows that the crucial code is indeed in Javarosa. The initial instance tree is created with its nested repeat(s), but subsequent repeats are not. 
 
 Stepping through creation of a repeat shows that in the template tree acquired in `FormDef.createNewRepeat` the root has the right descendants.
 However when called via `FormInstance.copyNode`, `TreeElement.deepCopy` fails to copy these because their multiplicity is `INDEX_TEMPLATE` ie -2; even if it did copy them their multiplicities would stop them being indexable. 
 
-### The fix
+## The fix
 The obvious solution is to clone the template tree and set multiplicities to `DEFAULT_MULTIPLICITY` ie 0: this will be correct for all nested repeats and the appropriate value for the repeat root is set in `copyNode`.
 
 Both `copyNode` and `deepCopy` have multiple call sites, so modifying either will most likely result in regression.

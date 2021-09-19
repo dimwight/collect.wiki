@@ -21,7 +21,7 @@ Tracing the state of the form instance as repeats are added shows that the key c
 Stepping through adding a repeat shows that in `FormDef` the template tree acquired in `createNewRepeat` has the appropriate descendants. However when this is passed to `FormInstance.copyNode`, `TreeElement.deepCopy` fails to include them because their multiplicities are all `INDEX_TEMPLATE` ie -2. Even if it did copy them, their multiplicities would stop them being indexable. 
 
 ### The fix
-The obvious solution is to clone the template tree and set multiplicities to `DEFAULT_MULTIPLICITY` ie 0: this will be correct for all nested repeats and the appropriate value for the repeat root is set in `copyNode`.
+The obvious solution is to copy the whole template and set multiplicities to `DEFAULT_MULTIPLICITY` ie 0. This will be correct for all nested repeats and the appropriate value for the repeat root is set in `copyNode`.
 
 Both `copyNode` and `deepCopy` have multiple call sites, so modifying either will most likely result in regression.
 

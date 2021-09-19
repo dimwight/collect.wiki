@@ -11,7 +11,7 @@ Now behaves as a user would naturally expect; code changes have been deliberatel
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
 
-Defined in _?.xlsx_
+Defined in _[NestedRepeats.xlsx](https://github.com/getodk/collect/files/7000892/NestedRepeats.xlsx)_
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 Don't think so.

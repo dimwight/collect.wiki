@@ -27,7 +27,7 @@ _[NestedRepeats.xlsx](https://github.com/getodk/collect/files/6998812/NestedRepe
 Addresses Collect #4059
 
 #### What has been done to verify that this works as intended?
-Verified in Collect as described in (closed) #4797. Tests ? and ? have been updated to handle the new behaviour.
+Verified in Collect as described in (closed) #4797. Tests `FormNavigationTestCase` and `TriggerableDagTest` have been updated to respect the new behaviour.
 
 #### Why is this the best possible solution? Were any other approaches considered?
 Seems a natural and effective fix for the issue raised: no evident fix in Collect.

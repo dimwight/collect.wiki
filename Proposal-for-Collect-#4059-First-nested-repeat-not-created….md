@@ -16,7 +16,7 @@ Defined in _?.xlsx_
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 Don't think so.
 
-#Design notes
+# Design notes
 
 ## The issue
 Logging the state of the form instance shows that the crucial code is indeed in Javarosa. The initial instance tree is created with its nested repeat(s), but subsequent repeats are not. 

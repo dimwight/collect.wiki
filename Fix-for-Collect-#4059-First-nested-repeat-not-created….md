@@ -4,7 +4,7 @@ Addresses Collect #4059
 Verified in Collect as described in (closed) #4797. Tests `FormNavigationTestCase` and `TriggerableDagTest` have been updated to match the improvement.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-Offers a straightforward resolution of the issue raised: no evident fix in Collect.
+Offers a straightforward resolution of the issue raised, there's no evident fix in Collect.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Now behaves as a user would naturally expect; code changes have been deliberately isolated (see below) to avoid regression risk.

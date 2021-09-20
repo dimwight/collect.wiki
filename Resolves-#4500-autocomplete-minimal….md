@@ -50,13 +50,13 @@ _Unchanged as of this revision_
 In `SelectOneWidget`, `clearFollowingItemsetWidgets` sort of resets succeding cascade members, but hitherto there’s been no equivalent in `SelectOneMinimalWidget`. 
 
 So to start with I recycled `clearFollowingItemsetWidgets`:
-- Pulled it up to `ItemsWidget` (now just a stub - see below)
+- Pulled it up to `ItemsWidget` 
 - Called it from `SelectOneMinimalWidget` by analogy with `SelectOneWidget`
 
 #### Widget sequences (one per view)
 _Updated in this revision_
 
-`SelectOneWidgetUtils` now has `checkFastExternalCascade`, called from the stub `clearFollowingItemsetWidgets` and itself calling the private `doCascadeCheck`.
+`SelectOneWidgetUtils` now has `checkFastExternalCascade`, called from a stub `clearFollowingItemsetWidgets` and itself calling the private `doCascadeCheck`.
 
 This last method extends the algorithm from the current `clearFollowingItemsetWidgets` by
 - detecting fast external cascade members from their query strings

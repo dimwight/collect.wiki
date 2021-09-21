@@ -16,13 +16,12 @@ _When a field-list question is selected in the hierarchy view, it doesn't get th
 In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldListActiveIndex` with the `index` parameter. Then in `ODKView`, `setFocus` calls `getFieldListActiveIndex` and gives focus to the appropriate question widget. 
 
 ### Use case 2 - Form entry back to hierarchy
-_The selected question gets the focus, but returning to `FormHierarchyActivity` doesn't retrace your previous steps._
+_The selected question gets the focus, but returning to the hierarchy view doesn't retrace your previous steps._
 
 In `FormEntryMenuDelegate`, when `onOptionsItemSelected` gets to `menu_goto` it can retrieve with `getFieldListActiveIndex` the index for the current question (in whichever way set - see cases 1, 3, 4) and adjust the model index appropriately. 
 
 ### Use case 3 - Scrolling through form entry
-_If the user scrolls up and down then clicks _Go to Prompt_, the view created by_
-_`FormHierarchyActivity` doesn't reflect this change in attention. _
+_If the user scrolls up and down then clicks _Go to Prompt_, the hierarchy view  doesn't select an appropriate question. _
 
 The fix to this is more complicated, starting in `SwipeHandler` where in `onScroll` a `Timer` and `TimerTask` wait for scrolling to stop before calling the new `onViewScrolled` in `ODKView`. This takes a guess at the latest focus of the user's attention by calling `setFieldListActiveIndex` for the first question where the top label is  least partially visible. 
 ### Use case 4 - Interaction in form entry

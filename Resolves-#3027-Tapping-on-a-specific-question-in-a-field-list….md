@@ -4,7 +4,7 @@ https://github.com/getodk/collect/issues/3027
 Once the use case so clearly detailed by @lognaturel in #3027 has been addressed as 
 described in 'Hierarchy to form entry' below, others become hard to miss. 
 
-So this PR actually proposes several distinct improvements, each of which relies on the core improvement described below and addresses a further use case.  
+So this PR actually proposes several distinct improvements, each of which relies on the core improvement described below to address a further use case.  
 
 ### The core improvement
 At the heart of the issue raised in #3027 is a quirk of `FormEntryActivity` - when it indexes up to a field-list group it doesn't then index into the questions within the group. 

@@ -25,7 +25,7 @@ _The selected question gets the focus, but returning to the hierarchy view doesn
 In `FormEntryMenuDelegate`, when `onOptionsItemSelected` gets to `menu_goto` it can retrieve with `getFieldListActiveIndex` the index for the current question (in whichever way set - see cases 1, 3, 4) and adjust the model index appropriately. 
 
 ### Scrolling through form entry
-_If the user scrolls up and down then clicks Go to Prompt, the hierarchy view  doesn't select an appropriate question. _
+_If the user scrolls up and down then clicks Go to Prompt, the hierarchy view  doesn't select an appropriate question._
 
 The fix to this is more complicated, starting in `SwipeHandler` where in `onScroll` a `Timer` and `TimerTask` wait for scrolling to stop before calling the new `onViewScrolled` in `ODKView`. This takes a guess at the latest focus of the user's attention by calling `setFieldListActiveIndex` for the first question where the top label is  least partially visible. 
 ### Interaction in form entry

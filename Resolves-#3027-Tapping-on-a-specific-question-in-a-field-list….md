@@ -4,9 +4,7 @@ https://github.com/getodk/collect/issues/3027
 Once the use case so clearly detailed by @lognaturel in #3027 has been addressed as 
 'Use Case 1' below, others become hard to miss. 
 
-So this PR actually proposes several distinct improvements, each of which
-- addresses a further use case
-- relies on the core improvement described immediately below
+So this PR actually proposes several distinct improvements, each of which addresses a further use case and relies on the core improvement described immediately below.
 
 ### The core improvement
 At the heart of the immediate issue raised in #3027 is a quirk of `FormEntryActivity` - when it indexes up to a field-list group it doesn't then index into the questions within the group. 

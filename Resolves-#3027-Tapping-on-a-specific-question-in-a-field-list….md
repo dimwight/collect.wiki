@@ -15,12 +15,12 @@ Its setter `setFieldListActiveIndex` is obvious. Less obvious is that
 `getFieldListActiveIndex` resets `fieldListActiveIndex` by default, which minimises the chance (which has in fact occurred) of an obscure bug caused by a valid but stale value. 
 
 ### Hierarchy to form entry 
-_When a field-list question is selected in the hierarchy view, it doesn't get the focus in the form entry view (and may even be off the screen)._
+_When a field-list question is selected in the hierarchy view, it doesn't get the focus in the form entry view - and may even be off the screen._
 
 In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldListActiveIndex` with the `index` parameter. Then in `ODKView`, `setFocus` calls `getFieldListActiveIndex` and gives focus to the appropriate question widget. 
 
 ### Form entry back to hierarchy
-_The selected question gets the focus, but returning to the hierarchy view doesn't retrace your previous steps._
+_The selected question gets the focus, but returning to the hierarchy view doesn't retrace the selection steps._
 
 In `FormEntryMenuDelegate`, when `onOptionsItemSelected` gets to `menu_goto` it can retrieve with `getFieldListActiveIndex` the index for the current question (in whichever way set - see cases 1, 3, 4) and adjust the model index appropriately. 
 

@@ -1,14 +1,20 @@
 https://github.com/getodk/collect/issues/3027
 
 ## Design notes
-A quirk of `FormEntryActivity` is that when it hits a field-list group it doesn't then index into the questions within the group. 
+Once the use case so clearly detailed by @lognaturel in #3027 has been addressed as 
+'Use Case 1' below, others become hard to miss. 
+
+So this PR actually proposes several distinct improvements, each of which
+- addresses a further use case
+- relies on the core improvement described immediately below
+
+### The core improvement
+At the heart of the immediate issue raised in #3027 is a quirk of `FormEntryActivity` - when it indexes up to a field-list group it doesn't then index into the questions within the group. 
 
 I've worked around this by adding to `FormController` a `fieldListActiveIndex` field, which can be used to record an index within a field-list group that can then be passed between `FormHierarchyActivity` and an `ODKView` constructed within  `FormEntryActivity`.
 
 Its setter `setFieldListActiveIndex` is obvious. Less obvious is that 
 `getFieldListActiveIndex` resets `fieldListActiveIndex` by default, which minimises the chance (which has in fact occurred) of an obscure bug caused by a valid but stale value. 
-
-Once the use case so clearly detailed by @lognaturel in #3027 has been addressed as below, others become hard to miss. 
 
 ### Use case 1 - Hierarchy to form entry 
 _When a field-list question is selected in the hierarchy view, it doesn't get the focus in the form entry view (and may even be off the screen)._

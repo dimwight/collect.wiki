@@ -3,7 +3,7 @@ https://github.com/getodk/collect/issues/3027
 ## Design notes
 A quirk of `FormEntry?Activity` is that when it hits a field-list group it doesn't then index into the questions within the group. 
 
-I've worked around this by adding to `FormController` a `fieldListActiveIndex` field, which can be used to record an index within a field-list group that can then be passed between `FormHierarchyActivity` and an `ODKView` constructed within  `FormEntry?Activity`.
+I've worked around this by adding to `FormController` a `fieldListActiveIndex` field, which can be used to record an index within a field-list group that can then be passed between `FormHierarchyActivity` and an `ODKView` constructed within  `FormEntryActivity`.
 
 Its setter `setFieldListActiveIndex` is obvious. Less obvious is that 
 `getFieldListActiveIndex` resets `fieldListActiveIndex` by default, which minimises the chance (which has in fact occurred) of an obscure bug caused by a valid but stale value. 

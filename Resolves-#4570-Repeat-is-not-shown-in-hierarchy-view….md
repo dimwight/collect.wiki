@@ -22,15 +22,15 @@ Incidentally, I use the term 'empty' in preference to 'non-relevant' because it 
 ```
 
 #### Flag `restoreOldLogic`
-This is tested in `FormHierarchyActivity` at L624, and when set negates the effect of my proposed fix. 
-
-I'm sure you'll realise that by setting the `values()` index for `SCENARIO_4570` you can iterate the permutations of the two flags, with the following results:
+This is tested in `FormHierarchyActivity` at L624, and when set negates the effect of my proposed fix.
+ 
+By setting the `values()` index for `SCENARIO_4570` you can iterate the permutations of the two flags, with the following results:
 
 0. `WITH_BEANS_OLD_LOGIC` will obviously pass as its first repeat will be non-empty
-0. `WITHOUT_BEANS_OLD_LOGIC` won't pass because of its empty first repeat - the issue raised by #lognaturel as #4570
+0. `WITHOUT_BEANS_OLD_LOGIC` won't pass because of its empty first repeat - the issue as raised by #lognaturel in #4570
 0. `WITH_BEANS_NEW_LOGIC` will pass as before
 0. `WITHOUT_BEANS_NEW_LOGIC` will also pass despite having an empty first repeat
 
-You can of course observe all this happening by stepping through the relevant code. In `FormHierarchyActivity` you will note the importance of testing `shouldShowRepeatGroupPicker` to ensure that repeat items appear in a picker. 
+You can observe all this happening by stepping through the relevant code. In `FormHierarchyActivity` you will note the importance of testing `shouldShowRepeatGroupPicker` to ensure that repeat items appear in a picker. 
 
 Once again rather a long explanation, I hope it helps. 

@@ -25,7 +25,7 @@ This is tested in `FormHierarchyActivity` at L624, and when set negates the effe
 I'm sure you'll realise that by setting the `values()` index for `SCENARIO_4570` you can iterate the permutations of the two flags, with the following results:
 
 0. `WITH_BEANS_OLD_LOGIC` will obviously pass as its first repeat will be non-empty
-0. `WITHOUT_BEANS_OLD_LOGIC` won't pass because of its empty first repeat
+0. `WITHOUT_BEANS_OLD_LOGIC` won't pass because of its empty first repeat - the issue raised in #4570
 0. `WITH_BEANS_NEW_LOGIC` will pass as before
 0. `WITHOUT_BEANS_NEW_LOGIC` will also pass despite having an empty first repeat
 

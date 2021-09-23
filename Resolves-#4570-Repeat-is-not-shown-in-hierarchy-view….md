@@ -23,10 +23,10 @@ This is simply checked in `FormHierarchyActivity` at L630, and when set negates 
 
 After this explanation I'm sure you'll realise that by setting the index for 'SCENARIO_4570' you can quickly cycle through permutations of the two flags, with the following results:
 
-- `WITH_BEANS_OLD_CODE` will of course pass as its first repeat will be non-empty
-- `WITHOUT_BEANS_OLD_CODE` won't pass because of its empty repeat
-- `WITH_BEANS_NEW_CODE` will pass as 
-- `WITHOUT_BEANS_NEW_CODE` will also pass despite having an empty first repeat
+0. `WITH_BEANS_OLD_CODE` will of course pass as its first repeat will be non-empty
+0. `WITHOUT_BEANS_OLD_CODE` won't pass because of its empty repeat
+0. `WITH_BEANS_NEW_CODE` will pass as before
+0. `WITHOUT_BEANS_NEW_CODE` will also pass despite having an empty first repeat
 
 You can of course observe all this happening by stepping through the relevant code. In `FormHierarchyActivity` you will of course spot the importance of checking `shouldShowRepeatGroupPicker` to ensure that repeat items appear correctly. 
 

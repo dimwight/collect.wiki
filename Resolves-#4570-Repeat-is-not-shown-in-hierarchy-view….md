@@ -1,6 +1,6 @@
 Hi @seadowg, I'm sorry you're finding this issue so hard to disentangle, it's trivial on the face of it but quite subtle. 
 
-I hope you'll find my latest commit of some help. In essence it recapitulates my own investigations and proposed resolution, by adding to `FormHierarchyActivity` a temporary `enum Scenarios4570` and associated class constant `SCENARIO_4570`. 
+I hope you'll find my latest commit of some help. In essence it recapitulates my own investigations and proposed fix, by adding to `FormHierarchyActivity` a temporary `enum Scenarios4570` and associated class constant `SCENARIO_4570`. 
 
 The four members of `Scenarios4570` encapsulate the possible permutations of two flags. 
 #### Flag `testWithBeans`

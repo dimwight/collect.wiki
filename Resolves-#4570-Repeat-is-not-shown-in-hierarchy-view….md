@@ -10,7 +10,7 @@ This is tested in `FormHierarchyTest` in the method now renamed to `showsRepeats
 
 Based on the state of `testWithBeans` the test then adjusts its expectations of what `FormHierarchyTest` should display given the form chosen. 
 
-Incidentally, I use the term 'empty' in preference to 'non-relevant' because it describes the repeat so neatly ie in XML `<veg_repeat/>` as opposed to a 'non-empty' repeat:
+Incidentally, I use the term 'empty' in preference to 'non-relevant' because it describes the repeat so neatly ie in XML `<veg_repeat/>` as opposed to a 'non-empty' repeat such as:
 
 ```
     <veg_repeat>

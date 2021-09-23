@@ -3,7 +3,7 @@ Hi @seadowg, I'm sorry you're finding this issue so hard to disentangle, it's tr
 I hope you'll find my latest commit of some help. In essence it recapitulates my own investigations and proposed resolution, by adding to `FormHierarchyActivity` a temporary `enum Scenarios4570` and associated class constant `SCENARIO_4570`. 
 
 The four members of `Scenarios4570` represent the possible permutations of two flags. 
-### Flag `testWithBeans`
+#### Flag `testWithBeans`
 This is checked in `FormHierarchyTest` in the method now renamed to `showsRepeatsWhenFirstIsEmpty` (hitherto with the placeholder name 'empty_first_repeat'). It chooses which of two forms to open, _empty_first_repeat.xml_ which tests the issue as defined, or _empty_first_repeat_beans.xml_ (perhaps a bit confusingly named) which tests scenarios where there is a non-empty first repeat. The only difference between the two is at L10 between `<veg_type>2 3 5</veg_type>` and `<veg_type>1 2 3 5</veg_type>`. 
 Based on the state of `testWithBeans` the test then adjusts its expectations of what `FormHierarchyTest` should display given the form chosen. 
 
@@ -14,7 +14,7 @@ Incidentally, I use the term 'empty repeat' in preference to 'non-relevant' beca
 >           <veg_often />
 >        </veg_group>
 >    </veg_repeat>
-### Flag `restoreOldCode`
+#### Flag `restoreOldCode`
 This is simply checked in `FormHierarchyActivity` at L630, and if set negates the effect of my proposed fix. 
 
 After this explanation I'm sure you'll realise that by setting the index for 'SCENARIO_4570' you can quickly cycle through permutations of the two flags, with the following results:

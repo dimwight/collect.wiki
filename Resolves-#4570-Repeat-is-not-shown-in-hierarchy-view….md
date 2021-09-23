@@ -19,15 +19,15 @@ Incidentally, I use the term 'empty' in preference to 'non-relevant' because it 
     </veg_repeat>
 ```
 
-#### Flag `restoreOldCode`
+#### Flag `restoreOldLogic`
 This is tested in `FormHierarchyActivity` at L624, and when set negates the effect of my proposed fix. 
 
-After this explanation I'm sure you'll realise that by setting the `values()` index for `SCENARIO_4570` you can quickly cycle through permutations of the two flags, with the following results:
+After this explanation I'm sure you'll realise that by setting the `values()` index for `SCENARIO_4570` you can quickly cycle through the permutations of the two flags, with the following results:
 
-0. `WITH_BEANS_OLD_CODE` will obviously pass as its first repeat will be non-empty
-0. `WITHOUT_BEANS_OLD_CODE` won't pass because of its empty first repeat
-0. `WITH_BEANS_NEW_CODE` will pass as before
-0. `WITHOUT_BEANS_NEW_CODE` will also pass despite having an empty first repeat
+0. `WITH_BEANS_OLD_LOGIC` will obviously pass as its first repeat will be non-empty
+0. `WITHOUT_BEANS_OLD_LOGIC` won't pass because of its empty first repeat
+0. `WITH_BEANS_NEW_LOGIC` will pass as before
+0. `WITHOUT_BEANS_NEW_LOGIC` will also pass despite having an empty first repeat
 
 You can of course observe all this happening by stepping through the relevant code. In `FormHierarchyActivity` you will note the importance of testing `shouldShowRepeatGroupPicker` to ensure that repeat items appear in a picker. 
 

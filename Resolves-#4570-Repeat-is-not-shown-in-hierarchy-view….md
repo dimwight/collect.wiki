@@ -4,7 +4,7 @@ With a bit of luck you'll find my latest commit of some help. In essence it reca
 
 The four members of `Scenarios4570` encapsulate the possible permutations of two flags. 
 #### Flag `testWithBeans`
-This is tested in `FormHierarchyTest` in the method now renamed to `showsRepeatsWhenFirstIsEmpty` (hitherto with the placeholder name 'empty_first_repeat'). It defines which of two forms to open: _empty_first_repeat.xml_ which tests the issue as defined in #4570, or _empty_first_repeat_beans.xml_ (somehat confusingly named) which tests scenarios with a non-empty first repeat. The only difference between the two is at L10 between `<veg_type>2 3 5</veg_type>` and `<veg_type>1 2 3 5</veg_type>`. 
+This is tested in `FormHierarchyTest` in the method now renamed to `showsRepeatsWhenFirstIsEmpty` (hitherto with the placeholder name 'empty_first_repeat'). It defines which of two forms to open: _empty_first_repeat.xml_ to test the issue as defined in #4570, or _empty_first_repeat_beans.xml_ (somehat confusingly named) for scenarios expecting a non-empty first repeat. The only difference between the two is at L10 between `<veg_type>2 3 5</veg_type>` and `<veg_type>1 2 3 5</veg_type>`. 
 
 Based on the state of `testWithBeans` the test then adjusts its expectations of what `FormHierarchyTest` should display given the form chosen. 
 

@@ -20,7 +20,7 @@ Incidentally, I use the term 'empty' in preference to 'non-relevant' because it 
 ```
 
 #### Flag `restoreOldCode`
-This is checked in `FormHierarchyActivity` at L630, and when set negates the effect of my proposed fix. 
+This is checked in `FormHierarchyActivity` at L624, and when set negates the effect of my proposed fix. 
 
 After this explanation I'm sure you'll realise that by setting the `values()` index for `SCENARIO_4570` you can quickly cycle through permutations of the two flags, with the following results:
 

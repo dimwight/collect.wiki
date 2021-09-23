@@ -8,12 +8,14 @@ This is checked in `FormHierarchyTest` in the method now renamed to `showsRepeat
 Based on the state of `testWithBeans` the test then adjusts its expectations of what `FormHierarchyTest` should display given the form chosen. 
 
 Incidentally, I use the term 'empty repeat' in preference to 'non-relevant' because it describes its state so precisely ie in XML `<veg_repeat/>` as opposed to 
+
 >    <veg_repeat>
 >        <veg_group>
 >            <veg_name>Beans</veg_name>
 >           <veg_often />
 >        </veg_group>
 >    </veg_repeat>
+
 #### Flag `restoreOldCode`
 This is simply checked in `FormHierarchyActivity` at L630, and if set negates the effect of my proposed fix. 
 

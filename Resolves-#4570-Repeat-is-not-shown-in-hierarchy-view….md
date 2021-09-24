@@ -2,7 +2,7 @@ And to explicitly answer your other questions as well.
 
 > ...I couldn't see why selecting 'beans' would result in different behaviour from selecting other vegetables. 
 
-_Beans_ is special because it's the first item in the _veg_type_ choices; if it's checked the first repeat is non-empty, otherwise empty. And it's the first repeat that triggers the Frequencies item: only if non-empty under the existing logic (hence the issue), with my fix always.
+_Beans_ is special because it's the first item in the _veg_type_ choices; if it's not selected the first repeat is empty. And it's the first repeat that triggers the Frequencies item in the hierarchy view: under the existing logic it doesn't if empty (hence the issue), with my fix it always does.
 
 Finally
 

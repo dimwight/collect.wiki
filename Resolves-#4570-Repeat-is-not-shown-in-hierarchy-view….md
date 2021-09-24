@@ -1,4 +1,4 @@
-And to explicitly answer your other questions as well.
+And to explicitly answer your other questions as well:
 
 > ...I couldn't see why selecting 'beans' would result in different behaviour from selecting other vegetables. 
 

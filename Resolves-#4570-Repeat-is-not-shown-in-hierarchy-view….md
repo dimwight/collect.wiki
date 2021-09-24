@@ -1,10 +1,8 @@
-And I hope that that the above implicitly answers your other questions as well.
+And to explicitly answer your other questions as well.
 
 > ...I couldn't see why selecting 'beans' would result in different behaviour from selecting other vegetables. 
 
-To quote myself, _Beans_ is special because it
-
->...is shorthand for 'first repeat with content _because first item in select multiple was checked_
+_Beans_ is special because it's the first item in the vegetables _select_multiple_; was checked_
 
 Finally
 

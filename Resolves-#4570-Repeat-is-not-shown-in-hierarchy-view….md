@@ -1,9 +1,12 @@
-Having gone on at such length, I nonetheless feel I should confirm that the above implicitly answers your other questions as well.
+And I hope that that the above implicitly answers your other questions as well.
+
 > ...I couldn't see why selecting 'beans' would result in different behaviour from selecting other vegetables. 
 
-To quote myself,
+To quote myself, _Beans_ is special because it
 
->...'beans' is shorthand for 'first repeat with content because first item in select multiple was checked; so that FormEntryModel regards its FormIndex, other things being equal, as relevant'
+>...is shorthand for 'first repeat with content _because first item in select multiple was checked_; so that FormEntryModel regards its FormIndex, other things being equal, as relevant'
+
+Finally
 
 >Is there maybe a simpler/smaller form that could illustrate the problem?
 

@@ -8,4 +8,4 @@ Finally
 
 >Is there maybe a simpler/smaller form that could illustrate the problem?
 
-I think this this is the minimal form to demonstrate the issue.
+I think this is the minimal form to demonstrate the issue.

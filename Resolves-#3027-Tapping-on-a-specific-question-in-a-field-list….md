@@ -19,7 +19,7 @@ _When a field-list question is selected in the hierarchy, it doesn't get the foc
 
 In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldListActiveIndex` with the `index` parameter. Then in `ODKView`, `setFocus` calls `getFieldListActiveIndex` and gives focus to the appropriate question widget. 
 
-### Form entry back up hierarchy
+### Form entry back to hierarchy
 _The selected question gets the focus, but returning to the hierarchy view doesn't retrace the selection steps._
 
 In `FormEntryMenuDelegate`, when `onOptionsItemSelected` gets to `menu_goto` it can retrieve with `getFieldListActiveIndex` the index for the current question (in whichever way set - see other use cases) and adjust the model index appropriately. 

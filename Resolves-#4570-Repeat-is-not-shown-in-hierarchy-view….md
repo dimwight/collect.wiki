@@ -1,11 +1,14 @@
-And to explicitly answer your other questions as well:
+>     1. Remove the `SCENARIO_4570` debug code 
+Done in 'Removed debug code'
+>     2. Use the simpler form (posted in the issue) for the test rather than the veg form
+Done in 'Updated test with simpler form'. Also checked that the test fails appropriately when in `FormHierarchyActivity` at L609ff the code is tweaked to
+```
+boolean asOldCode = true;
+if (isEmpty && asOldCode ||
+        // For #4570
+        (!isFirst || forPicker)) {
+    break;
+}
+```
 
-> ...why selecting 'beans' would result in different behaviour from selecting other vegetables. 
 
-_Beans_ is special because it's the _first_ item in the _veg_type_ choices; if it's not selected the first repeat is empty. And it's the first repeat that triggers the Frequencies repeat header in the hierarchy view: under the existing logic it doesn't if empty and therefore non-relevant (hence the issue), with my fix it always does.
-
-Finally
-
->Is there maybe a simpler/smaller form that could illustrate the problem?
-
-I do think this is the minimal form to demonstrate the issue.

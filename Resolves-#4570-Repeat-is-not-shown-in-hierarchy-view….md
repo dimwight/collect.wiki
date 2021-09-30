@@ -1,8 +1,8 @@
-No, you're absolutely right, isFirst is unnecessary because it's tested at L648 so that non-empty repeats after the first are skipped anyway. I felt the new logic was a bit fishy but couldn't spot exactly how.
+No, you're absolutely right, `isFirst` is unnecessary because it's tested at L648 so that non-empty repeats after the first are skipped anyway. I felt the new logic was a bit fishy but couldn't spot exactly how.
 
 To check this I've temporarily reinstated my original test and form (which initially caused difficulties - see below). I've simplified the code to match your suggestion, and both tests still pass. Tweak it further at L608 to restore the current logic, and both fail. 
 
-The problem with the reinstatement was that the two test forms had different names but the same ID,  which broke the whole test class in random ways. Changing my ID to _A fixed everything definitively. 
+The problem with the reinstatement was that the two test forms had different names but the same ID,  which broke the whole test class in random ways. Changing my ID to __A_ fixed everything definitively. 
 #
 I actually put it here specifically to emphasise the updated logic, but happy to move it or indeed leave it out. Though I do find comments like this helpful when reading code, as quick hints that there's been an update and why. 
 #

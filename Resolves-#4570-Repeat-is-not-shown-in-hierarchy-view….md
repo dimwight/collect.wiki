@@ -6,6 +6,6 @@ The problem with the reinstatement was that the two test forms had different nam
 #
 I actually put it here specifically to emphasise the updated logic, but happy to move it or indeed leave it out. Though I do find comments like this helpful when reading code, as quick hints that there's been an update and why. 
 #
-Probably a good thing as my code here is pure copy and paste, I've little idea as to what's going on. 
+Probably a good thing as my code here is pure copy and paste, I've no idea as to how it works. 
 #
 Of course two of them are now unnecessary!

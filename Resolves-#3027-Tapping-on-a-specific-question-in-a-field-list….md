@@ -13,11 +13,15 @@ I've worked around this by adding to `FormController` a `fieldListActiveIndex` f
 
 Its setter `setFieldListActiveIndex` is obvious. Less obvious is that 
 `getFieldListActiveIndex` resets `fieldListActiveIndex` by default, which minimises the chance (which has in fact occurred) of an obscure bug caused by a valid but stale value. 
-
+### Testing
+Each of the use cases described below is tested in the new `FieldListSelectionTest`.
 ### Hierarchy to form entry 
 _When a field-list question is clicked in the hierarchy, it doesn't get the focus in form entry - and may even be off the screen._
 
 In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldListActiveIndex` with the `index` parameter. Then in `ODKView`, `setFocus` calls `getFieldListActiveIndex` and gives focus to the appropriate question widget. 
+
+
+.questionClickedInHierarchyGetsFocusInFormEntry
 
 ### Form entry back to hierarchy
 _The selected question gets the focus, but returning to the hierarchy view doesn't retrace the selection steps._

@@ -13,8 +13,10 @@ I've worked around this by adding to `FormController` a `fieldListActiveIndex` f
 
 Its setter `setFieldListActiveIndex` is obvious. Less obvious is that 
 `getFieldListActiveIndex` resets `fieldListActiveIndex` by default, which minimises the chance (which has in fact occurred) of an obscure bug caused by a valid but stale value. 
+
 ### Testing
-Each of the use cases described below is tested in its own member of the new `FieldListSelectionTest`.
+Each of the use cases described below is tested in its own member of the new `FieldListSelectionTest` (in addition of course to extensive manual testing during development).
+
 ### Hierarchy to form entry 
 _When a field-list question is selected in the hierarchy, it isn't scrolled to in form entry - and may even be off the screen._
 

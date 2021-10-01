@@ -20,8 +20,7 @@ _When a field-list question is clicked in the hierarchy, it doesn't get the focu
 
 In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldListActiveIndex` with the `index` parameter. Then in `ODKView`, `setFocus` calls `getFieldListActiveIndex` and gives focus to the appropriate question widget. 
 
-
-.questionClickedInHierarchyGetsFocusInFormEntry
+Tested in `questionClickedInHierarchyGetsFocusInFormEntry`
 
 ### Form entry back to hierarchy
 _The selected question gets the focus, but returning to the hierarchy view doesn't retrace the selection steps._

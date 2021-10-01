@@ -27,6 +27,8 @@ _The selected question gets the focus, but returning to the hierarchy view doesn
 
 In `FormEntryMenuDelegate`, when `onOptionsItemSelected` gets to `menu_goto` it can retrieve with `getFieldListActiveIndex` the index for the current question (in whichever way set - see other use cases) and adjust the model index appropriately. 
 
+Tested in `returnToHierarchyRetracesSelectionSteps`.
+
 ### Scrolling through form entry
 _If the user scrolls up and down and then clicks Go to Prompt, the hierarchy view  doesn't display an appropriate question._
 

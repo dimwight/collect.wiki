@@ -1,6 +1,6 @@
 You're absolutely right, `isFirst` is unnecessary because it's tested further down so that non-empty repeats after the first are skipped anyway. I felt my updated logic was a bit fishy but couldn't spot exactly how.
 
-To check this I've temporarily reinstated my original test and form (which initially caused difficulties - see below). I've simplified the code to match your suggestion, and both tests still pass. Tweak it further at L608 to restore the current logic, and both fail. 
+To check this I've temporarily reinstated my original form and test (which initially caused difficulties - see below). I've simplified the code to match your suggestion, and both tests still pass. Tweak it further at L608 to restore the current logic, and both fail. 
 
 The problem with the reinstatement was that the two test forms had different names but the same ID, which broke the whole test class in random ways. Adding __A_ to the ID of my form fixed everything definitively. 
 #

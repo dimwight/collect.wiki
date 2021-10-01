@@ -6,7 +6,7 @@ described in 'Hierarchy to form entry' below, others become hard to miss.
 
 So this PR actually proposes several distinct improvements, each of which relies on the core improvement described below to address a further use case.  
 
-Since the PR is submitted as a draft, I've left the `enum` `_UpdateStage` in `FormController`. The references to its members in the update classes make it easy to progressively switch the new features on and off.
+Since the PR is submitted as a draft, I've left the development `enum` `_UpdateStage` in `FormController`. The references to its members in the update classes make it easy to progressively switch the new features on and off.
 
 ### Core improvement
 At the heart of the issue raised in #3027 is a quirk of `FormEntryActivity` - when it indexes up to a field-list group it doesn't then index into the questions within the group. 

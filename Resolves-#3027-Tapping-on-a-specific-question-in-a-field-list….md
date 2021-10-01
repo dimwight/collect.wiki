@@ -1,10 +1,9 @@
 ### Interaction in form entry
 _As well as scrolling, the user may interact with a different question within those currently visible; this should change the selection in the hierarchy._
 
-Though not a complex use case, this does imply changes to potentially all widgets as shown in those included in the test form. But even where such a change has not been made, the other improvements will still work fine so the user may well not notice what's missing. 
+Though not a complex use case, this does imply changes to potentially all widgets. But even where such a change has not been made, the other improvements will still work fine so the user may well not notice what's missing. 
 
-`FormEntryMenuDelegate` `onOptionsItemSelected`
-`item.getItemId() == R.id.menu_goto`
+For each widget a defined minimal interaction must call `setFieldListActiveIndex` in `QuestionWidget`, which passes the question's `FormIndex` to `setFieldListActiveIndex` in `FormController`. The widgets for the questions in the test form provide worked examples; for almost all of them this just requires an extra line of code in the right place, though my solution for `StringWidget` is a terrible kludge. 
 
 Tested in `interactionInFormEntrySelectsQuestionInHierarchy`.
 

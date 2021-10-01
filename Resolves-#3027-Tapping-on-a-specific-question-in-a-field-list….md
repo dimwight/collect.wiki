@@ -1,7 +1,7 @@
 ### Interaction in form entry
 _As well as scrolling between questions, the user may interact with a fresh question within those currently visible; this should change the selection in the hierarchy._
 
-Though not a complex use case, this does imply changes to potentially all widgets. But even where such a change has not been made, the other improvements will still work fine so the user may well not notice what's missing. 
+Though not a complex use case, this does imply changes to potentially all widgets. However even where such a change has not been made, the other improvements will still work fine so the user may well not notice what's missing. 
 
 For each widget a defined minimal interaction must call `setFieldListActiveIndex` in `QuestionWidget`, which passes the question's `FormIndex` to `setFieldListActiveIndex` in `FormController`. The widgets for the questions in the test form provide worked examples; for almost all of them this just requires an extra line of code in the right place, though my solution for `StringWidget` is a terrible kludge. 
 

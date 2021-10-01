@@ -9,7 +9,7 @@ So this PR actually proposes several distinct improvements, each of which relies
 ### Core improvement
 At the heart of the issue raised in #3027 is a quirk of `FormEntryActivity` - when it indexes up to a field-list group it doesn't then index into the questions within the group. 
 
-I've worked around this by adding to `FormController` a `fieldListActiveIndex` field, which can be used to record the `FormIndex` of a question within a field-list group. Such an index can then be passed between `FormHierarchyActivity` and elements constructed within  `FormEntryActivity` such as `ODKView`, `FormEntryMenuDelegate` and `QuestionWidget`.
+I've worked around this by adding to `FormController` a `fieldListActiveIndex` field, which can be used to record the `FormIndex` of a question within a field-list. Such an index can then be passed between `FormHierarchyActivity` and elements constructed within  `FormEntryActivity` such as `ODKView`, `FormEntryMenuDelegate` and `QuestionWidget`.
 
 Its setter `setFieldListActiveIndex` is obvious. Less obvious is that 
 `getFieldListActiveIndex` resets `fieldListActiveIndex` by default, which minimises the chance (which has in fact occurred) of an obscure bug caused by a valid but stale value. 

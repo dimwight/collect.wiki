@@ -43,6 +43,7 @@ Tested in `scrollingInFormEntrySelectsQuestionInHierarchy`.
 ### Interaction in form entry
 _As well as scrolling, the user may interact with a new question withing the current display; this should change the selection in the hierarchy._
 
+Though not a complex use case, this does imply changes to potentially all widgets as shown in those included in the test form. But even where such a change has not been made, the other improvements will still work fine so the user may well not notice what's missing. 
 
 `FormEntryMenuDelegate` `onOptionsItemSelected`
 `item.getItemId() == R.id.menu_goto`

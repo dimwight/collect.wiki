@@ -41,9 +41,10 @@ The fix to this is more complicated, starting in `SwipeHandler` where in `onScro
 Tested in `scrollingInFormEntrySelectsQuestionInHierarchy`.
 
 ### Interaction in form entry
-
+_As well as scrolling, the user may interact with a new question withing the current display; this should change the selection in the hierarchy._
 
 
 `FormEntryMenuDelegate` `onOptionsItemSelected`
-
 `item.getItemId() == R.id.menu_goto`
+
+Tested in `interactionInFormEntrySelectsQuestionInHierarchy`.

@@ -23,11 +23,11 @@ In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldListActiveInd
 Tested in `questionSelectedInHierarchyGetsFocusInFormEntry`
 
 ### Form entry back to hierarchy
-_The selected question gets the focus, but returning from form entry to the hierarchy doesn't retrace the selection steps._
+_The selected question gets the focus, but returning from form entry to the hierarchy doesn't retrace its selection steps._
 
-In `FormEntryMenuDelegate`, when `onOptionsItemSelected` gets to `menu_goto` it can retrieve with `getFieldListActiveIndex` the index for the current question (in whichever way set - see other use cases) and adjust the model index appropriately. 
+In `FormEntryMenuDelegate`, when `onOptionsItemSelected` gets to `menu_goto` it can retrieve with `getFieldListActiveIndex` the index for the current question (in whichever way set - see other use cases) and adjust the model index appropriately. The hierarchy then opens at the lowest possible level.  
 
-Tested in `formEntryToHierarchyRetracesSelectionSteps`.
+Tested in `formEntryToHierarchyRetracesQuestionSelectionSteps`.
 
 ### Scrolling through form entry
 _If the user scrolls up and down and then clicks Go to Prompt, the hierarchy view  doesn't display an appropriate question._

@@ -1,5 +1,5 @@
 ### Interaction in form entry
-_As well as scrolling, the user may interact with a different question within those currently visible; this should change the selection in the hierarchy._
+_As well as scrolling between questions, the user may interact with a fresh question within those currently visible; this should change the selection in the hierarchy._
 
 Though not a complex use case, this does imply changes to potentially all widgets. But even where such a change has not been made, the other improvements will still work fine so the user may well not notice what's missing. 
 

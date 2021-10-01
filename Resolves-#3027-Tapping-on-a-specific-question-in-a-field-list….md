@@ -16,11 +16,11 @@ Its setter `setFieldListActiveIndex` is obvious. Less obvious is that
 ### Testing
 Each of the use cases described below is tested in its own member of the new `FieldListSelectionTest`.
 ### Hierarchy to form entry 
-_When a field-list question is clicked in the hierarchy, it doesn't get the focus in form entry - and may even be off the screen._
+_When a field-list question is selected in the hierarchy, it doesn't get the focus in form entry - and may even be off the screen._
 
 In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldListActiveIndex` with the `index` parameter. Then in `ODKView`, `setFocus` calls `getFieldListActiveIndex` and gives focus to the appropriate question widget. 
 
-Tested in `questionClickedInHierarchyGetsFocusInFormEntry`
+Tested in `questionSelectedInHierarchyGetsFocusInFormEntry`
 
 ### Form entry back to hierarchy
 _The selected question gets the focus, but returning to the hierarchy view doesn't retrace the selection steps._

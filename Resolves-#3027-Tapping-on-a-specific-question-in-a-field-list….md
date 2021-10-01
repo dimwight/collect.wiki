@@ -1,4 +1,12 @@
-https://github.com/getodk/collect/issues/3027
+### Interaction in form entry
+_As well as scrolling, the user may interact with a new question withing the current display; this should change the selection in the hierarchy._
+
+Though not a complex use case, this does imply changes to potentially all widgets as shown in those included in the test form. But even where such a change has not been made, the other improvements will still work fine so the user may well not notice what's missing. 
+
+`FormEntryMenuDelegate` `onOptionsItemSelected`
+`item.getItemId() == R.id.menu_goto`
+
+Tested in `interactionInFormEntrySelectsQuestionInHierarchy`.
 
 ## Design notes
 Once the use case detailed by @lognaturel in #3027 has been addressed as 
@@ -40,12 +48,3 @@ The fix to this is more complicated, starting in `SwipeHandler` where in `onScro
 
 Tested in `scrollingInFormEntrySelectsQuestionInHierarchy`.
 
-### Interaction in form entry
-_As well as scrolling, the user may interact with a new question withing the current display; this should change the selection in the hierarchy._
-
-Though not a complex use case, this does imply changes to potentially all widgets as shown in those included in the test form. But even where such a change has not been made, the other improvements will still work fine so the user may well not notice what's missing. 
-
-`FormEntryMenuDelegate` `onOptionsItemSelected`
-`item.getItemId() == R.id.menu_goto`
-
-Tested in `interactionInFormEntrySelectsQuestionInHierarchy`.

@@ -12,7 +12,7 @@ Behaviour should be more intuitive than currently. Possible risk of breaking tes
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
 
-Defined in _fieldListSelection.xlsx_
+Defined in _[fieldListSelection.xlsx](https://docs.google.com/spreadsheets/d/12TGplLbMvi9zyKsizGzPJIPAzqgkFQLj/edit?usp=drivesdk&ouid=113066539177516330996&rtpof=true&sd=true)_
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 No?

@@ -1,11 +1,3 @@
-### Interaction in form entry
-_As well as scrolling between questions, the user may interact with a fresh question within those currently visible; this should change the selection in the hierarchy._
-
-Though not a complex use case, this does imply changes to potentially all widgets. However even where such a change has not been made, the other improvements will still work fine so the user may well not notice what's missing. 
-
-For each widget a suitable minimal interaction must trigger a call to `setFieldListActiveIndex` in `QuestionWidget`, which passes the question's `FormIndex` to `setFieldListActiveIndex` in `FormController` as described in 'Core improvement' above. The widgets for the questions in the test form provide worked examples; for almost all of them this just requires an extra line of code in the right place, though my solution for `StringWidget` is a terrible kludge. 
-
-Tested in `interactionInFormEntrySelectsQuestionInHierarchy`.
 
 ## Design notes
 Once the use case detailed by @lognaturel in #3027 has been addressed as 
@@ -47,3 +39,11 @@ The fix to this is more complicated, starting in `SwipeHandler` where in `onScro
 
 Tested in `scrollingInFormEntrySelectsQuestionInHierarchy`.
 
+### Interaction in form entry
+_As well as scrolling between questions, the user may interact with a fresh question within those currently visible; this should change the selection in the hierarchy._
+
+Though not a complex use case, this does imply changes to potentially all widgets. However even where such a change has not been made, the other improvements will still work fine so the user may well not notice what's missing. 
+
+For each widget a suitable minimal interaction must trigger a call to `setFieldListActiveIndex` in `QuestionWidget`, which passes the question's `FormIndex` to `setFieldListActiveIndex` in `FormController` as described in 'Core improvement' above. The widgets for the questions in the test form provide worked examples; for almost all of them this just requires an extra line of code in the right place, though my solution for `StringWidget` is a terrible kludge. 
+
+Tested in `interactionInFormEntrySelectsQuestionInHierarchy`.

@@ -48,7 +48,7 @@ Tested in `questionSelectedInHierarchyIsScrolledToInFormEntry`
 ### Form entry back to hierarchy
 _The selected question is scrolled to with focus, but returning from form entry to the hierarchy doesn't retrace the previous selection steps._
 
-In `FormEntryMenuDelegate`, when `onOptionsItemSelected` gets to `menu_goto` it can retrieve with `getFieldListActiveIndex` the index for the current question (in whichever way set - see other use cases) and adjust the model index appropriately. The hierarchy then opens at the lowest possible level, thus retracing the selection steps.  
+In `FormEntryMenuDelegate`, when `onOptionsItemSelected` gets to `menu_goto` it can retrieve with `getFieldListActiveIndex` the index for the current question (in whichever way set - see other use cases) and adjust the model index appropriately. The hierarchy then opens at the lowest level, thus retracing the selection steps.  
 
 Tested in `formEntryToHierarchyRetracesQuestionSelectionSteps`.
 

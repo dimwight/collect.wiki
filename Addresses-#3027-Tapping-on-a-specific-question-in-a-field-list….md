@@ -1,7 +1,7 @@
 Addresses #3027
 
 #### What has been done to verify that this works as intended?
-In addition to extensive manual testing during development, 
+In addition to manual testing during development, 
 each of the use cases described below is tested in new `FieldListSelectionTest`.
 
 #### Why is this the best possible solution? Were any other approaches considered?

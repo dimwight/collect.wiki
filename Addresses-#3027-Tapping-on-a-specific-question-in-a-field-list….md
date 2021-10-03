@@ -64,6 +64,6 @@ _As well as scrolling between questions, the user may interact with a fresh ques
 
 Though not a complex use case, this does imply changes to potentially all widgets. However even where such a change has not been made, the other improvements will still work fine so the user may well not notice what's missing. 
 
-For each widget a suitable minimal interaction must trigger a call to `setFieldListActiveIndex` in `QuestionWidget`, which passes the question's `FormIndex` to `setFieldListActiveIndex` in `FormController` as described in 'Core improvement' above. The widgets for the questions in the test form provide worked examples; for all of them this just requires an extra line or two of code in the right place. 
+For each widget a suitable minimal interaction must trigger a call to `setFieldListActiveIndex` in `QuestionWidget`, which passes the question's `FormIndex` to `setFieldListActiveIndex` in `FormController` as described in 'Core improvement' above. The widgets for the questions in the test form provide worked examples that add only an extra line or two of code. 
 
 Tested in `interactionInFormEntrySelectsQuestionInHierarchy`.

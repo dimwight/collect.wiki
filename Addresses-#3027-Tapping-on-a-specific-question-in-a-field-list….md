@@ -39,7 +39,7 @@ Its setter `setFieldListActiveIndex` is obvious. Less obvious is that
 `getFieldListActiveIndex` resets `fieldListActiveIndex` by default, which minimises the chance (which has in fact occurred) of an obscure bug caused by a valid but stale value. 
 
 ### Hierarchy to form entry 
-_When a field-list question is selected in the hierarchy, it isn't scrolled to in form entry - and may even be off the screen._
+_When a field-list question is selected in the hierarchy, it isn't scrolled to in form entry - and may not even be displayed._
 
 In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldListActiveIndex` with the `index` parameter. Then in `ODKView`, `setFocus` calls `getFieldListActiveIndex` and scrolls with focus to the appropriate question widget. 
 

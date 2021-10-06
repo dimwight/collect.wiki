@@ -8,7 +8,7 @@ each of the use cases described below is tested in new `FieldListSelectionTest`.
 Seems the simplest way to address this well-known issue, see 'Design notes' below.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks? 
-Behaviour should be more intuitive than currently. Possible risk of breaking tests that assume current behaviour?
+Behaviour should be more intuitive than currently. May break tests that assume current behaviour?
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
 

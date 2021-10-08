@@ -4,17 +4,12 @@ https://github.com/getodk/collect/issues/4198
 
 ### The issue
 
-gps_result: Latitude…
+`gps_result` used by `getGeoPointAnswerToDisplay` in `GeoWidgetUtils`, called by ? and ?
 
-
-
-GeoWidgetUtils
-
-getGeoPointAnswerToDisplay
 
 setData, onCreateAnswerView
 
-location_accuracy: Accuracy
+location_accuracy
 
 GeoPointActivity
 

@@ -12,5 +12,6 @@ https://github.com/getodk/collect/issues/4198
 `location_status_accuracy` and `location_status_acceptable` used by `updateUi` in `GeoPolyActivity`
 
 ### The code
+All strings now need two versions, one each for formatting the accuracy value in cm and metres.
 
 ### Testing

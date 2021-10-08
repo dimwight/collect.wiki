@@ -6,7 +6,11 @@ https://github.com/getodk/collect/issues/4198
 
 `gps_result` used by `getGeoPointAnswerToDisplay` in `GeoWidgetUtils`, called by `GeoPointActivity` and `GeoPointMapActivity`
 
-`location_accuracy` used by `getAccuracyMessage` in `GeoPointActivity`
+`location_accuracy` used by `getAccuracyMessage` in `GeoPointActivity` and by 
+`formatLocationStatus` in `GeoPointMapActivity`
+
+
+
 
 
 

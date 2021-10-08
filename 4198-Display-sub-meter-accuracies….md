@@ -17,4 +17,7 @@ The code in each method using these strings has to look at the value so as to
 - decide which to use, and
 - where the answer is _cm_ scale the value to match is multiply by 100.
 
+`location_accuracy` used by `getAccuracyMessage` in `GeoPointActivity` and by 
+`formatLocationStatus` in `GeoPointMapActivity`
+
 ### Testing

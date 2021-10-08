@@ -4,16 +4,11 @@ https://github.com/getodk/collect/issues/4198
 
 ### The issue
 
-`gps_result` used by `getGeoPointAnswerToDisplay` in `GeoWidgetUtils`, called by ? and ?
+`gps_result` used by `getGeoPointAnswerToDisplay` in `GeoWidgetUtils`, called by `GeoPointActivity` and `GeoPointMapActivity`
+
+`location_accuracy` used by `getAccuracyMessage` in `GeoPointActivity`
 
 
-setData, onCreateAnswerView
-
-location_accuracy
-
-GeoPointActivity
-
-getAccuracyMessage
 
 [onLocationChanged]
 

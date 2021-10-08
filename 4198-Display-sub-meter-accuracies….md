@@ -16,6 +16,6 @@ Each format string now needs two versions, for formatting the accuracy value as 
 - decide which to use, and
 - where the answer is _cm_ scale the value to match is multiply by 100.
 
-For `location_accuracy` the neatest approach seems to be addding to `GeoWidgetUtils` the intermediate method `getAccuracyUnitString`, which is then called by `getAccuracyMessage` and `formatLocationStatus`
+To avoid duplicate code for `location_accuracy` in `getAccuracyMessage` and `formatLocationStatus`, these methods now get their formatted string from `getAccuracyUnitString` in `GeoWidgetUtils` 
 
 ### Testing

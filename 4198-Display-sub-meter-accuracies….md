@@ -9,43 +9,7 @@ https://github.com/getodk/collect/issues/4198
 `location_accuracy` used by `getAccuracyMessage` in `GeoPointActivity` and by 
 `formatLocationStatus` in `GeoPointMapActivity`
 
-
-
-
-
-
-[onLocationChanged]
-
-
-
-GeoPointMapActivity
-
-formatLocationStatus
-
-onLocationChanged
-
-location_status_accuracy: Location accuracy
-
-GeoPolyActivity
-
-updateUi
-
-getGpsLocation
-
-location_status_acceptable: …acceptable
-
-
-
-
-
-
-
-location_status_unacceptable: …unacceptable
-
-
-
-
-
+`location_status_accuracy` and `location_status_acceptable` used by `updateUi` in `GeoPolyActivity`
 
 ### The code
 

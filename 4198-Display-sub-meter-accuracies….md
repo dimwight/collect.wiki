@@ -20,6 +20,6 @@ This is coded independently for `gps_result` and `location_status_accuracy` etc,
 
 To avoid duplicate code for `location_accuracy`, `getAccuracyMessage` and `formatLocationStatus` now get their formatted string from `getAccuracyUnitString` in `GeoWidgetUtils`. 
 
-In addition to the formal testing described below, there was a need to simulate _cm_ accuracy if only to ensure coverage of all occurrences in the UI. To this end I've added `simulatedAccuracy` to `GeoWidgetUtils`, for use when `simulateAccuracy` is set. They're both public and non-static to enable use in an Espresso test based on the form defined in _[geowidgets.xlsx]()_.   
+In addition to the formal testing described below, there was a need to simulate _cm_ accuracy if only to ensure coverage of all occurrences in the UI. To this end I've added `simulatedAccuracy` to `GeoWidgetUtils`, for use when `simulateAccuracy` is set. They're defined public and non-static to enable use in an Espresso test based on the form defined in _[geowidgets.xlsx]()_.   
 
 ### Testing

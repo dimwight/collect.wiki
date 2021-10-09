@@ -16,7 +16,8 @@ Each format string now needs two versions, for formatting the accuracy value as 
 - decide which format to use, and
 - where the answer is _cm_ scale the value to match is multiply by 100.
 
-This is coded independently for `gps_result` and `location_status_accuracy` etc. 
+This is coded independently for `gps_result` and `location_status_accuracy` etc, with the complication that `getGeoPointAnswerToDisplay` which uses `gps_result` has to extract the accuracy value from its string `answer` parameter. 
+
 To avoid duplicate code for `location_accuracy`, `getAccuracyMessage` and `formatLocationStatus` now get their formatted string from `getAccuracyUnitString` in `GeoWidgetUtils`. 
 
 ### Testing

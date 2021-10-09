@@ -3,7 +3,7 @@ https://github.com/getodk/collect/issues/4198
 ## Design notes
 
 ### The issue
-#4198 is essentially about display formatting, so the natural starting point in attacking it was to identify strings that format GPS accuracy. They seem to be the following:
+#4198 is essentially about display formatting, so the natural starting point in attacking it was to identify strings that display GPS accuracy. They seem to be the following:
 
 - `gps_result` used by `getGeoPointAnswerToDisplay` in `GeoWidgetUtils`, called by `GeoPointActivity` and `GeoPointMapActivity`
 

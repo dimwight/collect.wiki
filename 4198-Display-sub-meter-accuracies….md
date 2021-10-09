@@ -6,7 +6,7 @@ https://github.com/getodk/collect/issues/4198
 #4198 is essentially about display formatting, so the natural starting point in attacking it was to identify strings that display GPS accuracy. They seem to be the following:
 
 - `gps_result` used by `getGeoPointAnswerToDisplay` in `GeoWidgetUtils`, called by `GeoPointActivity` and `GeoPointMapActivity`
-- `location_status_accuracy` and `location_status_acceptable` used by `updateUi` in `GeoPolyActivity`
+- `location_status_accuracy` etc used by `updateUi` in `GeoPolyActivity`
 - `location_accuracy` used by `getAccuracyMessage` in `GeoPointActivity`, and by 
 `formatLocationStatus` in `GeoPointMapActivity`
 

@@ -3,13 +3,14 @@ https://github.com/getodk/collect/issues/4198
 ## Design notes
 
 ### The issue
+#4198 is essentially about display formatting, so the natural starting point in attacking it was identifying strings that format GPS accuracy. They seem to be the following:
 
-`gps_result` used by `getGeoPointAnswerToDisplay` in `GeoWidgetUtils`, called by `GeoPointActivity` and `GeoPointMapActivity`
+- `gps_result` used by `getGeoPointAnswerToDisplay` in `GeoWidgetUtils`, called by `GeoPointActivity` and `GeoPointMapActivity`
 
-`location_accuracy` used by `getAccuracyMessage` in `GeoPointActivity` and by 
+- `location_accuracy` used by `getAccuracyMessage` in `GeoPointActivity`, and by 
 `formatLocationStatus` in `GeoPointMapActivity`
 
-`location_status_accuracy` and `location_status_acceptable` used by `updateUi` in `GeoPolyActivity`
+- `location_status_accuracy` and `location_status_acceptable` used by `updateUi` in `GeoPolyActivity`
 
 ### The code
 Each format string now needs two versions, for formatting the accuracy value as _cm_ or _m_. So code using these strings has to look at the value so as to

@@ -1,10 +1,10 @@
 Addresses #4198
 
 #### What has been done to verify that this works as intended?
-See 'Testing' below
+See 'Testing' below.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-See 'The issue' below
+See 'The issue' and 'The code' below.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 None?

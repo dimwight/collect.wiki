@@ -28,7 +28,7 @@ No.
 `formatLocationStatus` in `GeoPointMapActivity`
 
 ### The code
-Each format string now needs two versions, for formatting the accuracy value as _cm_ or _m_. So code using these strings has to look at the value so as to
+Each format string now needs two variants, for formatting accuracy as _cm_ or _m_. So code using these strings has to look at the value so as to
 - decide which format to use, and
 - where the answer is _cm_, scale the value to match ie multiply by 100.
 

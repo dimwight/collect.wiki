@@ -19,3 +19,10 @@ This is coded independently for `gps_result` and `location_status_accuracy` etc,
 To avoid duplicate code for `location_accuracy`, `getAccuracyMessage` and `formatLocationStatus` now get their formatted string from `getAccuracyUnitString` in `GeoUtils`. 
 
 ### Testing
+The new code is tested in two methods in two existing test classes, both called `locationAccuracyIsFormattedInAppropriateUnit` since they do perform essentially the same task.
+GeoWidgetHelpers
+TEST_ACCURACIES
+
+
+GeoWidgetUtilsTest
+GeoPolyActivityTest

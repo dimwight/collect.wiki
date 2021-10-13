@@ -21,7 +21,4 @@ To avoid duplicate code for `location_accuracy`, `getAccuracyMessage` and `forma
 ### Testing
 The new code is tested by two new methods of existing classes, both called `locationAccuracyIsFormattedInAppropriateUnit` since they perform essentially the same task of iterating through the accuracy values in `TEST_ACCURACIES` added to`GeoWidgetHelpers`. 
 
-
-
-GeoWidgetUtilsTest
-GeoPolyActivityTest
+The version in `GeoWidgetUtilsTest` checks results for `gps_result` and `location_accuracy` as returned by their respective methods. In `GeoPolyActivityTest` the test is of the state of 

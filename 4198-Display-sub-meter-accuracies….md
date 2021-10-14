@@ -44,4 +44,4 @@ So for now at least `SIMULATED_ACCURACY` has been added to `GeoUtils`, for use w
 ### Testing
 The new code is tested by three new methods added to existing classes, all called `locationAccuracyIsFormattedInAppropriateUnit` since they perform essentially the same task by iterating through the `TEST_ACCURACIES` added to `GeoUtils`. 
 
-The variants in `GeoWidgetUtilsTest` and `GeoUtilsTest` checks results for `gps_result` and `location_accuracy` as returned by their respective methods. In `GeoPolyActivityTest` the test is of the state of `locationStatus` following each fake fix. 
+The variants in `GeoWidgetUtilsTest` and `GeoUtilsTest` check results for `gps_result` and `location_accuracy` as returned by their respective methods. In `GeoPolyActivityTest` the test is of the state of `locationStatus` following each fake fix. 

@@ -36,6 +36,11 @@ This is coded independently for `gps_result` and `location_status_accuracy` etc,
 
 To avoid duplicate code for `location_accuracy`, `getAccuracyMessage` and `formatLocationStatus` now get their formatted string from `getAccuracyUnitString` in `GeoUtils`. 
 
+### Simulation
+In addition to the formal testing described below, there was a need to simulate cm accuracy so as to confirm coverage of all occurrences in the UI. 
+
+So for now at least `simulatedAccuracy` has been added to `GeoUtils`, for use when `simulateAccuracy` is set, and fiddles with accuracy values to enable manual confirmation that _cm_ formatting is applied (including a fairly specious mod to `FormEntryPromptUtils`). 
+
 ### Testing
 The new code is tested by three new methods added to existing classes, all called `locationAccuracyIsFormattedInAppropriateUnit` since they perform essentially the same task by iterating through the `TEST_ACCURACIES` added to `GeoUtils`. 
 

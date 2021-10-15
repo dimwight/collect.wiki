@@ -39,9 +39,13 @@ To avoid duplicate code for `location_accuracy`, `getAccuracyMessage` and `forma
 ### Simulation
 In addition to the formal testing described below, there was a need to simulate cm accuracy so as to confirm coverage of all occurrences in the UI. 
 
-So for now at least `SIMULATED_ACCURACY` has been added to `GeoUtils`, for use when `SIMULATE_ACCURACY` is set, and intercepts accuracy values to enable manual confirmation that _cm_ formatting is applied when appropriate (including a fairly specious mod to `FormEntryPromptUtils`). 
+So for now at least `simulatedAccuracy` has been added to `GeoUtils`, for use when `simulateAccuracy` is set, and intercepts accuracy values to enable manual confirmation that _cm_ formatting is applied when appropriate (including a fairly specious mod to `FormEntryPromptUtils`). 
 
 ### Testing
 The new code is tested by three new methods added to existing classes, all called `locationAccuracyIsFormattedInAppropriateUnit` since they perform essentially the same task by iterating through the `TEST_ACCURACIES` added to `GeoUtils`. 
 
 The variants in `GeoWidgetUtilsTest` and `GeoUtilsTest` check results for `gps_result` and `location_accuracy` as returned by their respective methods. In `GeoPolyActivityTest` the test is of the state of `locationStatus` following each fake fix. 
+
+The changes to the implementation of `getGeoPointAnswerToDisplay` and `updateUi` can break some existing tests when the accuracy value is < 1. So in `GeoWidgetUtilsTest`, `?` and `` have been updated, as has `?` in `GeoPolyActivityTest`. 
+
+

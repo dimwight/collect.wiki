@@ -48,4 +48,6 @@ The variants in `GeoWidgetUtilsTest` and `GeoUtilsTest` check results for `gps_r
 
 The changes to the implementation of `getGeoPointAnswerToDisplay` and `updateUi` can break some existing tests when the accuracy value is < 1. So in `GeoWidgetUtilsTest`, `?` and `` have been updated, as has `?` in `GeoPolyActivityTest`. 
 
+I've also taken the opportunity to replace `?` with `?`which supplies a more realistic range of test inputs to `GeoWidgetUtilsTest`: in particular E/S latitudes/longitudes.
+
 

@@ -46,4 +46,4 @@ The new code is tested by three new methods added to existing classes, all calle
 
 The variants in `GeoWidgetUtilsTest` and `GeoUtilsTest` check results for `gps_result` and `location_accuracy` as returned by their respective methods. In `GeoPolyActivityTest` the test is of the state of `locationStatus` following each fake fix. 
 
-The new implementation of `getGeoPointAnswerToDisplay` necessitates an update to `getAnswerToDisplay_whenAnswerIsNotNullAndConvertible_returnsAnswer` in  `GeoWidgetUtilsTest`, which in fact only tests currently for accuracies below 1 m.
+The new implementation of `getGeoPointAnswerToDisplay` necessitates an update to `getAnswerToDisplay…returnsAnswer` in  `GeoWidgetUtilsTest`, which in fact only tests currently for accuracies below 1 m.

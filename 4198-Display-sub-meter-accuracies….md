@@ -46,8 +46,8 @@ The new code is tested by three new methods added to existing classes, all calle
 
 The variants in `GeoWidgetUtilsTest` and `GeoUtilsTest` check results for `gps_result` and `location_accuracy` as returned by their respective methods. In `GeoPolyActivityTest` the test is of the state of `locationStatus` following each fake fix. 
 
-The changes to the implementation of `getGeoPointAnswerToDisplay` and `updateUi` can break some existing tests when the accuracy value is < 1. So in `GeoWidgetUtilsTest`, `?` and `` have been updated, as has `?` in `GeoPolyActivityTest`. 
+The changes to the implementation of `getGeoPointAnswerToDisplay` necessitates an update to  `?` in  `GeoWidgetUtilsTest`, which in fact only tests for accuracies below 1 m.
 
-I've also taken the opportunity to replace `?` with `?`which supplies a more realistic range of test inputs to `GeoWidgetUtilsTest`: in particular E/S latitudes/longitudes.
+
 
 

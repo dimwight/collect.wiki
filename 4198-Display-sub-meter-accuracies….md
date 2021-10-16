@@ -4,7 +4,7 @@ Addresses #4198
 See 'Simulation' and 'Testing' below.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-See 'The issue' and 'The code' below.
+See 'The issue' and 'The update' below.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 None?
@@ -27,7 +27,7 @@ No.
 - `location_accuracy` used by `getAccuracyMessage` in `GeoPointActivity`, and by 
 `formatLocationStatus` in `GeoPointMapActivity`
 
-### The code
+### The update
 Each format string now needs two variants, for formatting accuracy as _cm_ or _m_. So code using these strings has to look at the accuracy value so as to
 - decide which format to use, and
 - where the answer is _cm_, scale the value to match ie multiply by 100.

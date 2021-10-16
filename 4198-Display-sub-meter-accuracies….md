@@ -41,7 +41,7 @@ In addition to the formal testing described below, there was a need to simulate 
 
 So for now at least `SIMULATED_ACCURACY` has been added to `GeoUtils`, for use when `simulateAccuracy` is set, and intercepts accuracy values to enable manual confirmation that _cm_ formatting is applied when appropriate (including a frankly specious mod to `FormEntryPromptUtils`). 
 
-_[geowidgets.xlsx](https://docs.google.com/spreadsheets/d/1EmJEGv_rzSJspxqcn9flUMxRPJaDw1bL/edit?usp=drivesdk&ouid=113066539177516330996&rtpof=true&sd=true)_ can be used to view the simulation.
+The form defined in _[geowidgets.xlsx](https://docs.google.com/spreadsheets/d/1EmJEGv_rzSJspxqcn9flUMxRPJaDw1bL/edit)_ can be used to view the simulation.
 
 ### Testing
 The new code is tested by three new methods added to existing classes, all called `locationAccuracyIsFormattedInAppropriateUnit` since they perform essentially the same task by iterating through the `TEST_ACCURACIES` added to `GeoUtils`. 

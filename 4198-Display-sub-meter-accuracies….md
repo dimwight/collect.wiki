@@ -1,7 +1,7 @@
 Addresses #4198
 
 #### What has been done to verify that this works as intended?
-See 'Testing' below.
+See 'Simulation' and 'Testing' below.
 
 #### Why is this the best possible solution? Were any other approaches considered?
 See 'The issue' and 'The code' below.
@@ -10,7 +10,7 @@ See 'The issue' and 'The code' below.
 None?
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-None.
+_[geowidgets.xlsx](https://docs.google.com/spreadsheets/d/1EmJEGv_rzSJspxqcn9flUMxRPJaDw1bL/edit?usp=drivesdk&ouid=113066539177516330996&rtpof=true&sd=true)_ used for development testing, see 'Simulation' below.
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 No.

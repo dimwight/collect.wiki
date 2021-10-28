@@ -7,7 +7,7 @@ Tested manually using [text4480.xlsx](https://docs.google.com/spreadsheets/d/1Rd
 As described in [the docs](https://docs.getodk.org/form-styling/?highlight=markdown), Collect supports Markdown/HTML markup in text destined for display, so that in `HierarchyListAdapter`, `onBindViewHolder` treats the `secondaryText` of `HierarchyElement` as HTML. 
 
 Thus in the test form, text within <> 
-- if arbitrary as in _test1_ is discarded as an unsupported tag?
+- if arbitrary as in _test1_ is discarded 
 - if defining valid markup as in _test2_ is rendered appropriately
 
 This has to be wrong when the text is actually that of a question answer, which as pointed out by @mmarciniak90 is stored elsewhere as entered.

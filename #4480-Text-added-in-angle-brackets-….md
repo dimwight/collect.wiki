@@ -8,7 +8,7 @@ Tested manually
 #### Why is this the best possible solution? Were any other approaches considered?
 As described in [the docs](https://docs.getodk.org/form-styling/?highlight=markdown), Collect supports Markdown/HTML markup in display text. Thus in `HierarchyListAdapter`, `onBindViewHolder` treats the `secondaryText` of `HierarchyElement` as HTML, with the result that arbitrary text in angle brackets <> is discarded (as an unsupported tag?). This has to be wrong when the text is actually that of a question answer, which as pointed out by @? is stored correctly as entered.
 
-However the fix is easy, just to leave the text unprocessed when the `Type` of the element is `QUESTION`. 
+However the fix is easy - just leave the text unprocessed when the `Type` of the element is `QUESTION`. 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Bug as described in issue has been removed. Only possible regression would be in tests that depend on rendering of answers. 

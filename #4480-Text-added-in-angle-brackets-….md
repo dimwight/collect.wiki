@@ -18,7 +18,7 @@ However the fix is easy - just leave the text unprocessed when the `Type` of the
 Bug as described in issue has been removed. Only possible regression would be in tests that depend on rendering of answers. 
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-Developed and tested with ? with default that reproduces issue. 
+Developed and tested with [text4480.xlsx](https://docs.google.com/spreadsheets/d/1Rdga_7J6okB9NWY2iXYn-oWftF_AGb6G/edit) with defaults that reproduce the issue. 
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 No?

@@ -4,7 +4,7 @@ Resolves #4480
 Tested manually using [text4480.xlsx](https://docs.google.com/spreadsheets/d/1Rdga_7J6okB9NWY2iXYn-oWftF_AGb6G/edit)
 
 #### Why is this the best possible solution? Were any other approaches considered?
-As described in [the docs](https://docs.getodk.org/form-styling/?highlight=markdown), Collect supports Markdown/HTML markup in text destined for display, so that in `HierarchyListAdapter`, `onBindViewHolder` treats the `secondaryText` of `HierarchyElement` as HTML. 
+As described in [the docs](https://docs.getodk.org/form-styling/?highlight=markdown#inline-html), Collect supports Markdown/inline HTML in text destined for display, so that in `HierarchyListAdapter`, `onBindViewHolder` treats the `secondaryText` of `HierarchyElement` as HTML. 
 
 Thus in the test form, text within <> 
 - if arbitrary as in _test1_ is discarded 

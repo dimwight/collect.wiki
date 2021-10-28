@@ -6,7 +6,7 @@ Resolves #4480
 Tested manually
 
 #### Why is this the best possible solution? Were any other approaches considered?
-As described in [the docs](https://docs.getodk.org/form-styling/?highlight=markdown), Collect supports Markdown/HTML markup in display text. Thus in `HierarchyListAdapter`, `onBindViewHolder` treats the `secondaryText` of `HierarchyElement` as 
+As described in [the docs](https://docs.getodk.org/form-styling/?highlight=markdown), Collect supports Markdown/HTML markup in display text. Thus in `HierarchyListAdapter`, `onBindViewHolder` treats the `secondaryText` of `HierarchyElement` as HTML, discarding text in angle brackets <> as 
 
 HierarchyElement.Type.QUESTION
 

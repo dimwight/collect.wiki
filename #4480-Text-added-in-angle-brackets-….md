@@ -1,12 +1,10 @@
-https://github.com/getodk/collect/issues/4480
-
 Resolves #4480
 
 #### What has been done to verify that this works as intended?
-Tested manually
+Tested manually using [text4480.xlsx](https://docs.google.com/spreadsheets/d/1Rdga_7J6okB9NWY2iXYn-oWftF_AGb6G/edit)
 
 #### Why is this the best possible solution? Were any other approaches considered?
-As described in [the docs](https://docs.getodk.org/form-styling/?highlight=markdown), Collect supports Markdown/HTML markup in text intended for display. Thus in `HierarchyListAdapter`, `onBindViewHolder` treats the `secondaryText` of `HierarchyElement` as HTML, with the result that arbitrary text within <> is discarded (as an unsupported tag?). This has to be wrong when the text is actually that of a question answer, which as pointed out by @? is stored elsewhere as entered.
+As described in [the docs](https://docs.getodk.org/form-styling/?highlight=markdown), Collect supports Markdown/HTML markup in text intended for display. Thus in `HierarchyListAdapter`, `onBindViewHolder` treats the `secondaryText` of `HierarchyElement` as HTML, with the result that arbitrary text within <> is discarded (as an unsupported tag?). This has to be wrong when the text is actually that of a question answer, which as pointed out by @mmarciniak90 is stored elsewhere as entered.
 
 However the fix is easy - just leave the text unprocessed when the `Type` of the element is `QUESTION`. 
 

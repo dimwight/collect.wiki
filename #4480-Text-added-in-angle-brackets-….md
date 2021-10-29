@@ -12,7 +12,7 @@ So in the test form answers, text within <>
 - if arbitrary as in _test1_ is discarded 
 - if defining valid markup as in _test2_ is rendered to suit
 
-This has to be wrong when the text is actually that of a question answer, which as pointed out by @mmarciniak90 is stored correctly as entered.
+This has to be wrong when the text is actually that of a question answer, which as pointed out by @mmarciniak90 is recorded exactly as entered.
 
 However the fix is easy - when the `Type` of the element is `QUESTION`, just use the text as is. 
 

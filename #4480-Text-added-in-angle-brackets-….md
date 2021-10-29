@@ -14,7 +14,7 @@ So in the test form answers, text within <>
 
 This has to be wrong when the text is actually that of a question answer, which as pointed out by @mmarciniak90 is recorded exactly as entered.
 
-The fix is easy - when the `Type` of the element is `QUESTION`, just use the text as is. 
+The fix is easy - when the `Type` of the element is `QUESTION`, render the text as is. 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Bug as described in issue has been removed. Only possible regression would be in tests that depend on rendering of answers. 

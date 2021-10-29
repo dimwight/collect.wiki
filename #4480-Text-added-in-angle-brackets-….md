@@ -4,7 +4,7 @@ Resolves #4480
 Tested manually using [text4480.xlsx](https://docs.google.com/spreadsheets/d/1Rdga_7J6okB9NWY2iXYn-oWftF_AGb6G/edit)
 
 #### Why is this the best possible solution? Were any other approaches considered?
-As described in [the docs](https://docs.getodk.org/form-styling/?highlight=markdown#inline-html), Collect supports Markdown/inline HTML in text destined for display.
+As described in [the docs](https://docs.getodk.org/form-styling/?highlight=markdown#inline-html), Collect supports inline HTML in text destined for display.
 
 Thus in `HierarchyListAdapter`, `onBindViewHolder` treats the `secondaryText` of `HierarchyElement` as HTML. 
 

@@ -20,7 +20,7 @@ The fix is easy - when the `Type` of the element is `QUESTION`, render `secondar
 Bug as described in issue has been removed. Only possible regression would be in tests that depend on rendering of answers. 
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-Developed and tested with [text4480.xlsx](https://docs.google.com/spreadsheets/d/1Rdga_7J6okB9NWY2iXYn-oWftF_AGb6G/edit) with defaults that reproduce the issue. 
+Developed and tested with [text4480.xlsx](https://docs.google.com/spreadsheets/d/1Rdga_7J6okB9NWY2iXYn-oWftF_AGb6G/edit) which defines defaults that reproduce the issue. 
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 No?

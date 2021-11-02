@@ -2,7 +2,7 @@ The validations of _time1_ and _time2_ both pass through `evaluateConstraint` in
 
 However _time1_ and _time2_ take surprisingly different routes to these results, as follows.
 
-#### _time1_: constraint `. <= now()`
+#### _time1_ - constrained with `. <= now()`
 - `a` is an `XPathPathExpr` while `b` is an `XPathFuncExpr`.
 
 To start with `a` evaluates to an `XPathNodeset`, and `b` to a `Date` using 
@@ -10,7 +10,7 @@ To start with `a` evaluates to an `XPathNodeset`, and `b` to a `Date` using
 
 This of course is wrong as it truncates the value to whole days, this PR proposes `fractionalDaysSinceEpoch` which doesn't. 
 
-#### Constraint `decimal-date-time(.) <= decimal-date-time(now())`
+#### `time2` - constrained with `decimal-date-time(.) <= decimal-date-time(now())`
 Both `a` and 'b' evaluate directly to `double` results by calling `toDecimalDateTime` at L217, with parameters created as above: for `a` the unpacked value, for `b` the 
 
 

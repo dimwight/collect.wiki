@@ -3,7 +3,7 @@ The validations of _time1_ and _time2_ both pass through `evaluateConstraint` in
 However _time1_ and _time2_ take surprisingly different routes to these results, as follows.
 
 #### _time1_ - constrained with `. <= now()`
-- `a` is an `XPathPathExpr` while `b` is an `XPathFuncExpr`.
+- `a` is an `XPathPathExpr`, `b` is an `XPathFuncExpr` with `id` of `"now"`.
 
 To start with `a` evaluates to an `XPathNodeset`, and `b` to a `Date` using 
 `new DateTime().toDate()` at L337. These results are then passed to `toNumeric` in `?`, which converts the `a` result into a `Date` using `unpack` in `XPathNodeset`, then both results to `double` using `daysSinceEpoch` in `DateUtils`. 

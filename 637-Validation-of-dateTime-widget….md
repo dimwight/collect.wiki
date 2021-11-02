@@ -2,7 +2,7 @@ The validations of _time1_ and _time2_ both pass through `evaluateConstraint` in
 
 However _time1_ and _time2_ take surprisingly different routes to these results, as follows.
 
-#### Constraint `. <= now()`
+#### _time1_: constraint `. <= now()`
 - `a` is an `XPathPathExpr` while `b` is an `XPathFuncExpr`.
 
 To start with `a` evaluates to an `XPathNodeset`, and `b` to a `Date` using 

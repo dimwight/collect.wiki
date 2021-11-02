@@ -9,6 +9,7 @@ To start with `a` evaluates to an `XPathNodeset`, and `b` to a `Date` using
 This of course is wrong as it truncates the value to whole days, this PR proposes `fractionalDaysSinceEpoch` which doesn't. 
 
 #### Constraint `decimal-date-time(.) <= decimal-date-time(now())`
+Both `a` and 'b' evaluate directly to `double` results by calling `toDecimalDateTime` at L217, with parameters created as above: for `a` the unpacked value, for `b` the 
 
 
 

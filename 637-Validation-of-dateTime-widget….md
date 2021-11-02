@@ -1,4 +1,4 @@
-The validations of _time1_ and _time2_ both pass through `evaluateConstraint` in `FormDef`, arriving at `eval` in `XPathCmpExpr`. This compares the `double` results of two `XPathFuncExpr`s - `a` for `.` and `b` for `now()`.  
+The validations of _time1_ and _time2_ both pass through `evaluateConstraint` in `FormDef`, arriving at `eval` in `XPathCmpExpr`. This compares the `double` results of two `XPathExpr?ession`s - `a` for `.` and `b` for `now()`.  
 
 However _time1_ and _time2_ take surprisingly different routes to these results, as follows.
 

@@ -6,7 +6,7 @@ However _time1_ and _time2_ take surprisingly different routes to these results,
 - `a` is an `XPathPathExpr`, `b` is an `XPathFuncExpr` with `name` of `"now"`.
 
 To start with `a` evaluates to an `XPathNodeset`, and `b` to a `Date` using 
-`new DateTime().toDate()` at L337. These results are then passed to `toNumeric` in `?`, which converts the `a` result into a `Date` using `unpack` in `XPathNodeset`, then both results to `double` using `daysSinceEpoch` in `DateUtils`. 
+`new DateTime().toDate()` at L337. These results are then passed to `toNumeric` in `XPathFuncExpr`, which converts the `a` result into a `Date` using `unpack` in `XPathNodeset`, then both results to `double` using `daysSinceEpoch` in `DateUtils`. 
 
 This of course is wrong as it truncates the value to whole days, this PR proposes `fractionalDaysSinceEpoch` which doesn't. 
 

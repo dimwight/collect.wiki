@@ -3,7 +3,7 @@ The validations of _time1_ and _time2_ both pass through `evaluateConstraint` in
 However _time1_ and _time2_ take surprisingly different routes to these results, as follows.
 
 #### _time1_ - constrained with `. <= now()`
-- `a` is an `XPathPathExpr`, `b` is an `XPathFuncExpr` with `id` of `"now"`.
+- `a` is an `XPathPathExpr`, `b` is an `XPathFuncExpr` with `name` of `"now"`.
 
 To start with `a` evaluates to an `XPathNodeset`, and `b` to a `Date` using 
 `new DateTime().toDate()` at L337. These results are then passed to `toNumeric` in `?`, which converts the `a` result into a `Date` using `unpack` in `XPathNodeset`, then both results to `double` using `daysSinceEpoch` in `DateUtils`. 
@@ -11,7 +11,7 @@ To start with `a` evaluates to an `XPathNodeset`, and `b` to a `Date` using
 This of course is wrong as it truncates the value to whole days, this PR proposes `fractionalDaysSinceEpoch` which doesn't. 
 
 #### _time2_ - constrained with `decimal-date-time(.) <= decimal-date-time(now())`
-- Both `a` and `b` are `XPathFuncExpr`s with `id` of `"decimal-date-time"`.
+- Both `a` and `b` are `XPathFuncExpr`s with `name` of `"decimal-date-time"`.
 
 Both `a` and `b` evaluate directly to `double` results by calling `toDecimalDateTime` at L217, with parameters created as above: for `a` the unpacked value of `time2`, for `b` the `Date` value of `now()`. The results are not truncated, so the `XPathCmpExpr` evaluates correctly. 
 

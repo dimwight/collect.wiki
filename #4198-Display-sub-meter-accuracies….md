@@ -56,6 +56,7 @@ The variants in `GeoWidgetUtilsTest` and `GeoUtilsTest` check results for `gps_r
 
 Two further tests have been updated:
 
-- The new implementation of `getGeoPointAnswerToDisplay` necessitates an update to `getAnswerToDisplay…returnsAnswer` in  `GeoWidgetUtilsTest`, which in fact only tests currently for accuracies below 1 m.
+- The new implementation of `getGeoPointAnswerToDisplay` necessitates an update in  `GeoWidgetUtilsTest`t etAnswerToDisplay…returnsAnswer`
+,which in fact only tests currently for accuracies below 1 m.
 
 - `GeoPointMapActivityTest` has been updated to switch off simulation. 

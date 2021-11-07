@@ -37,7 +37,7 @@ This is coded independently for `gps_result` and `location_status_accuracy` etc,
 To avoid duplicate code for `location_accuracy`, `getAccuracyMessage` and `formatLocationStatus` now get their formatted string from `getAccuracyUnitString` in `GeoUtils`. 
 
 #### The strings
-The [previous version](https://github.com/getodk/collect/pull/4866) proposed replacing each existing string with a pair suffixed `_m` and `_cm`. This however implied a noticeable burden of localisation for a cosmetic change that will be meaningful to very few users in at least the medium term. 
+The [previous version](https://github.com/getodk/collect/pull/4866) of this PR proposed replacing each existing string with a pair suffixed `_m` and `_cm`. This however implied a noticeable burden of localisation for a cosmetic change that will be meaningful to very few users in at least the medium term. 
 
 For this reworking the existing strings are retained for _m_ formatting, with new strings only for _cm_. For now the new strings are commented as 
 `<!-- Low-priority for localisation -->`, since the few users who encounter them will certainly be able to understand the default string. 

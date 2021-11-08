@@ -1,4 +1,4 @@
-Addresses #4198 (rework of #4866)
+Addresses #4198 (revises #4866)
 
 #### What has been done to verify that this works as intended?
 See 'Simulation' and 'Testing' below.

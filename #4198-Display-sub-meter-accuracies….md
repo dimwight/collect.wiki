@@ -36,6 +36,8 @@ This is coded independently for `gps_result` and `location_status_accuracy` etc,
 
 To avoid duplicate code for `location_accuracy`, `getAccuracyMessage` and `formatLocationStatus` now get their formatted string from `getAccuracyUnitString` in `GeoUtils`. 
 
+In `GeoPointActivity`, `truncateDouble `has been removed since it is no longer called by `getAccuracyMessage`. 
+
 #### The strings
 The [previous version](https://github.com/getodk/collect/pull/4866) of this PR replaced each existing string with a pair suffixed `_m` and `_cm`. This however implied a noticeable burden of localisation for a cosmetic change that will be visible to very few users in at least the medium term. 
 

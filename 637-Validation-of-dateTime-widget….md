@@ -21,7 +21,7 @@ This of course is wrong as it truncates the value to whole days, the call should
 #### _time2_ - constrained with `decimal-date-time(.) <= decimal-date-time(now())`
 - Both `a` and `b` are `XPathFuncExpr`s with `name` of `"decimal-date-time"`.
 
-Both `a` and `b` evaluate directly to `double` results by calling `toDecimalDateTime` at L217, with parameters created as above: for `a` the unpacked value of `time2`, for `b` the `Date` value of `now()`. The results are not truncated, so the `XPathCmpExpr` evaluates correctly. 
+Both `a` and `b` evaluate directly to `double` results by calling `toDecimalDateTime` at L217, with parameters created as for _time1_ for `a` the unpacked value of _time2_, for `b` the `Date` value of `now()`. The results are not truncated, so the `XPathCmpExpr` evaluates correctly. 
 
 
 

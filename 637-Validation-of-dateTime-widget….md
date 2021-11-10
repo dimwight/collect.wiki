@@ -1,7 +1,9 @@
 ### The issue 
-Reproduced in [datetime637.xlsx]() where questions _time1_ and _time2_ demonstrate the effects of different constraints. 
+Reproduced in [datetime637.xlsx]() which demonstrates the two points raised by @yanokwa. Curiously these are thematically related but completely independent in the code. 
 
-The validations of both pass through `evaluateConstraint` in `FormDef`, arriving at `eval` in `XPathCmpExpr`. This compares the `double` results of evaluating two `XPathExpression`s - `a` for `.` and `b` for `now()`.  
+#### Effect of constraints
+
+Questions _time1_ and _time2_ have different constraints. The validations of both pass through `evaluateConstraint` in `FormDef`, arriving at `eval` in `XPathCmpExpr`. This compares the `double` results of evaluating two `XPathExpression`s - `a` for `.` and `b` for `now()`.  
 
 However _time1_ and _time2_ take surprisingly different routes to these results, as follows.
 

@@ -2,7 +2,7 @@
 Reproduced in [datetime637.xlsx]() which demonstrates the two points raised by @yanokwa. Curiously these are thematically related but completely independent in the code. 
 
 #### Rendering of date and time
-Note _note12_ following questions _time1_ and _time2_ confirms that for `dateTime` answers only the date is currently rendered. 
+Note _note12_ following questions _time1_ and _time2_ confirms that for `dateTime` answers only the date is currently rendered. The reason is very simple, in `XPathFuncExpr` a `Date` is formatted in `toString` by calling `formatDate` in `DateUtils` rather than the obviously correct `formatDateTime`. 
 
 #### Effect of constraints
 

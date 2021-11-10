@@ -16,7 +16,7 @@ However _time1_ and _time2_ take surprisingly different routes to these results,
 To start with `a` evaluates to an `XPathNodeset`, and `b` to a `Date` using 
 `new DateTime().toDate()` at L337. These results are then passed to `toNumeric` in `XPathFuncExpr`, which converts the `a` result into a `Date` using `unpack` in `XPathNodeset`, then both results to `double` using `daysSinceEpoch` in `DateUtils`. 
 
-This of course is wrong as it truncates the value to whole days, the call whould be to `fractionalDaysSinceEpoch` which doesn't. 
+This of course is wrong as it truncates the value to whole days, the call should be to `fractionalDaysSinceEpoch` which doesn't. 
 
 #### _time2_ - constrained with `decimal-date-time(.) <= decimal-date-time(now())`
 - Both `a` and `b` are `XPathFuncExpr`s with `name` of `"decimal-date-time"`.

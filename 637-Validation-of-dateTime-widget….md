@@ -5,6 +5,10 @@ Form defined by [datetime637.xlsx](
 https://docs.google.com/spreadsheets/d/1UrnR79ny524vHpSSXnIxlAfI3EVs8djT
 ) reproduces the bugs and verifies the fixes.
 
+- `datetime` _time1_ is constrained with `. <= now()`
+- `datetime` _time2_ is constrained with `decimal-date-time(.) <= decimal-date-time(now())`
+- `note` _note12_ renders the two answers 
+
 #### Why is this the best possible solution? Were any other approaches considered?
 Fixes are self-evident?
 

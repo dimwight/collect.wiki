@@ -1,3 +1,7 @@
+## The fixes
+
+
+
 ## The issue
 Reproduced in [datetime637.xlsx]() which demonstrates the two points raised by @yanokwa. Curiously these are thematically related but completely independent in the code. 
 

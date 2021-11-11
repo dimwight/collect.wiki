@@ -49,7 +49,7 @@ Both `a` and `b` evaluate directly to `double` results by calling `toDecimalDate
 The `note` _note12_ following questions _time1_ and _time2_ confirms that for `dateTime` answers only the date is currently rendered. The reason is very simple - in `XPathFuncExpr` a `Date` is currently formatted in `toString` by calling `formatDate` in `DateUtils` rather than `formatDateTime`. 
 
 ## The fixes
-For both constraints and rendering as detailed above the fix is simply to call the obviously correct method of `DateUtils`. 
+For both constraints and rendering as detailed above the fix is to call the obviously correct method of `DateUtils`. 
 
 
 

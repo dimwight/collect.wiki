@@ -1,21 +1,21 @@
 Resolves #637
 
 #### What has been done to verify that this works as intended?
-
+Form defined by []() both reproduces the issue and verifies the fixes.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-
+Fixes are self-evident?
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
+Corrects previous misbehaviour; no regression risk?
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-
-
+As above.
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 No?
 
-
+----
 
 ### The issue
 Tracing the state of the form instance as repeats are added shows that the key code is in JR. The initial instance is created with nested repeat(s), but subsequent repeats are empty to start with. 

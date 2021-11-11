@@ -22,8 +22,6 @@ No?
 
 
 
-## The fixes
-For both constraints and rendering as detailed above the fix is simply to call the obviously correct method of `DateUtils`. 
 
 ## The issue
 Reproduced in [datetime637.xlsx]() which demonstrates the two points raised by @yanokwa. Curiously these are thematically related but completely independent in the code. 
@@ -50,6 +48,8 @@ Both `a` and `b` evaluate directly to `double` results by calling `toDecimalDate
 ### Rendering of date and time
 The `note` _note12_ following questions _time1_ and _time2_ confirms that for `dateTime` answers only the date is currently rendered. The reason is very simple - in `XPathFuncExpr` a `Date` is currently formatted in `toString` by calling `formatDate` in `DateUtils` rather than `formatDateTime`. 
 
+## The fixes
+For both constraints and rendering as detailed above the fix is simply to call the obviously correct method of `DateUtils`. 
 
 
 

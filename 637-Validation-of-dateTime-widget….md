@@ -1,10 +1,10 @@
-### The issues 
+## The issues 
 Reproduced in [datetime637.xlsx]() which demonstrates the two points raised by @yanokwa. Curiously these are thematically related but completely independent in the code. 
 
-#### Rendering of date and time
+### Rendering of date and time
 The `note` _note12_ following questions _time1_ and _time2_ confirms that for `dateTime` answers only the date is currently rendered. The reason is very simple - in `XPathFuncExpr` a `Date` is currently formatted in `toString` by calling `formatDate` in `DateUtils` rather than `formatDateTime`. 
 
-#### Effect of constraints
+### Effect of constraints
 
 Questions _time1_ and _time2_ have different constraints. The validations of both pass through `evaluateConstraint` in `FormDef`, arriving at `eval` in `XPathCmpExpr`. This compares the `double` results of evaluating two `XPathExpression`s - `a` for `.` and `b` for `now()`.  
 

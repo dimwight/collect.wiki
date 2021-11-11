@@ -1,6 +1,5 @@
 ## The fixes
-
-
+For both constraints and rendering as detailed above the fix is simply to call the obviously correct method of `DateUtils`. 
 
 ## The issue
 Reproduced in [datetime637.xlsx]() which demonstrates the two points raised by @yanokwa. Curiously these are thematically related but completely independent in the code. 

@@ -19,19 +19,7 @@ No?
 
 ----
 
-### The issue
-Tracing the state of the form instance as repeats are added shows that the key code is in JR. The initial instance is created with nested repeat(s), but subsequent repeats are empty to start with. 
 
-Stepping through adding a repeat shows that in `FormDef` the template tree acquired in `createNewRepeat` has the appropriate members. However when this is passed to `FormInstance.copyNode`, `TreeElement.deepCopy` fails to include them because their multiplicities are all `INDEX_TEMPLATE` ie -2. Even if it did copy them, their multiplicities would stop them being indexable. 
-
-### The fix
-The obvious solution is to copy the whole template and set multiplicities to `DEFAULT_MULTIPLICITY` ie 0. This will be correct for all nested repeats and the appropriate value for the repeat root is set in `copyNode`.
-
-Both `copyNode` and `deepCopy` have multiple call sites, so modifying either will most likely result in regression.
-
-However in `createNewRepeat` we can pass to `copyNode` a clone of the template with adjusted multiplicities, created using an analogue in `TreeElement` of `deepCopy`. (The subsequent copying in `copyNode` will then be harmlessly redundant.)
-
-This small change has the desired effect and should be safe from regression
 
 
 ## The fixes

@@ -1,4 +1,4 @@
-Why not just insert the date() function?
+Why not just insert the `date()` function?
 ```
-<bind calculate=" /data/d  + 1" nodeset="/data/calc-date-inline" readonly="true()" type="date" />
+<bind calculate="date( /data/d  + 1)" nodeset="/data/calc-date-inline" readonly="true()" type="date" />
 ```

@@ -1,6 +1,5 @@
-
 ### The issue
-#4198 is essentially about display formatting, so the natural starting point in attacking it was to identify strings that display GPS accuracy. They seem to be the following:
+#4198 is essentially about display formatting, so the natural starting point was to identify strings that display GPS accuracy. They seem to be the following:
 - `gps_result` used by `getGeoPointAnswerToDisplay` in `GeoWidgetUtils`, called by `GeoPointActivity` and by `GeoPointMapActivity`
 - `location_status_accuracy` etc used by `updateUi` in `GeoPolyActivity`
 - `location_accuracy` used by `getAccuracyMessage` in `GeoPointActivity`, and by 

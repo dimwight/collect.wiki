@@ -1,24 +1,3 @@
-Addresses #4198 (revises #4866)
-
-#### What has been done to verify that this works as intended?
-See 'Simulation' and 'Testing' below.
-
-#### Why is this the best possible solution? Were any other approaches considered?
-See 'The issue' and 'The update' below.
-
-#### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-None?
-
-#### Do we need any specific form for testing your changes? If so, please attach one.
-_[geowidgets.xlsx](https://docs.google.com/spreadsheets/d/1EmJEGv_rzSJspxqcn9flUMxRPJaDw1bL/edit)_ used for development testing, see 'Simulation' below.
-
-#### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
-No.
-
-#### Before submitting this PR, please make sure you have:
-- [x] run `./gradlew checkAll` and confirmed all checks still pass OR confirm CircleCI build passes and run `./gradlew connectedDebugAndroidTest` locally.
-- [x] verified that any code or assets from external sources are properly credited in comments and/or in the [about file](https://github.com/getodk/collect/blob/master/collect_app/src/main/assets/open_source_licenses.html).
-- [x] verified that any new UI elements use theme colors. [UI Components Style guidelines](https://github.com/getodk/collect/blob/master/docs/CODE-GUIDELINES.md#ui-components-style-guidelines)
 
 ### The issue
 #4198 is essentially about display formatting, so the natural starting point in attacking it was to identify strings that display GPS accuracy. They seem to be the following:
@@ -59,4 +38,28 @@ Two further tests have been updated:
 
 - The new implementation of `getGeoPointAnswerToDisplay` necessitates an update in  `GeoWidgetUtilsTest`to `getAnswerToDisplay…returnsAnswer`, which in fact only tests currently for accuracies below 1 m.
 
-- `GeoPointMapActivityTest` has been updated for now to switch off simulation. 
+- `GeoPointMapActivityTest` has been updated for now to switch off simulation.
+
+----
+Addresses #4198 (revises #4866)
+
+#### What has been done to verify that this works as intended?
+See 'Simulation' and 'Testing' below.
+
+#### Why is this the best possible solution? Were any other approaches considered?
+See 'The issue' and 'The update' below.
+
+#### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
+None?
+
+#### Do we need any specific form for testing your changes? If so, please attach one.
+_[geowidgets.xlsx](https://docs.google.com/spreadsheets/d/1EmJEGv_rzSJspxqcn9flUMxRPJaDw1bL)_ used for development testing, see 'Simulation' below.
+
+#### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
+No.
+
+#### Before submitting this PR, please make sure you have:
+- [x] run `./gradlew checkAll` and confirmed all checks still pass OR confirm CircleCI build passes and run `./gradlew connectedDebugAndroidTest` locally.
+- [x] verified that any code or assets from external sources are properly credited in comments and/or in the [about file](https://github.com/getodk/collect/blob/master/collect_app/src/main/assets/open_source_licenses.html).
+- [x] verified that any new UI elements use theme colors. [UI Components Style guidelines](https://github.com/getodk/collect/blob/master/docs/CODE-GUIDELINES.md#ui-components-style-guidelines)
+ 

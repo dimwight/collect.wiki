@@ -17,7 +17,7 @@ To avoid duplicate code for `location_accuracy`, `getAccuracyMessage` and `forma
 Finally `truncateDouble` is no longer called by `getAccuracyMessage`, but its logic is still required in several locations to it has been made static and moved to `GeoUtils`. 
 
 #### The strings
-The [previous version](https://github.com/getodk/collect/pull/4866) of this PR replaced each existing string with a pair suffixed `_m` and `_cm`. This however implied a noticeable burden of localisation for a cosmetic change that will be visible to very few users in at least the medium term. 
+The [previous version](https://github.com/getodk/collect/pull/4866) of this PR replaced each existing string with a pair suffixed `_m` and `_cm`. This however implied a significant burden of localisation for a cosmetic change that will be visible to very few users in at least the medium term. 
 
 For this revision the existing strings are retained for _m_ formatting, with new strings only for _cm_. The new strings are commented as `<!-- Low-priority for localisation -->`, given that the few users who encounter them will almost certainly understand the default. 
 

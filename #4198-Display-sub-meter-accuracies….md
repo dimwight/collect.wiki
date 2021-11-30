@@ -3,7 +3,7 @@
 - `gps_result` used by `getGeoPointAnswerToDisplay` in `GeoWidgetUtils`, called by `GeoPointActivity` and by `GeoPointMapActivity`
 - `location_status_accuracy` etc used by `updateUi` in `GeoPolyActivity`
 - `location_accuracy` used by `getAccuracyMessage` in `GeoPointActivity`, and by 
-`formatLocationStatus` in `GeoPointMapActivity`
+`formatLocationStatus` in `GeoPointMapActivity` 
 
 ### The update
 Each format string now needs two variants, for formatting accuracy as _cm_ or _m_. So code using these strings has to look at the accuracy value so as to
@@ -14,7 +14,7 @@ This is coded independently for `gps_result` and `location_status_accuracy` etc,
 
 To avoid duplicate code for `location_accuracy`, `getAccuracyMessage` and `formatLocationStatus` now get their formatted string from `getAccuracyUnitString` in `GeoUtils`. 
 
-Finally `truncateDouble` is no longer called by `getAccuracyMessage`, but its logic is still required in several locations to it has been made static and moved to `GeoUtils`. 
+Finally `truncateDouble` is no longer called by `getAccuracyMessage`, but its logic is still required in several locations. So it has been made static, moved to `GeoUtils` and renamed to `truncateDoubleValue` to avoid confusion with `truncateDouble` in `GeoWidgetUtils`. 
 
 #### The strings
 The [previous version](https://github.com/getodk/collect/pull/4866) of this PR replaced each existing string with a pair suffixed `_m` and `_cm`. This however implied a significant burden of localisation for a cosmetic change that will be visible to very few users in at least the medium term. 

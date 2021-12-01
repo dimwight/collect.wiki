@@ -33,7 +33,7 @@ The new code is tested by three new methods added to (mostly) existing classes, 
 
 The variants in `GeoWidgetUtilsTest` and `GeoUtilsTest` check results for `gps_result` and `location_accuracy` as returned by their respective methods. In `GeoPolyActivityTest_Old` the test is of the state of `locationStatus` following each fake fix. 
 
-The rationale for `GeoPolyActivityTest_Old` is that the work for this PR was largely completed before the recent improvements to geolocation code. The updated `GeoPolyActivityTest` doesn't seem to lend itself to the test defined in the previous version, so for the time being this has been partially reinstated as `_Old`.
+The rationale for `GeoPolyActivityTest_Old` is that the work for this PR was largely completed before the recent improvements to geolocation code. The updated `GeoPolyActivityTest` doesn't seem to lend itself to the test defined within the framework of the old class, so for the time being this has been partially reinstated as `_Old`.
 
 Two further tests have been updated:
 

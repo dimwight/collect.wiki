@@ -1,6 +1,6 @@
 ### The issue
 There seem to be several strings that format GPS accuracy:
-- `gps_result` used by `getGeoPointAnswerToDisplay` in `GeoWidgetUtils`, called by `GeoPointActivity` and by `GeoPointMapActivity`
+- `gps_result` used by `getGeoPointAnswerToDisplay` in `GeoWidgetUtils`
 - `location_status_accuracy` etc used by `updateUi` in `GeoPolyActivity`
 - `location_accuracy` used by `getAccuracyMessage` in `GeoPointActivity`, and by 
 `formatLocationStatus` in `GeoPointMapActivity` 

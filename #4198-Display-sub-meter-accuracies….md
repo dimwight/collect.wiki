@@ -1,5 +1,5 @@
 ### The issue
-The obvious starting point was to identify strings that display GPS accuracy, which seem to be the following:
+There seem to be a few strings that format GPS accuracy:
 - `gps_result` used by `getGeoPointAnswerToDisplay` in `GeoWidgetUtils`, called by `GeoPointActivity` and by `GeoPointMapActivity`
 - `location_status_accuracy` etc used by `updateUi` in `GeoPolyActivity`
 - `location_accuracy` used by `getAccuracyMessage` in `GeoPointActivity`, and by 

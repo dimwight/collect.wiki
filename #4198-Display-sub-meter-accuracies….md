@@ -12,7 +12,7 @@ Each format string now needs two variants, for formatting accuracy as _cm_ or _m
 
 This is coded independently for `gps_result` and `location_status_accuracy` etc, with the complication that `getGeoPointAnswerToDisplay` which uses `gps_result` has to extract the accuracy value from its `answer` parameter. 
 
-To avoid duplicate code for `location_accuracy`, `getAccuracyMessage` and `formatLocationStatus` now get their formatted string from `getAccuracyUnitString` in `GeoUtils`. 
+To avoid duplicating code for `location_accuracy`, `getAccuracyMessage` and `formatLocationStatus` now get their formatted string from `getAccuracyUnitString` in `GeoUtils`. 
 
 Although `truncateDouble` is no longer called by `getAccuracyMessage` its logic is still required in several locations. So it has been made static and moved to `GeoUtils` as `truncateDoubleValue`, to avoid confusion with `truncateDouble` in `GeoWidgetUtils`. 
 

@@ -24,7 +24,7 @@ For this revision the existing strings are retained for _m_ formatting, with new
 ### Simulation
 In addition to the formal testing described below, there was a need to simulate cm accuracy so as to confirm coverage of all occurrences in the UI. 
 
-So for now at least `SIMULATED_ACCURACY` has been added to `GeoUtils`, for use when `simulateAccuracy` is set. It replaces real accuracy values to enable manual confirmation that _cm_ formatting is applied when appropriate (including a very dubious mod to `FormEntryPromptUtils`). 
+So for now at least `SIMULATED_ACCURACY` has been added to `GeoUtils`, for use when `simulateAccuracy` is set. It replaces real accuracy values to enable manual confirmation that _cm_ formatting is applied when appropriate (including a pretty specious mod to `FormEntryPromptUtils`). 
 
 The form defined in _[geowidgets.xlsx](https://docs.google.com/spreadsheets/d/1EmJEGv_rzSJspxqcn9flUMxRPJaDw1bL/edit)_ can be used to test with suitable values for `SIMULATED_ACCURACY`.
 

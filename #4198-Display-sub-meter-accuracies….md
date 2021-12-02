@@ -1,8 +1,8 @@
 ### The issue
 Several strings are used to display GPS accuracy:
-- `gps_result` used by `getGeoPointAnswerToDisplay` in `GeoWidgetUtils`
-- `location_status_accuracy` etc used by `updateUi` in `GeoPolyActivity`
-- `location_accuracy` used by `getAccuracyMessage` in `GeoPointActivity`, and by 
+- `gps_result` by `getGeoPointAnswerToDisplay` in `GeoWidgetUtils`
+- `location_status_accuracy` etc by `updateUi` in `GeoPolyActivity`
+- `location_accuracy` by `getAccuracyMessage` in `GeoPointActivity`, and by 
 `formatLocationStatus` in `GeoPointMapActivity` 
 
 ### The update

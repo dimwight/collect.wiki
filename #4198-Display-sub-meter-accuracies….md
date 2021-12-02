@@ -31,7 +31,7 @@ The form defined in _[geowidgets.xlsx](https://docs.google.com/spreadsheets/d/1E
 ### Testing
 The new code is tested by three new methods added to (mostly) existing classes, all called `locationAccuracyIsFormattedInAppropriateUnit` since they perform essentially the same task by iterating through the `TEST_ACCURACIES` added to `GeoUtils`. 
 
-The variants in `GeoWidgetUtilsTest` and `GeoUtilsTest` check results for `gps_result` and `location_accuracy` as returned by their respective methods. In `GeoPolyActivityTest_Old` the test is of the state of `locationStatus` following each fake fix. 
+The variants in `GeoWidgetUtilsTest` and `GeoUtilsTest` check results for `gps_result` and `location_accuracy` as returned by their respective methods. In `GeoPolyActivityTest_Old` the test is of the state of `location_status_accuracy` following a fake fix. 
 
 The rationale for `GeoPolyActivityTest_Old` is that the work for this PR was largely completed before the recent improvements to geolocation code. The updated `GeoPolyActivityTest` doesn't seem to lend itself to the test defined within the framework of the old class, so for the time being this has been partially reinstated as `_Old`.
 

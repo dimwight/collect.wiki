@@ -1,4 +1,4 @@
-I've been exploring further how JR handles dates, partly stimulated by the work that resulted in #652. However without even delving into the code it looks like some sense can be made of the underlying logic. 
+I've been exploring further how JR handles dates, partly stimulated by the work that resulted in #652. Without even delving into the code it looks like some sense can be made of the underlying logic. 
 
 It's easier to look in the hierarchy view to see what's going on. So in the form defined by _date-calcs-651.xlsx_ you can see clearly which calculations evaluate to numbers and which to dates.
 - _calc_0_ and _calc_1_ show that a path to data `/data/d`  and a reference `${d}` evaluate equally to a date - which makes sense since no actual calculation is being performed.

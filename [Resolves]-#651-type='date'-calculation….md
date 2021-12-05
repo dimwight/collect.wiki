@@ -5,7 +5,7 @@ It's easier to look in the hierarchy view to see what's going on. So in the form
 - _calc_2_, _calc_3_ and indeed _calc_4_ show that a substantive calculation evaluates to a number rather than a date; and _calc_5_ that of course the number can be passed to a further calculation.
 - _calc_6_ shows that an arbitrary number can be converted to a date
 
-Since this all perfectly logical and enables arbitrary calculations on dates, is there any pressing need for an improvement to the code? 
+Since this all perfectly logical and enables arbitrary calculations on dates, perhaps the current code is adequate? 
 
 -----
 You could just insert the `date()` function:

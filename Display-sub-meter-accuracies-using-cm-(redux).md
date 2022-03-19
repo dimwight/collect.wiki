@@ -34,7 +34,7 @@ Addresses #4198 (further reworking of #4866, #4966)
 See 'Simulation' and 'Testing' below.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-Improved and simplified thanks to @seadowg suggestions.
+Now improved and simplified - thanks @seadowg for your suggestions.
 
 ?See 'The issue' and 'The update' below.
 

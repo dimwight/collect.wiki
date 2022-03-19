@@ -33,6 +33,8 @@ Each format string now needs two variants, for formatting accuracy as _cm_ or _m
 - decide which format to use, and
 - where the answer is _cm_, scale the value to match ie multiply by 100.
 
+As suggested by @seadowg this is now encapsulated in a single method, returning the appropriate string; affected methods are adjusted to match.
+
 This is coded independently for `gps_result` and `location_status_accuracy` etc, with the complication that `getGeoPointAnswerToDisplay` which uses `gps_result` has to extract the accuracy value from its `answer` parameter. 
 
 To avoid duplicating code for `location_accuracy`, `getAccuracyMessage` and `formatLocationStatus` now get their formatted string from `getAccuracyUnitString` in `GeoUtils`. 

@@ -20,6 +20,8 @@ Although `truncateDouble` is no longer called by `getAccuracyMessage` its logic 
 ### Simulation
 In addition to the formal testing described below, there was a need to simulate cm accuracy so as to confirm coverage of all occurrences in the UI. 
 
+Once again thanks @seadowg for pointing out this can be done very simply by intercepting ?
+
 The form defined in _[geowidgets.xlsx](https://docs.google.com/spreadsheets/d/1EmJEGv_rzSJspxqcn9flUMxRPJaDw1bL/edit)_ can be used to test with suitable values for `SIMULATED_ACCURACY`.
 
 ### Testing

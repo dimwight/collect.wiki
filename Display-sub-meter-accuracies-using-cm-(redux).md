@@ -11,39 +11,19 @@ Each format string now needs two variants, for formatting accuracy as _cm_ or _m
 - decide which format to use, and
 - where the answer is _cm_, scale the value to match ie multiply by 100.
 
-As suggested by @seadowg this is now encapsulated in a single method, returning the appropriate string; affected methods are adjusted to match.
-
-This is coded independently for `gps_result` and `location_status_accuracy` etc, with the complication that `getGeoPointAnswerToDisplay` which uses `gps_result` has to extract the accuracy value from its `answer` parameter. 
+As suggested by @seadowg this is now encapsulated in a single method which returns the appropriate string; affected methods are adjusted to match.
 
 To avoid duplicating code for `location_accuracy`, `getAccuracyMessage` and `formatLocationStatus` now get their formatted string from `getAccuracyUnitString` in `GeoUtils`. 
 
 Although `truncateDouble` is no longer called by `getAccuracyMessage` its logic is still required in a couple of places. So it has been made static and moved to `GeoUtils` as `truncateDoubleValue`, to avoid confusion with `truncateDouble` in `GeoWidgetUtils`. 
 
-#### The strings
-The [previous version](https://github.com/getodk/collect/pull/4866) of this PR replaced each existing string with a pair suffixed `_m` and `_cm`. This however implied a significant burden of localisation for a cosmetic change that will be visible to very few users in at least the medium term. 
-
-For this revision the existing strings are retained for _m_ formatting, with new strings only for _cm_. The new strings are commented as `<!-- Low-priority for localisation -->`, given that the few users who encounter them will almost certainly understand the default. 
-
 ### Simulation
 In addition to the formal testing described below, there was a need to simulate cm accuracy so as to confirm coverage of all occurrences in the UI. 
-
-So for now at least `SIMULATED_ACCURACY` has been added to `GeoUtils`, for use when `simulateAccuracy` is set. It replaces real accuracy values to enable manual confirmation that _cm_ formatting is applied when appropriate (including a pretty specious mod to `FormEntryPromptUtils`). 
 
 The form defined in _[geowidgets.xlsx](https://docs.google.com/spreadsheets/d/1EmJEGv_rzSJspxqcn9flUMxRPJaDw1bL/edit)_ can be used to test with suitable values for `SIMULATED_ACCURACY`.
 
 ### Testing
-The new code is tested by three new methods added to (mostly) existing classes, all called `locationAccuracyIsFormattedInAppropriateUnit` since they perform essentially the same task by iterating through the `TEST_ACCURACIES` added to `GeoUtils`. 
-
-The variants in `GeoWidgetUtilsTest` and `GeoUtilsTest` check results for `gps_result` and `location_accuracy` as returned by their respective methods. In `GeoPolyActivityTest_Old` the test is of the state of `location_status_accuracy` following a fake fix. 
-
-The rationale for `GeoPolyActivityTest_Old` is that the work for this PR was largely completed before the recent improvements to geolocation code. The updated `GeoPolyActivityTest` doesn't seem to lend itself to the test defined within the framework of the old class, so for the time being this has been partially reinstated as `_Old`.
-
-Two further tests have been updated:
-
-- The new implementation of `getGeoPointAnswerToDisplay` necessitates an update in  `GeoWidgetUtilsTest`to `getAnswerToDisplay…returnsAnswer`, which in fact only tests currently for accuracies below 1 m.
-
-- `GeoPointMapActivityTest` has been updated for now to switch off simulation.
-
+The new code is tested by 
 -------
 Addresses #4198 (further reworking of #4866, #4966)
 

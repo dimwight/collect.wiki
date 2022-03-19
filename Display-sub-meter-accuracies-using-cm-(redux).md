@@ -13,19 +13,20 @@ Each format string now needs two variants, for formatting accuracy as _cm_ or _m
 
 As suggested by @seadowg this is now encapsulated in a single method which returns the appropriate string; affected methods are adjusted to match.
 
-To avoid duplicating code for `location_accuracy`, `getAccuracyMessage` and `formatLocationStatus` now get their formatted string from `getAccuracyUnitString` in `GeoUtils`. 
+?To avoid duplicating code for `location_accuracy`, `getAccuracyMessage` and `formatLocationStatus` now get their formatted string from `getAccuracyUnitString` in `GeoUtils`. 
 
-Although `truncateDouble` is no longer called by `getAccuracyMessage` its logic is still required in a couple of places. So it has been made static and moved to `GeoUtils` as `truncateDoubleValue`, to avoid confusion with `truncateDouble` in `GeoWidgetUtils`. 
+?Although `truncateDouble` is no longer called by `getAccuracyMessage` its logic is still required in a couple of places. So it has been made static and moved to `GeoUtils` as `truncateDoubleValue`, to avoid confusion with `truncateDouble` in `GeoWidgetUtils`. 
 
 ### Simulation
 In addition to the formal testing described below, there was a need to simulate cm accuracy so as to confirm coverage of all occurrences in the UI. 
 
 Once again thanks @seadowg for pointing out this can be done very simply by intercepting ?
 
-The form defined in _[geowidgets.xlsx](https://docs.google.com/spreadsheets/d/1EmJEGv_rzSJspxqcn9flUMxRPJaDw1bL/edit)_ can be used to test with suitable values for `SIMULATED_ACCURACY`.
+The form defined in _[geowidgets.xlsx](https://docs.google.com/spreadsheets/d/1EmJEGv_rzSJspxqcn9flUMxRPJaDw1bL/edit)_ can be used to test for suitable values.
 
 ### Testing
-The new code is tested by 
+The new code is tested by ?
+
 -------
 Addresses #4198 (further reworking of #4866, #4966)
 

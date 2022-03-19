@@ -35,6 +35,7 @@ See 'Simulation' and 'Testing' below.
 
 #### Why is this the best possible solution? Were any other approaches considered?
 Improved and simplified thanks to @seadowg suggestions.
+
 ?See 'The issue' and 'The update' below.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?

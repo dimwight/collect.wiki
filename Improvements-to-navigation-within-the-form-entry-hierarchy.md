@@ -26,7 +26,7 @@ No?
 Once the use case detailed by @lognaturel in #3027 has been addressed as 
 described in [Hierarchy to form entry ](#hierarchy-to-form-entry) below, others become hard to miss. 
 
-So this PR actually proposes several distinct improvements, each of which relies on the core improvement described below.  
+So this PR actually proposes several distinct improvements, each of which relies on the [core improvement](#core-improvement) described below.  
 
 Since the PR is submitted as a draft, I've left the development `enum` `_UpdateStage` in `FormController`. The references in the update classes make it easy to progressively switch the new features on and off.
 

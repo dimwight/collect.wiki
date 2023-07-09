@@ -36,7 +36,7 @@ At the heart of the issue raised in #3027 is a quirk of `FormEntryActivity` - wh
 I've worked around this by adding to `FormController` a `fieldListActiveIndex` field, which can be used to record the `FormIndex` of a question within a field-list. Such an index can then be passed between `FormHierarchyActivity` and elements constructed within  `FormEntryActivity` such as `ODKView`, `FormEntryMenuDelegate` and `QuestionWidget`.
 
 Its setter `setFieldListActiveIndex` is obvious. Less obvious is that 
-`getFieldListActiveIndex` resets `fieldListActiveIndex` by default, which minimises the chance (which has in fact occurred) of an obscure bug caused by a valid but stale value. 
+`getFieldListActiveIndex` resets `fieldListActiveIndex` by default, which minimises the chance of an obscure bug caused by a stale value. 
 
 ### Hierarchy to form entry 
 _When a field-list question is selected in the hierarchy, it isn't scrolled to in form entry - and may not even be displayed._

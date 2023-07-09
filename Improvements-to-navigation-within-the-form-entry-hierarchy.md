@@ -53,7 +53,7 @@ In `FormEntryMenuDelegate`, when `onOptionsItemSelected` gets to `menu_goto` it 
 Tested in `formEntryToHierarchyRetracesQuestionSelectionSteps`.
 
 ### Scrolling through form entry
-_If the user scrolls up and down and then clicks Go to Prompt, the hierarchy view  doesn't display an appropriate question._
+_If the user scrolls up and down and then clicks Go To, the hierarchy view doesn't display an appropriate question._
 
 The fix to this is more complicated, starting in `SwipeHandler` where in `onScroll` a `Timer` and `TimerTask` wait for scrolling to stop before calling the new `onViewScrolled` in `ODKView`. This takes a guess at the latest focus of the user's attention by calling `setFieldListActiveIndex` for the first question where the top label is  least partially visible. 
 

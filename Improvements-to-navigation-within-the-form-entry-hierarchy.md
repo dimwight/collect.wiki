@@ -1,4 +1,4 @@
-Addresses #3027
+Addresses #3027 and its implications.
 
 #### What has been done to verify that this works as intended?
 In addition to manual testing during development, 

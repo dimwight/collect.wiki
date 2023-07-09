@@ -24,7 +24,7 @@ No?
 
 ## Design notes
 Once the use case detailed by @lognaturel in #3027 has been addressed as 
-described in 'Hierarchy to form entry' below, others become hard to miss. 
+described in [Hierarchy to form entry ](#hierarchy-to-form-entry) below, others become hard to miss. 
 
 So this PR actually proposes several distinct improvements, each of which relies on the core improvement described below.  
 

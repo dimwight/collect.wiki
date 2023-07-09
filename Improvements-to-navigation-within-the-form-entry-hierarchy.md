@@ -31,7 +31,7 @@ So this PR actually proposes several distinct improvements, each of which relies
 Since the PR is submitted as a draft, I've left the development `enum` `_UpdateStage` in `FormController`. The references in the update classes make it easy to progressively switch the new features on and off.
 
 ### Core improvement
-At the heart of the issue raised in #3027 is a quirk of `FormEntryActivity` - when it indexes up to a field-list group it doesn't then index into the questions within the group. 
+At the heart of the issue raised in #3027 is a quirk of `FormEntryActivity` - when it indexes into a field-list group it doesn't then index into the questions within the group. 
 
 I've worked around this by adding to `FormController` a `fieldListActiveIndex` field, which can be used to record the `FormIndex` of a question within a field-list. Such an index can then be passed between `FormHierarchyActivity` and elements constructed within  `FormEntryActivity` such as `ODKView`, `FormEntryMenuDelegate` and `QuestionWidget`.
 

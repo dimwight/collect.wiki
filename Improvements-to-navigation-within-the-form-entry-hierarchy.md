@@ -26,7 +26,7 @@ No?
 Once the use case detailed by @lognaturel in #3027 has been addressed as 
 described in [Hierarchy to form entry ](#hierarchy-to-form-entry) below, others become hard to miss. 
 
-So this PR actually proposes several distinct improvements, each of which relies on the [core improvement](#core-improvement) described below.  
+So this PR actually proposes several distinct improvements, each of which relies on the [Core improvement](#core-improvement) described below.  
 
 Since the PR is submitted as a draft, I've left the development `enum` `_UpdateStage` in `FormController`. The references in the update classes make it easy to progressively switch the new features on and off.
 
@@ -55,7 +55,7 @@ Tested in `formEntryToHierarchyRetracesQuestionSelectionSteps`.
 ### Scrolling through form entry
 _If the user scrolls up and down and then clicks Go To, the hierarchy view doesn't display an appropriate question._
 
-The fix to this is more complicated, starting in `SwipeHandler` where in `onScroll` a `Timer` and `TimerTask` wait for scrolling to stop before calling the new `onViewScrolled` in `ODKView`. This takes a guess at the latest focus of the user's attention by calling `setFieldListActiveIndex` for the first question where the top label is  least partially visible. 
+The fix to this is more complicated, starting in ?new `SwipeHandler` where in `onScroll` a `Timer` and `TimerTask` wait for scrolling to stop before calling the new `onViewScrolled` in `ODKView`. This takes a guess at the latest focus of the user's attention by calling `setFieldListActiveIndex` for the first question where the top label is at least partially visible. 
 
 Tested in `scrollingInFormEntrySelectsQuestionInHierarchy`.
 
@@ -64,6 +64,6 @@ _As well as scrolling between questions, the user may interact with a fresh ques
 
 Though not a complex use case, this does imply changes to potentially all widgets. However even where such a change has not been made, the other improvements will still work fine so the user may well not notice what's missing. 
 
-For each widget a suitable minimal interaction must trigger a call to `setFieldListActiveIndex` in `QuestionWidget`, which passes the question's `FormIndex` to `setFieldListActiveIndex` in `FormController` as described in 'Core improvement' above. The widgets for the questions in the test form provide worked examples that add only an extra line or two of code. 
+For each widget a suitable minimal interaction must trigger a call to `setFieldListActiveIndex` in `QuestionWidget`, which passes the question's `FormIndex` to `setFieldListActiveIndex` in `FormController` as described at [Core improvement](#core-improvement) above. The widgets for the questions in the test form provide worked examples that each add only an extra line or two of code. 
 
 Tested in `interactionInFormEntrySelectsQuestionInHierarchy`.

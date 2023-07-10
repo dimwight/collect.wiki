@@ -28,12 +28,12 @@ described in [Hierarchy to form entry ](#hierarchy-to-form-entry) below, others 
 
 So this PR actually proposes several distinct improvements, each of which relies on the [Core improvement](#core-improvement) described below.  
 
-Since the PR is submitted as a draft, I've left the development `enum` `_UpdateStage` in `FormController`. The references in the update classes make it easy to progressively switch the new features on and off.
+Since the PR is submitted as a draft, I've left the development `enum` `_UpdateStage` in `JavaRosaFormController`. The references in the update classes make it easy to progressively switch the new features on and off.
 
 ### Core improvement
 At the heart of the issue raised in #3027 is a quirk of `FormEntryActivity` - when it indexes into a field-list group it doesn't then index into the questions within the group. 
 
-I've worked around this by adding to `FormController` a `fieldListActiveIndex` field, which can be used to record the `FormIndex` of a question within a field-list. Such an index can then be passed between `FormHierarchyActivity` and elements constructed within  `FormEntryActivity` such as `ODKView`, `FormEntryMenuDelegate` and `QuestionWidget`.
+I've worked around this by adding to `JavaRosaFormController` a `fieldListActiveIndex` field, which can be used to record the `FormIndex` of a question within a field-list. Such an index can then be passed between `FormHierarchyActivity` and elements constructed within  `FormEntryActivity` such as `ODKView`, `FormEntryMenuDelegate` and `QuestionWidget`.
 
 Its setter `setFieldListActiveIndex` is obvious. Less obvious is that 
 `getFieldListActiveIndex` resets `fieldListActiveIndex` by default, which minimises the chance of an obscure bug caused by a stale value. 
@@ -64,6 +64,6 @@ _As well as scrolling between questions, the user may interact with a fresh ques
 
 Though not a complex use case, this does imply changes to potentially all widgets. However even where such a change has not been made, the other improvements will still work fine so the user may well not notice what's missing. 
 
-For each widget a suitable minimal interaction must trigger a call to `setFieldListActiveIndex` in `QuestionWidget`, which passes the question's `FormIndex` to `setFieldListActiveIndex` in `FormController` as described at [Core improvement](#core-improvement) above. The widgets for the questions in the test form provide worked examples that each add only an extra line or two of code. 
+For each widget a suitable minimal interaction must trigger a call to `setFieldListActiveIndex` in `QuestionWidget`, which passes the question's `FormIndex` to `setFieldListActiveIndex` in `JavaRosaFormController` as described at [Core improvement](#core-improvement) above. The widgets for the questions in the test form provide worked examples that each add only an extra line or two of code. 
 
 Tested in `interactionInFormEntrySelectsQuestionInHierarchy`.

@@ -55,7 +55,7 @@ Tested in `formEntryToHierarchyRetracesQuestionSelectionSteps`.
 ### Scrolling through form entry
 _If the user scrolls up and down and then clicks Go To, the hierarchy view doesn't display an appropriate question._
 
-The fix to this is more complicated, starting in ?new `SwipeHandler` where in `onScroll` a `Timer` and `TimerTask` wait for scrolling to stop before calling the new `onViewScrolled` in `ODKView`. This takes a guess at the latest focus of the user's attention by calling `setFieldListActiveIndex` for the first question where the top label is at least partially visible. 
+The fix to this is more complicated, starting in `SwipeHandler` where in `GestureListener.onScroll` a `Timer` and `TimerTask` wait for scrolling to stop before calling the new `onViewScrolled` in `ODKView`. This takes a guess at the latest focus of the user's attention by calling `setFieldListActiveIndex` for the first question where the top label is at least partially visible. 
 
 Tested in `scrollingInFormEntrySelectsQuestionInHierarchy`.
 

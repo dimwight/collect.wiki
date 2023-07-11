@@ -1,3 +1,6 @@
+### Testing 
+To define the tests listed above, `FieldListSelectionTest` depends In `FormEntryPage` on new `flingUpAndWait`; and in `Page` on new `assertTextIsDisplayed`. 
+
 Addresses #3027 and its implications.
 
 #### What has been done to verify that this works as intended?
@@ -67,3 +70,5 @@ Though not a complex use case, this does imply changes to potentially all widget
 For each widget a suitable minimal interaction must trigger a call to `setFieldListActiveIndex` in `QuestionWidget`, which passes the question's `FormIndex` to `setFieldListActiveIndex` in `JavaRosaFormController` as described at [Core improvement](#core-improvement) above. The widgets for the questions in the test form provide worked examples that each add only an extra line or two of code. 
 
 Tested in `interactionInFormEntrySelectsQuestionInHierarchy`.
+
+

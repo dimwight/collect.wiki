@@ -26,14 +26,14 @@ No?
 Once the use case detailed by @lognaturel in #3027 has been addressed as 
 described in [Hierarchy to form entry ](#hierarchy-to-form-entry) below, others become hard to miss. 
 
-So this PR actually proposes several distinct improvements, each of which relies on the [Core improvement](#core-improvement) described below.  
+So this PR actually proposes several distinct improvements, which all leverage the [Core improvement](#core-improvement) described below.  
 
-Since the PR is submitted as a draft, I've left the development `enum` `_UpdateStage` in `JavaRosaFormController`. The references in the update classes make it easy to progressively switch the new features on and off.
+Since the PR is submitted as a draft, I've left the development `enum` `Dev3027` in `?FormHierarchyActivity`. The references in the update classes make it easy to progressively switch the new features on and off.
 
 ### Core improvement
 At the heart of the issue raised in #3027 is a quirk of `FormEntryActivity` - when it indexes into a field-list group it doesn't then index into the questions within the group. 
 
-I've worked around this by adding to `?JavaRosaFormController` the static field `fieldListActiveIndex`, which can be used to record the `FormIndex` of a question within a field-list. Such an index can then be passed between `FormHierarchyActivity` and elements constructed within  `FormEntryActivity` such as `ODKView`, `FormEntryMenuDelegate` and `QuestionWidget`.
+I've worked around this by adding to `?FormHierarchyActivity` the static field `fieldListActiveIndex`, which can be used to record the `FormIndex` of a question within a field-list. Such an index can then be passed between `FormHierarchyActivity` and elements constructed within  `FormEntryActivity` such as `ODKView`, `FormEntryMenuDelegate` and `QuestionWidget`.
 
 Its setter `setFieldListActiveIndex` is obvious. Less obvious is that 
 `getFieldListActiveIndex` resets `fieldListActiveIndex` by default, which minimises the chance of an obscure bug caused by a stale value. 

@@ -1,15 +1,25 @@
 ### Testing 
 To define the tests listed above, `FieldListSelectionTest` depends In `FormEntryPage` on new `flingUpAndWait`; and in `Page` on new `assertTextIsDisplayed`. 
 
-DeletingRepeatGroupsTest  [requestingDeletionOfAllRepeatsInHierarchyStartingFromIndexThatWillBeDeleted_shouldBringAUserToTheFirstRelevantQuestionBeforeTheGroup]
+- DeletingRepeatGroupsTest
+
+[requestingDeletionOfAllRepeatsInHierarchyStartingFromIndexThatWillBeDeleted_shouldBringAUserToTheFirstRelevantQuestionBeforeTheGroup]
+
 [requestingDeletionOfAllRepeatsWithFieldListInHierarchyStartingFromIndexThatWillNotBeDeleted_shouldBringAUserBackToTheSameIndex]
-FieldListUpdateTest
-selectionChangeAtOneCascadeLevelWithMinimalAppearance_ShouldUpdateNextLevels
+
+- FieldListUpdateTest
+
+[selectionChangeAtOneCascadeLevelWithMinimalAppearance_ShouldUpdateNextLevels]
+
 FormHierarchyTest
+
 deletingLastGroupShouldNotBreakHierarchy
+
 repeatGroupsShouldBeVisibleAsAppropriate
+
 LikertTest
 onlyOneRemainsClicked
+
 FillBlankFormTest
 groups_shouldBeVisibleInHierarchyView
 hierachyView_shouldNotChangeAfterScreenRotation

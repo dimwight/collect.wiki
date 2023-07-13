@@ -1,15 +1,15 @@
-### Testing 
-To define the tests listed above, `FieldListSelectionTest` depends In `FormEntryPage` on new `flingUpAndWait`; and in `Page` on new `assertTextIsDisplayed`. 
-
-- DeletingRepeatGroupsTest
+#### DeletingRepeatGroupsTest
 
 [requestingDeletionOfAllRepeatsInHierarchyStartingFromIndexThatWillBeDeleted_shouldBringAUserToTheFirstRelevantQuestionBeforeTheGroup]
 
 [requestingDeletionOfAllRepeatsWithFieldListInHierarchyStartingFromIndexThatWillNotBeDeleted_shouldBringAUserBackToTheSameIndex]
 
-- FieldListUpdateTest
+#### FieldListUpdateTest
 
-[selectionChangeAtOneCascadeLevelWithMinimalAppearance_ShouldUpdateNextLevels]
+`A0_selectionChangeAtOneCascadeLevelWithMinimalAppearance_ShouldUpdateNextLevels` passes unchanged at STAGE_3. 
+
+### Testing 
+To define the tests listed above, `FieldListSelectionTest` depends In `FormEntryPage` on new `flingUpAndWait`; and in `Page` on new `assertTextIsDisplayed`. 
 
 - FormHierarchyTest
 

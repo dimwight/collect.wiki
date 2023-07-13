@@ -1,12 +1,18 @@
+For ease of management I've 
+- moved tests listed as failed to the top of the file
+- prefixed them with A,B...
+- annotated the prefix with _0_ for existing, __3/4__ for the `Dev3027` stage
+- prefixed the test with a call to `Dev3027.setLatest`
+
 #### DeletingRepeatGroupsTest
 
-[requestingDeletionOfAllRepeatsInHierarchyStartingFromIndexThatWillBeDeleted_shouldBringAUserToTheFirstRelevantQuestionBeforeTheGroup]
+`A0_requestingDeletionOfAllRepeatsInHierarchyStartingFromIndexThatWillBeDeleted_shouldBringAUserToTheFirstRelevantQuestionBeforeTheGroup`
 
 [requestingDeletionOfAllRepeatsWithFieldListInHierarchyStartingFromIndexThatWillNotBeDeleted_shouldBringAUserBackToTheSameIndex]
 
 #### FieldListUpdateTest
 
-`A0_selectionChangeAtOneCascadeLevelWithMinimalAppearance_ShouldUpdateNextLevels` passes unchanged at STAGE_3. 
+`A0_selectionChangeAtOneCascadeLevelWithMinimalAppearance_ShouldUpdateNextLevels` passes at `STAGE_3`. 
 
 ### Testing 
 To define the tests listed above, `FieldListSelectionTest` depends In `FormEntryPage` on new `flingUpAndWait`; and in `Page` on new `assertTextIsDisplayed`. 

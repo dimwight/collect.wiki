@@ -1,8 +1,8 @@
-For ease of management I've 
-- moved tests listed as failed to the top of the file
-- prefixed them with _A__, _B__...
-- annotated the prefix with _0_ for existing, _3/4_ for the `Dev3027` stage
-- prefixed the code with a call to `Dev3027.setLatest` for individual testing
+#### FormHierarchyTest
+
+`deletingLastGroupShouldNotBreakHierarchy`
+
+`repeatGroupsShouldBeVisibleAsAppropriate`
 
 #### DeletingRepeatGroupsTest - fails B0
 `A0_requestingDeletionOfAllRepeatsInHierarchyStartingFromIndexThatWillBeDeleted_shouldBringAUserToTheFirstRelevantQuestionBeforeTheGroup` and 
@@ -15,11 +15,11 @@ For ease of management I've
 ### Testing 
 To define the tests listed above, `FieldListSelectionTest` depends In `FormEntryPage` on new `flingUpAndWait`; and in `Page` on new `assertTextIsDisplayed`. 
 
-- FormHierarchyTest
-
-deletingLastGroupShouldNotBreakHierarchy
-
-repeatGroupsShouldBeVisibleAsAppropriate
+For ease of management I've 
+- moved tests listed as failed to the top of the file
+- prefixed them with _A__, _B__...
+- annotated the prefix with _0_ for existing, _3/4_ for the `Dev3027` stage
+- prefixed the code with a call to `Dev3027.setLatest` for individual testing
 
 - LikertTest
 

@@ -11,20 +11,25 @@ To define the tests listed above, `FieldListSelectionTest` depends In `FormEntry
 
 [selectionChangeAtOneCascadeLevelWithMinimalAppearance_ShouldUpdateNextLevels]
 
-FormHierarchyTest
+- FormHierarchyTest
 
 deletingLastGroupShouldNotBreakHierarchy
 
 repeatGroupsShouldBeVisibleAsAppropriate
 
-LikertTest
+- LikertTest
+
 onlyOneRemainsClicked
 
-FillBlankFormTest
+- FillBlankFormTest
+
 groups_shouldBeVisibleInHierarchyView
+
 hierachyView_shouldNotChangeAfterScreenRotation
+
 question_ShouldBeVisibleOnTheTopOfHierarchy
 
+------------------------------
 Addresses #3027 and its implications.
 
 #### What has been done to verify that this works as intended?

@@ -1,14 +1,14 @@
 For ease of management I've 
 - moved tests listed as failed to the top of the file
-- prefixed them with A,B...
+- prefixed them with _A__, _B__...
 - annotated the prefix with _0_ for existing, _3/4_ for the `Dev3027` stage
-- prefixed the test with a call to `Dev3027.setLatest` for individual testing
+- prefixed the code with a call to `Dev3027.setLatest` for individual testing
 
-#### DeletingRepeatGroupsTest -
+#### DeletingRepeatGroupsTest - fails B0
 `A0_requestingDeletionOfAllRepeatsInHierarchyStartingFromIndexThatWillBeDeleted_shouldBringAUserToTheFirstRelevantQuestionBeforeTheGroup` and 
 `B0_requestingDeletionOfAllRepeatsWithFieldListInHierarchyStartingFromIndexThatWillNotBeDeleted_shouldBringAUserBackToTheSameIndex` both pass at `STAGE_3`
 
-#### FieldListUpdateTest
+#### FieldListUpdateTest - passes A0
 
 `A0_selectionChangeAtOneCascadeLevelWithMinimalAppearance_ShouldUpdateNextLevels` passes at `STAGE_3`. 
 

@@ -37,41 +37,5 @@ _When a field-list question is selected in the hierarchy, it isn't scrolled to i
 
 In `FormHierarchyActivity`, `onQuestionClicked` now calls `setActiveIndex` with the `index` parameter. Then in `ODKView`, `setFocus` calls `getActiveIndex` and scrolls with focus to the appropriate question widget. 
 
-Tested in `questionSelectedInHierarchyIsScrolledToInFormEntry`
+Tested by `questionSelectedInHierarchyIsScrolledToInFormEntry` in `FieldListSelectionTest`.
 
-Tested in `interactionInFormEntrySelectsQuestionInHierarchy`.
-
-#### FormHierarchyTest
-
-Fixed`A3_deletingLastGroupShouldNotBreakHierarchy` debugs but fails? 
-
-`repeatGroupsShouldBeVisibleAsAppropriate`
-
-#### DeletingRepeatGroupsTest - fails B0
-`A0_requestingDeletionOfAllRepeatsInHierarchyStartingFromIndexThatWillBeDeleted_shouldBringAUserToTheFirstRelevantQuestionBeforeTheGroup` and 
-`B0_requestingDeletionOfAllRepeatsWithFieldListInHierarchyStartingFromIndexThatWillNotBeDeleted_shouldBringAUserBackToTheSameIndex` both pass at `STAGE_3`
-
-#### FieldListUpdateTest - passes A0
-
-`A0_selectionChangeAtOneCascadeLevelWithMinimalAppearance_ShouldUpdateNextLevels` passes at `STAGE_3`. 
-
-### Testing 
-To define the tests listed above, `FieldListSelectionTest` depends In `FormEntryPage` on new `flingUpAndWait`; and in `Page` on new `assertTextIsDisplayed`. 
-
-For ease of management I've 
-- moved tests listed as failed to the top of the file
-- prefixed them with _a__, _a__...
-- annotated the prefix with _0_ for existing[, _3/4_ for the `Stages3027` stage
-- prefixed the code with a call to `Stages3027.setStage` for individual testing]
-
-- LikertTest
-
-onlyOneRemainsClicked
-
-- FillBlankFormTest
-
-groups_shouldBeVisibleInHierarchyView
-
-hierachyView_shouldNotChangeAfterScreenRotation
-
-question_ShouldBeVisibleOnTheTopOfHierarchy

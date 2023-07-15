@@ -1,14 +1,13 @@
 Addresses #3027.
 
 #### What has been done to verify that this works as intended?
-In addition to manual testing during development, tested in new `FieldListSelectionTest`.
+Tested in new `FieldListSelectionTest`.
 
 #### Why is this the best possible solution? Were any other approaches considered?
 Seems a simple way to address this rather hoary issue, see 'Design notes' below.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks? 
-Behaviour should be more intuitive than currently. ?Doesn't break any tests that assume current behaviour
-
+Behaviour is more intuitive than currently. Doesn't break any tests in `connectedDebugAndroidTest`.
 #### Do we need any specific form for testing your changes? If so, please attach one.
 
 Defined in _[fieldListSelection.xlsx](?)_

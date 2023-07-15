@@ -1,11 +1,11 @@
-Addresses #3027 and its implications.
+Addresses #3027[ and its implications].
 
 #### What has been done to verify that this works as intended?
 In addition to manual testing during development, 
-each of the use cases described below is tested in new `FieldListSelectionTest`.
+[each of the use cases described below is ] tested in new `FieldListSelectionTest`.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-Seems the simplest way to address this well-known issue, see 'Design notes' below.
+Seems a simple way to address this rather hoary issue, see 'Design notes' below.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks? 
 Behaviour should be more intuitive than currently. May break tests that assume current behaviour?

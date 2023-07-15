@@ -28,34 +28,34 @@ described in [Hierarchy to form entry ](#hierarchy-to-form-entry) below, others 
 
 So this PR actually proposes several distinct improvements, which all leverage the [Core improvement](#core-improvement) described below.  
 
-Since the PR is submitted as a draft, I've left the development `enum` `Dev3027` in `?FormHierarchyActivity`. The references in the update classes make it easy to progressively switch the new features on and off.
+Since the PR is submitted as a draft, I've left the development `enum` `Stages3027` in `FormHierarchyActivity`. The references in the update classes make it easy to progressively switch the new features on and off.
 
 ### Core improvement
 At the heart of the issue raised in #3027 is a quirk of `FormEntryActivity` - when it indexes into a field-list group it doesn't then index into the questions within the group. 
 
-I've worked around this by adding to `?FormHierarchyActivity` the static field `fieldListActiveIndex`, which can be used to record the `FormIndex` of a question within a field-list. Such an index can then be passed between `FormHierarchyActivity` and elements constructed within  `FormEntryActivity` such as `ODKView`, `FormEntryMenuDelegate` and `QuestionWidget`.
+I've worked around this by adding to `FormHierarchyActivity` the static field `activeIndex`, which can be used to record the `FormIndex` of a question within a field-list. Such an index can then be passed between `FormHierarchyActivity` and elements constructed within  `FormEntryActivity` such as `ODKView`, `FormEntryMenuDelegate` and `QuestionWidget`.
 
-Its setter `setFieldListActiveIndex` is obvious. Less obvious is that 
-`getFieldListActiveIndex` resets `fieldListActiveIndex` by default, which minimises the chance of an obscure bug caused by a stale value. 
+Its setter `setActiveIndex` is obvious. Less obvious is that 
+`getActiveIndex` resets `fieldListActiveIndex` by default, which minimises the chance of an obscure bug caused by a stale value. 
 
 ### Hierarchy to form entry 
 _When a field-list question is selected in the hierarchy, it isn't scrolled to in form entry - and may not even be visible._
 
-In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldListActiveIndex` with the `index` parameter. Then in `ODKView`, `setFocus` calls `getFieldListActiveIndex` and scrolls with focus to the appropriate question widget. 
+In `FormHierarchyActivity`, `onQuestionClicked` now calls `setActiveIndex` with the `index` parameter. Then in `ODKView`, `setFocus` calls `getActiveIndex` and scrolls with focus to the appropriate question widget. 
 
 Tested in `questionSelectedInHierarchyIsScrolledToInFormEntry`
 
 ### Form entry back to hierarchy
 _Even if a selected question is scrolled to with focus, returning from form entry to the hierarchy doesn't retrace the previous selection steps._
 
-In `FormEntryMenuDelegate`, when `onOptionsItemSelected` gets to `menu_goto` it can retrieve with `getFieldListActiveIndex` the index for the current question (in whichever way set - see other use cases) and adjust the model index appropriately. The hierarchy then opens at the lowest level, thus retracing the selection steps.  
+In `FormEntryMenuDelegate`, when `onOptionsItemSelected` gets to `menu_goto` it can retrieve with `getActiveIndex` the index for the current question (in whichever way set - see other use cases) and adjust the model index appropriately. The hierarchy then opens at the lowest level, thus retracing the selection steps.  
 
 Tested in `formEntryToHierarchyRetracesQuestionSelectionSteps`.
 
 ### Scrolling through form entry
 _If the user scrolls up and down and then clicks Go To, the hierarchy view doesn't display an appropriate question._
 
-The fix to this is more complicated, starting in `SwipeHandler` where in `GestureListener.onScroll` a `Timer` and `TimerTask` wait for scrolling to stop before calling the new `onViewScrolled` in `ODKView`. This takes a guess at the latest focus of the user's attention by calling `setFieldListActiveIndex` for the first question where the top label is at least partially visible. 
+The fix to this is more complicated, starting in `SwipeHandler` where in `GestureListener.onScroll` a `Timer` and `TimerTask` wait for scrolling to stop before calling the new `onViewScrolled` in `ODKView`. This takes a guess at the latest focus of the user's attention by calling `setActiveIndex` for the first question where the top label is at least partially visible. 
 
 Tested in `scrollingInFormEntrySelectsQuestionInHierarchy`.
 

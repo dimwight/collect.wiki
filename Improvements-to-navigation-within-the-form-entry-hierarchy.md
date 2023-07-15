@@ -1,39 +1,3 @@
-#### FormHierarchyTest
-
-`deletingLastGroupShouldNotBreakHierarchy`
-
-`repeatGroupsShouldBeVisibleAsAppropriate`
-
-#### DeletingRepeatGroupsTest - fails B0
-`A0_requestingDeletionOfAllRepeatsInHierarchyStartingFromIndexThatWillBeDeleted_shouldBringAUserToTheFirstRelevantQuestionBeforeTheGroup` and 
-`B0_requestingDeletionOfAllRepeatsWithFieldListInHierarchyStartingFromIndexThatWillNotBeDeleted_shouldBringAUserBackToTheSameIndex` both pass at `STAGE_3`
-
-#### FieldListUpdateTest - passes A0
-
-`A0_selectionChangeAtOneCascadeLevelWithMinimalAppearance_ShouldUpdateNextLevels` passes at `STAGE_3`. 
-
-### Testing 
-To define the tests listed above, `FieldListSelectionTest` depends In `FormEntryPage` on new `flingUpAndWait`; and in `Page` on new `assertTextIsDisplayed`. 
-
-For ease of management I've 
-- moved tests listed as failed to the top of the file
-- prefixed them with _A__, _B__...
-- annotated the prefix with _0_ for existing, _3/4_ for the `Dev3027` stage
-- prefixed the code with a call to `Dev3027.setLatest` for individual testing
-
-- LikertTest
-
-onlyOneRemainsClicked
-
-- FillBlankFormTest
-
-groups_shouldBeVisibleInHierarchyView
-
-hierachyView_shouldNotChangeAfterScreenRotation
-
-question_ShouldBeVisibleOnTheTopOfHierarchy
-
-------------------------------
 Addresses #3027 and its implications.
 
 #### What has been done to verify that this works as intended?
@@ -103,3 +67,38 @@ Though not a complex use case, this does imply changes to potentially all widget
 For each widget a suitable minimal interaction must trigger a call to `setFieldListActiveIndex` in `QuestionWidget`, which passes the question's `FormIndex` to `setFieldListActiveIndex` in `JavaRosaFormController` as described at [Core improvement](#core-improvement) above. The widgets for the questions in the test form provide worked examples that each add only an extra line or two of code. 
 
 Tested in `interactionInFormEntrySelectsQuestionInHierarchy`.
+
+#### FormHierarchyTest
+
+Fixed`A3_deletingLastGroupShouldNotBreakHierarchy` debugs but fails? 
+
+`repeatGroupsShouldBeVisibleAsAppropriate`
+
+#### DeletingRepeatGroupsTest - fails B0
+`A0_requestingDeletionOfAllRepeatsInHierarchyStartingFromIndexThatWillBeDeleted_shouldBringAUserToTheFirstRelevantQuestionBeforeTheGroup` and 
+`B0_requestingDeletionOfAllRepeatsWithFieldListInHierarchyStartingFromIndexThatWillNotBeDeleted_shouldBringAUserBackToTheSameIndex` both pass at `STAGE_3`
+
+#### FieldListUpdateTest - passes A0
+
+`A0_selectionChangeAtOneCascadeLevelWithMinimalAppearance_ShouldUpdateNextLevels` passes at `STAGE_3`. 
+
+### Testing 
+To define the tests listed above, `FieldListSelectionTest` depends In `FormEntryPage` on new `flingUpAndWait`; and in `Page` on new `assertTextIsDisplayed`. 
+
+For ease of management I've 
+- moved tests listed as failed to the top of the file
+- prefixed them with _a__, _a__...
+- annotated the prefix with _0_ for existing[, _3/4_ for the `Stages3027` stage
+- prefixed the code with a call to `Stages3027.setStage` for individual testing]
+
+- LikertTest
+
+onlyOneRemainsClicked
+
+- FillBlankFormTest
+
+groups_shouldBeVisibleInHierarchyView
+
+hierachyView_shouldNotChangeAfterScreenRotation
+
+question_ShouldBeVisibleOnTheTopOfHierarchy

@@ -9,8 +9,7 @@ Seems a simple way to address this unresolved issue, see 'Design notes' below.
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks? 
 Behaviour is more intuitive than currently. Doesn't break any tests in `connectedDebugAndroidTest`.
 #### Do we need any specific form for testing your changes? If so, please attach one.
-
-Defined in _[ActiveFormIndex.xlsx](?)_
+Defined in _[active-form-index.xlsx](?)_ adapted from [all-widgets-fieldlist.xlsx](https://github.com/opendatakit/collect/files/3092422/all-widgets-fieldlist.xlsx) 
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 No?

@@ -21,7 +21,7 @@ No?
 
 ## Design notes
 The use case detailed by @lognaturel in #3027 has been addressed as 
-described in [Hierarchy to form entry](#hierarchy-to-form-entry), which leverages the [Core improvement](#core-improvement) described below.  
+described in [Hierarchy to form entry](#hierarchy-to-form-entry) below, which leverages the [Core improvement](#core-improvement).  
 
 ### Core improvement
 At the heart of the issue raised in #3027 is a quirk of `FormFillingActivity` - when it indexes into a field-list group it doesn't then index into the questions within the group. 

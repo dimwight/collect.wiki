@@ -24,12 +24,12 @@ The use case detailed by @lognaturel in #3027 has been addressed as
 described in [Hierarchy to form entry](#hierarchy-to-form-entry) below, which leverages the [Core improvement](#core-improvement).  
 
 ### Core improvement
-At the heart of the issue raised in #3027 is a quirk of `FormFillingActivity` - when it indexes into a field-list group it doesn't then index into the questions within the group. 
+At the heart of the issue raised in #3027 is a quirk of `FormFillingActivity` - when it indexes into a field list group it doesn't then index into the questions within the group. 
 
-I've worked around this by adding to `FormHierarchyActivity` the static field `activeIndex`, which can be used to maintain the `FormIndex` of a question within a field-list. Such an index can then be passed between `FormHierarchyActivity` and `ODKView`.
+I've worked around this by adding to `FormHierarchyActivity` the static field `activeIndex`, which can be used to maintain the `FormIndex` of a question within a  field list. This index can then be passed between `FormHierarchyActivity` and `ODKView`.
 
 ### Hierarchy to form entry 
-_When a field-list question is selected in the hierarchy, it isn't scrolled to in the widget list - and may not even be visible._
+_When a field list question is selected in the hierarchy, it isn't scrolled to in the widget list - and may not even be visible._
 
 In `FormHierarchyActivity`, `onQuestionClicked` now calls `setActiveIndex` with the `index` parameter. Then in `ODKView`, `setFocus` calls `getActiveIndex` and scrolls with focus to the appropriate question widget. 
 

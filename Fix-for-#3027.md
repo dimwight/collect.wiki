@@ -1,16 +1,16 @@
 Addresses #3027.
 
 #### What has been done to verify that this works as intended?
-Tested in new `FieldListSelectionTest`.
+Tested in new `ActiveFormIndexTest`.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-Seems a simple way to address this rather hoary issue, see 'Design notes' below.
+Seems a simple way to address this unresolved issue, see 'Design notes' below.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks? 
 Behaviour is more intuitive than currently. Doesn't break any tests in `connectedDebugAndroidTest`.
 #### Do we need any specific form for testing your changes? If so, please attach one.
 
-Defined in _[fieldListSelection.xlsx](?)_
+Defined in _[ActiveFormIndex.xlsx](?)_
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 No?
@@ -25,17 +25,14 @@ The use case detailed by @lognaturel in #3027 has been addressed as
 described in [Hierarchy to form entry](#hierarchy-to-form-entry), which leverages the [Core improvement](#core-improvement) described below.  
 
 ### Core improvement
-At the heart of the issue raised in #3027 is a quirk of `FormEntryActivity` - when it indexes into a field-list group it doesn't then index into the questions within the group. 
+At the heart of the issue raised in #3027 is a quirk of `FormFillingActivity` - when it indexes into a field-list group it doesn't then index into the questions within the group. 
 
-I've worked around this by adding to `FormHierarchyActivity` the static field `activeIndex`, which can be used to record the `FormIndex` of a question within a field-list. Such an index can then be passed between `FormHierarchyActivity` and `ODKView`.
-
-Its setter `setActiveIndex` is obvious. ?Less obvious is that 
-`getActiveIndex` resets `fieldListActiveIndex` by default, which minimises the chance of an obscure bug caused by a stale value. 
+I've worked around this by adding to `FormHierarchyActivity` the static field `activeIndex`, which can be used to maintain the `FormIndex` of a question within a field-list. Such an index can then be passed between `FormHierarchyActivity` and `ODKView`.
 
 ### Hierarchy to form entry 
-_When a field-list question is selected in the hierarchy, it isn't scrolled to in form entry - and may not even be visible._
+_When a field-list question is selected in the hierarchy, it isn't scrolled to in the widget list - and may not even be visible._
 
 In `FormHierarchyActivity`, `onQuestionClicked` now calls `setActiveIndex` with the `index` parameter. Then in `ODKView`, `setFocus` calls `getActiveIndex` and scrolls with focus to the appropriate question widget. 
 
-Tested by `questionSelectedInHierarchyIsScrolledToInFormEntry` in `FieldListSelectionTest`.
+Tested by `questionSelectedInHierarchyIsScrolledToInFormEntry` in `ActiveFormIndexTest`.
 

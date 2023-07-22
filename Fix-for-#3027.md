@@ -27,5 +27,5 @@ Having failed to find a respectable fix for this issue, I've worked around it by
 
 In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldlistFocusIndex` with the `index` parameter. Then in `ODKView`, `setFocus` calls `getFieldlistFocusIndex` and scrolls with focus to the appropriate question widget. 
 
-Tested by `questionSelectedInHierarchyIsScrolledToInFieldlist` in `FieldlistFocusTest`.
+Tested in `FieldlistFocusTest` by `questionSelectedInHierarchyIsScrolledToInFieldlist` which also checks for unchanged behaviour of regular questions.  
 

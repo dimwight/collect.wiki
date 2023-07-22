@@ -21,17 +21,9 @@ No?
 - [x] verified that any new UI elements use theme colors. [UI Components Style guidelines](https://github.com/getodk/collect/blob/master/docs/CODE-GUIDELINES.md#ui-components-style-guidelines)
 
 ## Design notes
-The use case detailed by @lognaturel in #3027 has been addressed as 
-described in [Hierarchy to form entry](#hierarchy-to-form-entry) below, which leverages the [Core improvement](#core-improvement).  
+At the heart of the issue raised by @lognaturel in #3027 is a limitation of `FormFillingActivity` - when it indexes into a field list group it doesn't then index into the questions within the group. 
 
-### Core improvement
-At the heart of the issue raised in #3027 is a limitation of `FormFillingActivity` - when it indexes into a field list group it doesn't then index into the questions within the group. 
-
-Not knowing if there might be a respectable fix for this issue,
-I've worked around it by adding to `FormHierarchyActivity` the static field `fieldlistFocusIndex`, which can be used to record the `FormIndex` of the question within a field list that should display the focus. This index can then be passed between `FormHierarchyActivity` and `ODKView`.
-
-### Hierarchy to form entry 
-_When a field list question is selected in the hierarchy, it isn't scrolled to in the widget list - and may not even be visible._
+Having failed to find a respectable fix for this issue, I've worked around it by adding to `FormHierarchyActivity` the static field `fieldlistFocusIndex`, which can be used to record the `FormIndex` of the question within a field list that should display the focus. 
 
 In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldlistFocusIndex` with the `index` parameter. Then in `ODKView`, `setFocus` calls `getFieldlistFocusIndex` and scrolls with focus to the appropriate question widget. 
 

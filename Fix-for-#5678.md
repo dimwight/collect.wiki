@@ -1,4 +1,4 @@
-> Closes #5684
+> Closes #5678?
 > 
 > #### What has been done to verify that this works as intended?
 > I've tested the fix manually.

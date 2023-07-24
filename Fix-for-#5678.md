@@ -1,16 +1,18 @@
 Closes #5678?
 
 #### What has been done to verify that this works as intended?
-I've tested the fix manually.
+
+Tested manually.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-There is nothin to discuss here.
+
+Seems to be "the simplest thing that could possibly work". More elegant alternatives could be to change the signature of `FormEntryViewModel.getValidationResult` to reflect the actual class; or completely encapsulate with something like `resetValidationResult`.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-Please test the fix on many different Android versions. It's important to check those older - Android 5.
+Behaviour is now as expected. Doesn't break any tests.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-No.
+No?
 
 #### Does this change require updates to documentation? If so, please file an issue [here](https://github.com/getodk/docs/issues/new) and include the link below.
 No.
@@ -42,12 +44,5 @@ No?
 - [x] verified that any code or assets from external sources are properly credited in comments and/or in the [about file](https://github.com/getodk/collect/blob/master/collect_app/src/main/assets/open_source_licenses.html).
 - [x] verified that any new UI elements use theme colors. [UI Components Style guidelines](https://github.com/getodk/collect/blob/master/docs/CODE-GUIDELINES.md#ui-components-style-guidelines)
 
-## Design notes
-At the heart of the issue raised by @lognaturel in #3027 is a limitation of `FormFillingActivity` - when it indexes into a field list group it doesn't then index into the questions within the group. 
-
-Having failed to find a respectable fix for this issue, I've worked around it by adding to `FormHierarchyActivity` the static field `fieldlistFocusIndex`, which can be used to record the `FormIndex` of the question within a field list that should display the focus. 
-
-In `FormHierarchyActivity`, `onQuestionClicked` now calls `setFieldlistFocusIndex` with the `index` parameter. Then in `ODKView`, `setFocus` calls `getFieldlistFocusIndex` and scrolls with focus to the appropriate question widget. 
-
-Tested in `FieldlistFocusTest` by `questionSelectedInHierarchyIsScrolledToInFieldlist` which also confirms behaviour of regular questions.  
+.  
 

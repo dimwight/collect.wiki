@@ -1,3 +1,8 @@
+Here's the elegant/best practice solution. 
+
+Thanks @ln for your prompt response. And it's nice to be back. 
+
+-------------------------------------------
 Closes #5678?
 
 #### What has been done to verify that this works as intended?

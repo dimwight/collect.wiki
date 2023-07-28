@@ -2,11 +2,11 @@ Resolves #5485?
 
 #### What has been done to verify that this works as intended?
 
-Tested manually and with new `?` in `?`
+Tested manually and with new `?` in `ImageWidgetTest`
 
 #### Why is this the best possible solution? Were any other approaches considered?
 
-This implements @**seadowg**'s proposal. Doesn't seem possible to set MIME code to disallow GIFs, so in `?` I intercept `?` to abort loading the image. 
+This implements @seadowg's proposal. Doesn't seem possible to set MIME code to disallow GIFs, so in `BaseImageWidget` I reset `binaryName` to abort loading the image. 
 
 Of course this raises the issue that the same restriction now applies to `?`, do we mind?
 

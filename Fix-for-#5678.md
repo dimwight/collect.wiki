@@ -1,6 +1,6 @@
 Here's the elegant/best practice solution. 
 
-Thanks @ln for your prompt response. And it's nice to be back. 
+Thanks @ln and @seadowg for your prompt response. And it's nice to be back. 
 
 -------------------------------------------
 Closes #5678?

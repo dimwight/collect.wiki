@@ -2,19 +2,19 @@ Resolves #5485?
 
 #### What has been done to verify that this works as intended?
 
-Tested manually and with new `?` in `ImageWidgetTest`
+Tested manually and with new `?` in `ImageWidgetTest`.
 
 #### Why is this the best possible solution? Were any other approaches considered?
 
 This implements @seadowg's proposal. Doesn't seem possible to set MIME code to disallow GIFs, so in `BaseImageWidget` I reset `binaryName` to abort loading the image. 
 
-Of course this raises the issue that the same restriction now applies to `?`, do we mind?
+Of course this entails that the restriction will apply to all usages of `ImageWidget`, do we mind?
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Behaviour is now as proposed. Doesn't break any tests.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-
+No.
 
 #### Does this change require updates to documentation? If so, please file an issue [here](https://github.com/getodk/docs/issues/new) and include the link below.
 The error message is enough?.

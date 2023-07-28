@@ -17,7 +17,7 @@ Behaviour is now as proposed. Doesn't break any tests.
 
 
 #### Does this change require updates to documentation? If so, please file an issue [here](https://github.com/getodk/docs/issues/new) and include the link below.
-The err.
+The error message is enough?.
 
 #### Before submitting this PR, please make sure you have:
 * [x]  run `./gradlew checkAll` and confirmed all checks still pass OR confirm CircleCI build passes and run `./gradlew connectedDebugAndroidTest` locally.

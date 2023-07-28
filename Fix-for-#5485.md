@@ -2,7 +2,7 @@ Resolves #5485?
 
 #### What has been done to verify that this works as intended?
 
-Tested manually and with new `?` in `ImageWidgetTest`.
+Tested manually and with new `whenTheAnswerImageIsGif_hideImageViewAndShowErrorMessage` in `ImageWidgetTest`.
 
 #### Why is this the best possible solution? Were any other approaches considered?
 

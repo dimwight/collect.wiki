@@ -1,6 +1,3 @@
-Rotation?
-
-----------------------------
 Resolves #5485?
 
 #### What has been done to verify that this works as intended?

@@ -2,13 +2,13 @@ Closes #5358?
 
 #### What has been done to verify that this works as intended?
 
-Tested manually (in any case not possible to test for cancel attempt?).
+Tested manually (in any case not possible to test for failed cancel attempt?).
 
 #### Why is this the best possible solution? Were any other approaches considered?
-Implements @seadowg's proposal.
+Implements @seadowg's suggestion.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-Behaviour is now as desired. No effect on test results.
+Behaviour is now as proposed. No effect on test results.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
 No.

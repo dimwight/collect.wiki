@@ -2,7 +2,7 @@ Closes #5358?
 
 #### What has been done to verify that this works as intended?
 
-Tested manually (in any case not possible to test for failed cancel attempt?).
+Tested manually (in any case not possible to test formally for cancel attempt?).
 
 #### Why is this the best possible solution? Were any other approaches considered?
 Implements @seadowg's suggestion.

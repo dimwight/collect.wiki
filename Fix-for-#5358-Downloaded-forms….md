@@ -5,7 +5,7 @@ Closes #5358?
 Tested manually including simulation of failed download. (In any case not possible to test formally for cancel attempt?)
 
 #### Why is this the best possible solution? Were any other approaches considered?
-Implements @seadowg's suggestion.
+Implements (indirectly) @seadowg's suggestion.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Behaviour is now as proposed. No effect on test results.

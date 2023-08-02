@@ -8,7 +8,7 @@ Avoids crash in `GoogleMapFragment.zoomToBoundingBox` by handling `IllegalStateE
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Behaviour is undesirable but no longer disastrous. 
-?No effect on test results.
+?No impact on tests.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
 As provided in #5634.

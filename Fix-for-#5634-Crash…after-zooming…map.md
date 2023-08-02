@@ -1,7 +1,7 @@
 Minimal fix for #5634
 
 #### What has been done to verify that this works as intended?
-Tested manually using issue form.
+Tested manually using issue forms.
 
 #### Why is this the best possible solution? Were any other approaches considered?
 Avoids crash in `GoogleMapFragment.zoomToBoundingBox` by handling `IllegalStateException` thrown by `CameraUpdateFactory`, using `catch` code from #5393.

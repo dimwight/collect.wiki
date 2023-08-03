@@ -1,17 +1,22 @@
-Closes #5358?
+Addresses #5358
 
 #### What has been done to verify that this works as intended?
 
-Tested manually including simulation of failed download. (In any case not possible to test formally for cancel attempt?)
+Tested manually including simulation of failed download, and by adjustment of `FormsDownloadResultDialogTest`. 
 
 #### Why is this the best possible solution? Were any other approaches considered?
-In effect forces the expected behaviour. 
+In effect forces the updated expected behaviour. 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-Behaviour is now effectively as proposed. No effect on test results.
+Behaviour is now effectively as proposed. 
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
 No.
 
 #### Does this change require updates to documentation? If so, please file an issue [here](https://github.com/getodk/docs/issues/new) and include the link below.
 No.
+
+#### Before submitting this PR, please make sure you have:
+- [x] run `./gradlew checkAll` and confirmed all checks still pass OR confirm CircleCI build passes and run `./gradlew connectedDebugAndroidTest` locally.
+- [x] verified that any code or assets from external sources are properly credited in comments and/or in the [about file](https://github.com/getodk/collect/blob/master/collect_app/src/main/assets/open_source_licenses.html).
+- [x] verified that any new UI elements use theme colors. [UI Components Style guidelines](https://github.com/getodk/collect/blob/master/docs/CODE-GUIDELINES.md#ui-components-style-guidelines)

@@ -4,7 +4,9 @@ Minimal fix for #5634
 Tested manually using issue forms.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-Avoids crash in `GoogleMapFragment.zoomToBoundingBox` by handling `IllegalStateException` thrown by `CameraUpdateFactory`, using `catch` code from #5393.
+Avoids crash in `GoogleMapFragment` by handling the `IllegalStateException` thrown by `CameraUpdateFactory`, using `catch` code from #5393. 
+
+A snackbar would be nice confirming that 'an error has occurred', but it seems impossible to connect `GoogleMapFragment` with the necessary `View` reference. 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Behaviour is undesirable but no longer disastrous. 

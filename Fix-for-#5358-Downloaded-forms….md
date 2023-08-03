@@ -1,3 +1,6 @@
+Actually @ln's title amendment is somewhat misleading about the behaviour change proposed here. Maybe 'Compel positive confirmation of summary dialog...'?
+
+-----------
 Addresses #5358
 
 #### What has been done to verify that this works as intended?

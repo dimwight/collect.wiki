@@ -1,4 +1,4 @@
-Actually @ln's title amendment is somewhat misleading about the behaviour change proposed here. Maybe 'Compel positive confirmation of summary dialog...'?
+Actually @ln's updated title is somewhat misleading about the behaviour change proposed. Maybe 'Compel confirmation of dialog...'?
 
 -----------
 Addresses #5358

@@ -13,7 +13,7 @@ Behaviour is undesirable but no longer disastrous.
 ?No impact on tests.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-As provided in #5634.
+Forms provided in #5634.
 
 #### Does this change require updates to documentation? If so, please file an issue [here](https://github.com/getodk/docs/issues/new) and include the link below.
 No.

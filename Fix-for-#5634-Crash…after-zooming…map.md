@@ -9,8 +9,8 @@ Avoids crash in `GoogleMapFragment` by handling the `IllegalStateException` thro
 A snackbar would be nice confirming that 'an error has occurred', but it seems impossible to connect `GoogleMapFragment` with the necessary `View` reference. 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-Behaviour is undesirable but no longer disastrous. 
-?No impact on tests.
+Behaviour is cryptic but no longer disastrous. 
+No impact on tests.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
 Forms provided in #5634.

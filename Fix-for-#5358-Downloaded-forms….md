@@ -1,4 +1,4 @@
-Actually @ln's updated title is somewhat misleading about the behaviour change proposed. Maybe 'Compel confirmation of dialog...'?
+Actually @ln's updated title is somewhat misleading about the behaviour change proposed. Maybe 'Compel confirmation of result dialog...'?
 
 -----------
 Addresses #5358

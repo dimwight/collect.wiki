@@ -1,3 +1,6 @@
+Actually @ln's title change is somewhat misleading about the behaviour change proposed here. Maybe ''
+
+-----------
 Minimal fix for #5634
 
 #### What has been done to verify that this works as intended?

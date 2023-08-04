@@ -4,11 +4,7 @@ Fix for #5634
 Tested manually using issue forms.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-The issue seems analogous (even identical) to #5379, the fix for which #5393 is referenced in current code at the site of the crash. 
-
-Avoids crash in `GoogleMapFragment` by handling the `IllegalStateException` thrown by `CameraUpdateFactory`, using `catch` code from #5393. 
-
-A snackbar would be nice confirming that 'an error has occurred', but it seems impossible to connect `GoogleMapFragment` with the necessary `View` reference. 
+The issue seems analogous (even identical) to #5379, the fix for which #5393 is referenced in current `GoogleMapFragment` code at the site of the crash. 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Behaviour is now as in #5393. 

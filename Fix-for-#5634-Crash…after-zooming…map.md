@@ -1,4 +1,4 @@
-Fix for #5634
+Fixes #5634
 
 #### What has been done to verify that this works as intended?
 Tested manually using issue form.

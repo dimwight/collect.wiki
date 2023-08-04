@@ -1,17 +1,17 @@
 Fix for #5634
 
 #### What has been done to verify that this works as intended?
-Tested manually using issue forms.
+Tested manually using issue form.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-The issue seems analogous (even identical) to #5379, with Google's `CameraUpdate` choking on `LatLng` data. Rather than simply updating to handle the `IllegalStateException` thrown in the case of this issue, I've generalised to `RuntimeException`.
+The issue seems analogous (even identical) to #5379, with Google's `CameraUpdate` choking on `LatLng` data. Rather than simply updating to handle the `IllegalStateException` thrown by this issue, I've generalised to `RuntimeException`.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Behaviour is now as in #5393. 
 No impact on tests.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-Forms provided in #5634.
+Form provided in #5634.
 
 #### Does this change require updates to documentation? If so, please file an issue [here](https://github.com/getodk/docs/issues/new) and include the link below.
 No.

@@ -1,18 +1,15 @@
 Fixes #5293
 
 #### What has been done to verify that this works as intended?
-Tested manually using issue form.
+Tested manually ?and with....
 
 #### Why is this the best possible solution? Were any other approaches considered?
-The issue seems analogous (even identical) to #5379, with Google's `CameraUpdate` again choking on `LatLng` data. Rather than simply updating to handle the `IllegalStateException` thrown by this issue, I've generalised to `RuntimeException`.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-Behaviour is now as in #5393. 
-No impact on tests.
+Behaviour is now as desired. ?Test `?` adjusted.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-Form provided in #5634.
-
+No.
 #### Does this change require updates to documentation? If so, please file an issue [here](https://github.com/getodk/docs/issues/new) and include the link below.
 No.
 

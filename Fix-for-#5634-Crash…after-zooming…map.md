@@ -4,7 +4,7 @@ Fix for #5634
 Tested manually using issue forms.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-The issue seems analogous (even identical) to #5379, with Google's `CameraUpdate` choking on `LatLng` data. So I've simply adapted to handle the `` thrown in this case; or maybe generalise to `RuntimeException`?
+The issue seems analogous (even identical) to #5379, with Google's `CameraUpdate` choking on `LatLng` data. So I've simply adapted to handle the `IllegalStateException` thrown in this case; or maybe generalise to `RuntimeException`?
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Behaviour is now as in #5393. 

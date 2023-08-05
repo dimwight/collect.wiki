@@ -1,8 +1,7 @@
 Fixes #5293
 
 #### What has been done to verify that this works as intended?
-Tested manually ?and with....GeoPointMapActivityTes
-GeoPolyActivityTest
+Tested manually. Couldn't find any tests in `GeoPolyActivityTest` suitable for reworking in `GeoPointMapActivityTest`.
 
 #### Why is this the best possible solution? Were any other approaches considered?
 

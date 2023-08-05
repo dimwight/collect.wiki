@@ -6,7 +6,7 @@ Tested manually. Couldn't find any tests in `GeoPolyActivityTest` suitable for r
 #### Why is this the best possible solution? Were any other approaches considered?
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-Behaviour is now as desired. ?Test `?` adjusted.
+Behaviour is now as desired. No impact on tests.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
 No.

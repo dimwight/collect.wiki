@@ -1,10 +1,10 @@
 Fixes #5293
 
 #### What has been done to verify that this works as intended?
-Tested manually. Couldn't find any tests in `GeoPolyActivityTest` suitable for reworking in `GeoPointMapActivityTest`.
+Tested manually. Couldn't see any tests in `GeoPolyActivityTest` suitable for reworking in `GeoPointMapActivityTest`.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-New `onBackPressed` in `GeoPointMapActivity` by analogy with `GeoPolyActivity`.
+New override of `onBackPressed` in `GeoPointMapActivity` by analogy with `GeoPolyActivity`.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Behaviour is now as desired. No impact on tests.

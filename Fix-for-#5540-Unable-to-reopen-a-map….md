@@ -4,7 +4,7 @@ Fixes #5540 (both issues)
 Tested manually using variant of issue form, and with updated tests.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-The issue seems analogous (even identical) to #5379, with Google's `CameraUpdate` again choking on `LatLng` data. Rather than simply updating to handle the `IllegalStateException` thrown by this issue, I've generalised to `RuntimeException`.
+There seem to be two ?orthogonal issues, the original one raised by @dbemke and @seadowg's comment about the non-implementation of `quick`.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Behaviour is now as in #5393. 

@@ -4,14 +4,14 @@ Fixes #5540 (both issues)
 Tested manually using variant of issue form, and with updated tests.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-There seem to be two ?orthogonal issues, the original one raised by @dbemke and @seadowg's comment about the non-implementation of `quick`.
+There seem to be two ?orthogonal issues, the original one raised by @dbemke and @seadowg's comment about the non-implementation of `quick` appearance.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-Behaviour is now as in #5393. 
-No impact on tests.
+Behaviour is now ?
+No impact on tests other than those modified.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-Form provided in #5634.
+Form ? allows comparison with `?SelectOneWidget` both with and without `quick`
 
 #### Does this change require updates to documentation? If so, please file an issue [here](https://github.com/getodk/docs/issues/new) and include the link below.
 No.

@@ -1,7 +1,7 @@
-Fixes #5634
+Fixes #5540 (both issues)
 
 #### What has been done to verify that this works as intended?
-Tested manually using issue form.
+Tested manually using variant of issue form, and with updated tests.
 
 #### Why is this the best possible solution? Were any other approaches considered?
 The issue seems analogous (even identical) to #5379, with Google's `CameraUpdate` again choking on `LatLng` data. Rather than simply updating to handle the `IllegalStateException` thrown by this issue, I've generalised to `RuntimeException`.

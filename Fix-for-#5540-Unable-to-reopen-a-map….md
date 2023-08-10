@@ -6,7 +6,9 @@ Tested manually using variant of issue form, and with updated tests.
 #### Why is this the best possible solution? Were any other approaches considered?
 There seem to be two ?orthogonal issues, the original issue raised by @dbemke and @seadowg's comment about the missing implementation of `quick` behaviour.
 
-The current code checks for `quick` and skips as required over the confirmation toast, but I could find no provision for alerting `?` on the lines of `?`. As it's impossible to reference this interface from `?` while avoiding a circular dependency, so I've wrapped it in a `Runnable` that calls it from within `?`. 
+The current code checks for `quick` and skips as required over the confirmation toast, but I could find no provision for alerting `?` on the lines of `?`. As it's impossible to reference this interface from `?` without a circular dependency, I've wrapped it in a `Runnable` that can call it from `?`. 
+
+Whether the `Runnable` is passed or not to `?` serves as a flag which makes `?` redundant, so tests that depended on it now look instead at `?`. 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Behaviour is now ?

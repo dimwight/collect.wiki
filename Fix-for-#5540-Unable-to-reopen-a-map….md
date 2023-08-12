@@ -17,7 +17,7 @@ Behaviour is now ?
 No impact on tests other than those modified.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-Form defined in [_select-one-quick.xlsx_]() (derived from [Select.fieldlist.quick.xlsx.txt](https://github.com/getodk/collect/files/11159267/Select.fieldlist.quick.xlsx.txt))  allows testing of `SelectOneWidget` with various choice sources and combinations of _quick_ and _map_ appearences. 
+Form defined in [_select-one-quick.xlsx_]() (derived from issue form [selectonefrommapwithgeojsoncsvquick.xlsx.txt](https://github.com/getodk/collect/files/11159255/selectonefrommapwithgeojsoncsvquick.xlsx.txt)) allows testing of `SelectOneWidget` with various choice sources and combinations of _quick_ and _map_ appearences. 
 
 #### Does this change require updates to documentation? If so, please file an issue [here](https://github.com/getodk/docs/issues/new) and include the link below.
 No.

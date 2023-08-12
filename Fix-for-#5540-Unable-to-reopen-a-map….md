@@ -6,9 +6,9 @@ Tested manually using variant of issue form, and with updated tests.
 #### Why is this the best possible solution? Were any other approaches considered?
 There seem to be two ?orthogonal issues, the original issue raised by @dbemke and @seadowg's comment about the missing implementation of `quick` behaviour.
 
-The current code checks for `quick` and skips as required over the confirmation toast, but I could find no provision for alerting `?` on the lines of `?`. As it's impossible to reference this interface from `?` without a circular dependency, I've wrapped it in a `Runnable` that can call it from `?`. 
+The current code checks for _quick_ appearance and skips as required over the confirmation toast, but I could find no provision for alerting `AdvanceToNextListener` on the lines of `SelectOneWidget`. As it's impossible to reference it from `SelectionMapFragment` without a circular dependency, I've wrapped the reference in a `Runnable` that can call it from `SelectionMapFragment`. 
 
-Whether the `Runnable` is passed or not to `?` serves as a flag which makes `?` redundant, so tests that depended on it now look instead at `?`. 
+Whether the `Runnable` is passed or not to `SelectionMapFragment` serves as a flag which makes construction `val` `skipSummary` redundant, ?so tests that depended on it now ... 
 
 The original issue arises because?
 

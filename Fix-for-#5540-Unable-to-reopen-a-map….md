@@ -1,5 +1,8 @@
 # Appearance _map quick_ not implemented for _select_one_
 
+I've raised this issue to formalise @seadowg's comment in #5540
+
+>The form should move to the next question instead of returning to the current one…
 
 
 ------------

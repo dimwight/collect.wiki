@@ -1,3 +1,9 @@
+# Appearance _map quick_ not implemented for _select_one_
+
+
+
+------------
+
 Fixes #5540 (both issues)
 
 #### What has been done to verify that this works as intended?
@@ -6,7 +12,7 @@ Tested manually using variant of issue form, and with updated tests.
 #### Why is this the best possible solution? Were any other approaches considered?
 There seem to be two ?orthogonal issues, the original issue raised by @dbemke and @seadowg's comment about the missing implementation of `quick` behaviour.
 
-The current code checks for _quick_ appearance and skips as required over the confirmation toast, but I could find no provision for alerting `AdvanceToNextListener` on the lines of `SelectOneWidget`. As it's impossible to reference it from `SelectionMapFragment` without a circular dependency, I've wrapped the reference in a `Runnable` that can call it from `SelectionMapFragment`. 
+The current code checks for _quick_ appearance and skips as required over the confirmation toast, but I could find no provision in `SelectOneMapWidget` or `SelectionMapFragment` for alerting `AdvanceToNextListener` on the lines of `SelectOneWidget`. As it's impossible to reference it from `SelectionMapFragment` without a circular dependency, I've wrapped the reference in a `Runnable` that can call it from `SelectionMapFragment`. 
 
 Whether the `Runnable` is passed or not to `SelectionMapFragment` serves as a flag which makes `skipSummary` redundant, ?so tests that depended on it now ... 
 

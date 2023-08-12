@@ -17,7 +17,7 @@ Behaviour is now ?
 No impact on tests other than those modified.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-Form ? allows comparison with `?SelectOneWidget` both with and without `quick`
+Form defined in [_select-one-quick.xlsx_]() (derived from  allows testing of `SelectOneWidget` with various choice sources and combinations of _quick_ and _map_ appearences. 
 
 #### Does this change require updates to documentation? If so, please file an issue [here](https://github.com/getodk/docs/issues/new) and include the link below.
 No.

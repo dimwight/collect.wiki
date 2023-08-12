@@ -8,7 +8,7 @@ There seem to be two ?orthogonal issues, the original issue raised by @dbemke an
 
 The current code checks for _quick_ appearance and skips as required over the confirmation toast, but I could find no provision for alerting `AdvanceToNextListener` on the lines of `SelectOneWidget`. As it's impossible to reference it from `SelectionMapFragment` without a circular dependency, I've wrapped the reference in a `Runnable` that can call it from `SelectionMapFragment`. 
 
-Whether the `Runnable` is passed or not to `SelectionMapFragment` serves as a flag which makes construction `val` `skipSummary` redundant, ?so tests that depended on it now ... 
+Whether the `Runnable` is passed or not to `SelectionMapFragment` serves as a flag which makes `skipSummary` redundant, ?so tests that depended on it now ... 
 
 The original issue arises because?
 

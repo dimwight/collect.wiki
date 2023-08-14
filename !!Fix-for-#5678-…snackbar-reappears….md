@@ -1,6 +1,6 @@
-Here's the elegant/best practice solution. 
+Thanks for the tip, a bit advanced for me but I got it to work after some puzzling. 
 
-Thanks @ln and @seadowg for your prompt response. And it's nice to be back. 
+And it's nice to be back. 
 
 -------------------------------------------
 Closes #5678?

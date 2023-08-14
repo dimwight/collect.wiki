@@ -1,5 +1,7 @@
 Thanks for the tip, a bit advanced for me but I got it to work after some puzzling. 
 
+I've also tested with a dummy`FailedValidationResult`. 
+
 And it's nice to be back. 
 
 -------------------------------------------

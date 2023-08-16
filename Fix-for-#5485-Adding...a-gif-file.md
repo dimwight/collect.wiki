@@ -14,7 +14,7 @@ Of course this entails the restriction applying to all usages of `ImageWidget`, 
 Behaviour is now as proposed. Doesn't break any tests.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-No.
+No, just images as in 
 
 #### Does this change require updates to documentation? If so, please file an issue [here](https://github.com/getodk/docs/issues/new) and include the link below.
 The new error message is enough?

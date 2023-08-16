@@ -8,7 +8,7 @@ Tested manually and with new `whenAnswerImageIsGif_hideImageViewAndShowErrorMess
 
 This implements @seadowg's proposal. Doesn't seem possible to set MIME code to disallow GIFs, so in `BaseImageWidget` I reset `binaryName` to abort loading the image. 
 
-Of course this entails that the restriction will apply to all usages of `ImageWidget`, do we mind?
+Of course this entails the restriction applying to all usages of `ImageWidget`, do we mind?
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Behaviour is now as proposed. Doesn't break any tests.

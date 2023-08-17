@@ -6,7 +6,22 @@ Perhaps I should raise a separate issue for the _quick_ aspect?
 
 I've raised this issue to formalise the subsidiary one raised in #5540.
 
+#### ODK Collect version
+As for #5540
 
+#### Android version
+
+#### Device used
+
+#### Problem description
+
+#### Steps to reproduce the problem
+
+#### Expected behavior
+
+#### Other information 
+
+Things you tried, stack traces, related issues, suggestions on how to fix it...
 
 ------------
 

@@ -1,6 +1,6 @@
-Advice wanted! I'm ready to submit a PR that implements _quick_ for `SelectOneMapWidget` but doesn't address the headline issue. 
+Advice wanted! I'm ready to submit a PR that implements _quick_ for `SelectOneMapWidget` but doesn't address the main issue. 
 
-
+Perhaps I should first raise a separate issue for the _quick_ aspect?
 
 # Appearance _map quick_ not implemented for _select_one_
 

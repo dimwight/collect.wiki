@@ -1,3 +1,9 @@
+`SelectOneMapWidget` is unrelated to `SelectOneWidget` except they are both `QuestionWidget`s. 
+
+It's actually related to `GeoPointMapActivity` ?and `GeoPointActivity` in that they all generate `LatLng`s via ?`SelectionMapFragment`
+
+Appearance _quick_ has never been implemented for any of them as it has for other `QuestionWidget`s. It's just been recycled to trigger skipping the confirmation toast. 
+
 Advice wanted! I'm ready to submit a PR that implements _quick_ for `SelectOneMapWidget` but doesn't address the main issue as described above.
 
 Perhaps I should raise a separate issue for the _quick_ aspect?

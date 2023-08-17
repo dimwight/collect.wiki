@@ -1,6 +1,6 @@
 > It's also helpful in review to have a short summary of what the PR intends to do.
 
-Indeed, now updated above to show my workings. 
+Indeed, now updated above to show my workings in more detail. 
 
 
 -----------
@@ -12,7 +12,12 @@ Tested manually including simulation of failed download,
 and by adjustment of `FormsDownloadResultDialogTest`.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-In effect forces the updated expected behaviour.
+In effect forces the updated expected behaviour 
+>The user should be returned to the Main Menu (as they are when tapping OK).
+
+in that the only available action is to press OK and be returned to the Main Menu.
+
+Behaviour now parallels 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Behaviour is now effectively as proposed.

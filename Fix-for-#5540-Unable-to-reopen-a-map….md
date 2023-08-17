@@ -22,8 +22,8 @@ From #5540:
 
 #### Steps to reproduce the problem
 1. Load [select-one-quick.xml]() defined in [_select-one-quick.xlsx_]()
-1. In group _no-map _, in widgets B, C, D verify correct behaviour of _quick_ for _select_one_ (without _map_). 
-1. In group with-map_ verify implementation of _ map quick_ for _select_one_. 
+1. In group _no-map _ , in widgets B, C, D verify correct behaviour of _quick_ for _select_one_ (without _map_). 
+1. In group _with-map_ verify implementation of _ map quick_ for _select_one_. 
 1. Tap "Select place”.
 1. Select a point on the map.
 1. Try to reopen the map by tapping "Select place”.

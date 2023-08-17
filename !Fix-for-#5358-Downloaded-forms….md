@@ -1,17 +1,21 @@
-Maybe @lognaturel's title change is somewhat misleading about the behaviour change proposed. Would 'Compel confirmation of result dialog...' be more descriptive?
+> It's also helpful in review to have a short summary of what the PR intends to do.
+
+Indeed, now updated above to show my workings. 
+
 
 -----------
 Addresses #5358
 
 #### What has been done to verify that this works as intended?
 
-Tested manually including simulation of failed download, and by adjustment of `FormsDownloadResultDialogTest`. 
+Tested manually including simulation of failed download, 
+and by adjustment of `FormsDownloadResultDialogTest`.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-In effect forces the updated expected behaviour. 
+In effect forces the updated expected behaviour.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-Behaviour is now effectively as proposed. 
+Behaviour is now effectively as proposed.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
 No.

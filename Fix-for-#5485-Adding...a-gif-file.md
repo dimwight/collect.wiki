@@ -6,7 +6,10 @@ Tested manually and with new `whenAnswerImageIsGif_hideImageViewAndShowErrorMess
 
 #### Why is this the best possible solution? Were any other approaches considered?
 
-This implements @seadowg's proposal. Doesn't seem possible to set MIME code to disallow GIFs, so in `BaseImageWidget` I reset `binaryName` to abort loading the image. 
+This more or less implements @seadowg's proposal
+> We should make it so that they aren't able to select `.gifs`.
+
+Doesn't seem possible to set MIME code to disallow `.gifs`, so in `BaseImageWidget` I reset `binaryName` to abort loading the image. 
 
 Of course this entails the restriction applying to all usages of `ImageWidget`, do we mind?
 

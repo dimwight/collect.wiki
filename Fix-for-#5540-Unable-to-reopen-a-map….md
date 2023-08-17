@@ -10,10 +10,14 @@ I've raised this issue to formalise the subsidiary one raised in #5540.
 As for #5540
 
 #### Android version
+As for #5540, also 7
 
 #### Device used
+As for #5540, also Samsung tablet SM719
 
 #### Problem description
+From #5540:
+
 
 #### Steps to reproduce the problem
 

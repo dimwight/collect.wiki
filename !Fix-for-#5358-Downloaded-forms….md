@@ -17,7 +17,7 @@ In effect forces the updated expected behaviour
 
 in that the only available action is to press OK and be returned to the Main Menu.
 
-The updated behaviour now parallels the Ready to Send screen, which behaves similarly (though visually in a less user-friendly way). 
+A model for this was the Ready to Send screen, which behaves similarly (though visually in a less user-friendly way). 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Behaviour is now effectively as proposed.

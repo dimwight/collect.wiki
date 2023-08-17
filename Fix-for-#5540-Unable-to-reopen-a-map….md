@@ -1,13 +1,14 @@
-Advice wanted! I'm ready to submit a PR that implements _quick_ for `SelectOneMapWidget` but doesn't address the main issue as described above. 
+Advice wanted! I'm ready to submit a PR that implements _quick_ for `SelectOneMapWidget` but doesn't address the main issue as described above.
 
 Perhaps I should raise a separate issue for the _quick_ aspect?
 
-# XLSForm appearance _map quick_ not implemented for _select_one_
+# Appearance _map quick_ not implemented for _select_one_
 
 I've raised this issue to formalise the subsidiary one raised in #5540.
 
 #### ODK Collect version
-As for #5540 - 2022.4.4, 2023.1.2, the master version [db8f7ec](https://github.com/getodk/collect/commit/db8f7ec7342fa558fe43424909b5fb40fd0d5bc1)
+As for #5540 - 2022.4.4, 2023.1.2, the master version 
+[db8f7ec](https://github.com/getodk/collect/commit/db8f7ec7342fa558fe43424909b5fb40fd0d5bc1)
 
 #### Android version
 As for #5540 - 10, 13; also 7
@@ -17,46 +18,45 @@ As for #5540 - Redmi 9T, Galaxy A32; also Samsung SM719
 
 #### Problem description
 From #5540:
-> ...When the quick appearance is added to select one from map question, the form doesn’t advance immediately to the next question once a selection is made.
-
+> ...When the quick appearance is added to select one from map question, 
+> the form doesn’t advance immediately to the next question once a selection is made.
 
 #### Steps to reproduce the problem
-1. Load [select-one-quick.xml]() defined in [_select-one-quick.xlsx_]()
-1. In group _no-map _ , in widgets B, C, D verify correct behaviour of _quick_ for _select_one_ (without _map_). 
-1. In group _with-map_ verify implementation of _ map quick_ for _select_one_. 
-1. Tap "Select place”.
-1. Select a point on the map.
-1. Try to reopen the map by tapping "Select place”.
-
+1. Load [select-one-quick.xml]() - defined in [select-one-quick.xlsx]()
+1. In group _no-map_, verify _quick_ (auto-advance) behaviour in widgets B, C, D.
+1. In group _with-map_, verify lack of auto-advance in widgets B, C, D.
 
 #### Expected behavior
+Auto-advance behaviour should be identical in groups _no-map_ and _with-map_. 
 
-#### Other information 
+#### Other information
+I have a fix ready for PR
 
-Things you tried, stack traces, related issues, suggestions on how to fix it...
 
-------------
+# Fix for #5nnn XLSForm appearance _map quick_ ...
 
 Fixes #5nnn
 
 #### What has been done to verify that this works as intended?
-Tested manually using variant of issue form, and with updated tests.
+Tested manually using issue form and with new `SelectOneMapWidgetWithQuickTest`.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-There seem to be two ?orthogonal issues, the original issue raised by @dbemke and @seadowg's comment about the missing implementation of `quick` behaviour.
+The current code checks for _quick_ appearance and if present skips as required 
+over the confirmation toast, 
+but I could find no provision in `SelectOneMapWidget` or `SelectionMapFragment` for alerting `AdvanceToNextListener` on the lines of `SelectOneWidget`. 
+As it's impossible to reference it from `SelectionMapFragment` without a circular dependency, 
+I've wrapped the reference in a `Runnable` that can call it from `SelectionMapFragment`.
 
-The current code checks for _quick_ appearance and skips as required over the confirmation toast, but I could find no provision in `SelectOneMapWidget` or `SelectionMapFragment` for alerting `AdvanceToNextListener` on the lines of `SelectOneWidget`. As it's impossible to reference it from `SelectionMapFragment` without a circular dependency, I've wrapped the reference in a `Runnable` that can call it from `SelectionMapFragment`. 
-
-Whether the `Runnable` is passed or not to `SelectionMapFragment` serves as a flag which makes `skipSummary` redundant, ?so tests that depended on it now ... 
-
-The original issue arises because?
+Whether the `Runnable` is passed or not to `SelectionMapFragment` serves as a flag 
+which makes `skipSummary` logically redundant as a parameter.
+It has been retained however to ?avoid breaking tests.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-Behaviour is now ?
+Behaviour with _map quick_ is now correct. 
 No impact on tests other than those modified.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-Form defined in [_select-one-quick.xlsx_]() (derived from issue form [selectonefrommapwithgeojsoncsvquick.xlsx.txt](https://github.com/getodk/collect/files/11159255/selectonefrommapwithgeojsoncsvquick.xlsx.txt)) allows testing of `SelectOneWidget` with various choice sources and combinations of _quick_ and _map_ appearences. 
+Issue form.
 
 #### Does this change require updates to documentation? If so, please file an issue [here](https://github.com/getodk/docs/issues/new) and include the link below.
 No.

@@ -12,7 +12,7 @@ Tested manually including simulation of failed download,
 and by adjustment of `FormsDownloadResultDialogTest`.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-In effect forces the updated expected behaviour 
+In effect this approach forces the updated expected behaviour 
 >The user should be returned to the Main Menu (as they are when tapping OK).
 
 in that the only available action is to press OK and be returned to the Main Menu.

@@ -1,6 +1,6 @@
-`SelectOneMapWidget` is unrelated to `SelectOneWidget` except they are both `QuestionWidget`s. 
+`SelectOneMapWidget` is unrelated to `SelectOne Widget` except they are both `QuestionWidget`s. 
 
-It's actually related to `GeoPointMapActivity` ?and `GeoPointActivity` in that they all generate `LatLng`s using ?`SelectionMapFragment`
+It's actually related to `GeoPointMapWidget` in that they both generate `LatLng`s using ?`SelectionMapFragment`
 
 Appearance _quick_ has never been implemented for any of them as it has for other `QuestionWidget`s. It's just been recycled in `SelectOneMapWidget` to trigger skipping the confirmation toast. 
 

@@ -1,12 +1,11 @@
-Advice wanted! I'm ready to submit a PR that implements _quick_ for `SelectOneMapWidget` but doesn't address the main issue. 
+Advice wanted! I'm ready to submit a PR that implements _quick_ for `SelectOneMapWidget` but doesn't address the main issue as described above. 
 
-Perhaps I should first raise a separate issue for the _quick_ aspect?
+Perhaps I should raise a separate issue for the _quick_ aspect?
 
 # Appearance _map quick_ not implemented for _select_one_
 
-I've raised this issue to formalise @seadowg's comment in #5540
+I've raised this issue to formalise the subsidiary one raised in #5540.
 
->The form should move to the next question instead of returning to the current one…
 
 
 ------------

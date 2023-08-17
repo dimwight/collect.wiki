@@ -2,7 +2,7 @@ Advice wanted! I'm ready to submit a PR that implements _quick_ for `SelectOneMa
 
 Perhaps I should raise a separate issue for the _quick_ aspect?
 
-# Appearance _map quick_ not implemented for _select_one_
+# XLSForm appearance _map quick_ not implemented for _select_one_
 
 I've raised this issue to formalise the subsidiary one raised in #5540.
 
@@ -10,7 +10,7 @@ I've raised this issue to formalise the subsidiary one raised in #5540.
 
 ------------
 
-Fixes #5540 (both issues)
+Fixes #5nnn
 
 #### What has been done to verify that this works as intended?
 Tested manually using variant of issue form, and with updated tests.

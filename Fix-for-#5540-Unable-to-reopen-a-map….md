@@ -7,13 +7,13 @@ Perhaps I should raise a separate issue for the _quick_ aspect?
 I've raised this issue to formalise the subsidiary one raised in #5540.
 
 #### ODK Collect version
-As for #5540 2022.4.4, 2023.1.2 ,the master version [db8f7ec](https://github.com/getodk/collect/commit/db8f7ec7342fa558fe43424909b5fb40fd0d5bc1)
+As for #5540 - 2022.4.4, 2023.1.2, the master version [db8f7ec](https://github.com/getodk/collect/commit/db8f7ec7342fa558fe43424909b5fb40fd0d5bc1)
 
 #### Android version
-As for #5540 10, 13; also 7
+As for #5540 - 10, 13; also 7
 
 #### Device used
-As for #5540 Redmi 9T, Galaxy A32; also Samsung SM719
+As for #5540 - Redmi 9T, Galaxy A32; also Samsung SM719
 
 #### Problem description
 From #5540:

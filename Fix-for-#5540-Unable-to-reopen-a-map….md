@@ -21,6 +21,13 @@ From #5540:
 
 
 #### Steps to reproduce the problem
+Modified from #5540
+1. Go to [_select-one-quick.xlsx_]() (derived from issue form [selectonefrommapwithgeojsoncsvquick.xlsx.txt](https://github.com/getodk/collect/files/11159267/Select.fieldlist.quick.xlsx.txt)
+ 2. Go to questions with Map widget select one from geojson attachment.
+ 3. Tap "Select place”.
+ 4. Select a point on the map.
+ 5. Try to reopen the map by tapping "Select place”.
+
 
 #### Expected behavior
 

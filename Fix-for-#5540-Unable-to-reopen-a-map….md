@@ -7,7 +7,7 @@ It is however also used in `SelectOneFromMapWidget` to  skip the confirmation to
 To see this in detail,
 
 1. Load form [maps-quick.xml](H) defined by [maps-quick.xlsx](H).
-1. Enter data into items A, B, C in each of groups no-quick and with-quick.
+1. Enter data into items **A**, **B**, **C** in each of groups **no-quick** and **with-quick**.
 1. Note that 
 	* none of the items in group with-quick interprets appearance quick as auto-advance.
     * 	item C In group no-quick responds to selection with a confirmation toast; it can be reopened. 

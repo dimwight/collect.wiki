@@ -1,4 +1,4 @@
-Having looked at this issue in some detail, appearance quick seems to lead a double life.
+Having looked at this issue in some detail, appearance _quick_ seems to lead a double life.
 
 Most obviously, it enables auto-advance via `AdvanceToNextListener` in several of the classes returned in `WidgetFactory` from `getSelectOneWidget`.
 
@@ -6,7 +6,7 @@ It is however also used in `SelectOneFromMapWidget` to  skip the confirmation to
 
 To see this in detail,
 
-1. Load form maps-quick.xml defined by maps-quick.xlsx.
+1. Load form [maps-quick.xml](H) defined by [maps-quick.xlsx](H).
 1. Enter data into items A, B, C in each of groups no-quick and with-quick.
 1. Note that 
 	* none of the items in group with-quick interprets appearance quick as auto-advance.

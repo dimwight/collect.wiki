@@ -1,13 +1,26 @@
-`SelectOneMapWidget` is unrelated to `SelectOne Widget` except they are both `QuestionWidget`s. 
-
-It's actually related to `GeoPointMapWidget` in that they both generate `LatLng`s using ?`SelectionMapFragment`
-
-Appearance _quick_ has never been implemented for any of them as it has for other `QuestionWidget`s. It's just been recycled in `SelectOneMapWidget` to trigger skipping the confirmation toast. 
+Having looked at this issue in some detail, appearance quick seems to lead a double life.
 
 
-Advice wanted! I'm ready to submit a PR that implements _quick_ for `SelectOneMapWidget` but doesn't address the main issue as described above.
 
-Perhaps I should raise a separate issue for the _quick_ aspect?
+Most obviously, it enables auto-advance via AdvanceToNextListener in several of the classes returned in WidgetFactory from getSelectOneWidget.
+
+It is however also used in `SelectOneFromMapWidget` to  skip the confirmation toast, with a side effect that may be a bug or a feature.
+
+To see this in detail,
+
+Load form maps-quick.xml defined by maps-quick.xlsx.
+Enter data into items A, B, C in each of groups no-quick and with-quick.
+Note that 
+	none of the items in group with-quick interprets appearance quick as auto-advance.
+	item C In group no-quick responds to selection with a confirmation toast; it can be reopened. 
+	item C In group with-quick responds to selection by saving and exiting without a confirmation toast; it cannot be reopened.
+Looking at the code for SelectOneFromMapWidget, SelectOneFromMapDialogFragment and SelectionMapFragment (in particular onFeatureClicked), this is clearly a considered feature. 
+
+And the non-reopening behaviour has a certain logic - there's no reason to reopen the map unless you want to make a new  selection, in which case just press Remove response first. 
+
+So do we want to treat this issue as worth further attention
+?
+
 
 # Appearance _map quick_ not implemented for _select_one_
 

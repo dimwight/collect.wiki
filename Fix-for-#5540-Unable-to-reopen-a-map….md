@@ -10,8 +10,9 @@ To see this in detail,
 1. Enter data into items A, B, C in each of groups no-quick and with-quick.
 1. Note that 
 	* none of the items in group with-quick interprets appearance quick as auto-advance.
-* 	item C In group no-quick responds to selection with a confirmation toast; it can be reopened. 
-* 	item C In group with-quick responds to selection by saving and exiting without a confirmation toast; it cannot be reopened.
+    * 	item C In group no-quick responds to selection with a confirmation toast; it can be reopened. 
+    * 	item C In group with-quick responds to selection by saving and exiting without a confirmation toast; it cannot be reopened.
+
 Looking at the code for SelectOneFromMapWidget, SelectOneFromMapDialogFragment and SelectionMapFragment (in particular onFeatureClicked), this is clearly a considered feature. 
 
 And the non-reopening behaviour has a certain logic - there's no reason to reopen the map unless you want to make a new  selection, in which case just press Remove response first. 

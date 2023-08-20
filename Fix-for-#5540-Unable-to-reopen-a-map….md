@@ -1,8 +1,8 @@
 Having looked at this issue in some detail, appearance _quick_ seems to lead a double life.
 
-Most obviously, it enables auto-advance via `AdvanceToNextListener` in several of the classes returned in `WidgetFactory` from `getSelectOneWidget`.
+Most obviously, it enables auto-advance via `AdvanceToNextListener` in several of the classes returned in `WidgetFactory` from `getSelectOneWidget`, but not including `SelectOneFromMapWidget`.
 
-It is however also used in `SelectOneFromMapWidget` to  skip the confirmation toast, with a side effect that may be a bug or a feature.
+It is however used in `SelectOneFromMapWidget` to skip the confirmation toast, with a side effect that may be a bug or a feature.
 
 To see this in detail,
 

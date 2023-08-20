@@ -4,6 +4,14 @@ Most obviously, it enables auto-advance via `AdvanceToNextListener` in several o
 
 It is however used in `SelectOneFromMapWidget` to skip the confirmation toast, with a side effect that may be a bug or a feature.
 
+Looking at the code for `SelectOneFromMapWidget`, `SelectOneFromMapDialogFragment` and `SelectionMapFragment` (in particular `onFeatureClicked`), this is clearly a considered feature. 
+
+And the non-reopening behaviour has a certain logic - there's no reason to reopen the map unless you want to make a new  selection, in which case just press 
+**Remove response** first. 
+
+So do we want to treat this issue as worth further attention?
+
+-------
 To see this in detail,
 
 1. Load form [maps-quick.xml](H) defined by [maps-quick.xlsx](H).
@@ -12,15 +20,6 @@ To see this in detail,
 	* none of the items in group **with-quick** interprets _quick_ as auto-advance.
     * 	item **C** in group **no-quick** responds to selection with a confirmation toast; it can be reopened. 
     * 	item **C** in group **with-quick** responds to selection by saving and exiting without a confirmation toast; it cannot be reopened.
-
-Looking at the code for `SelectOneFromMapWidget`, `SelectOneFromMapDialogFragment` and `SelectionMapFragment` (in particular `onFeatureClicked`), this is clearly a considered feature. 
-
-And the non-reopening behaviour has a certain logic - there's no reason to reopen the map unless you want to make a new  selection, in which case just press 
-**Remove response** first. 
-
-So do we want to treat this issue as worth further attention
-?
-
 
 # Appearance _map quick_ not implemented for _select_one_
 

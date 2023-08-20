@@ -1,19 +1,17 @@
 Having looked at this issue in some detail, appearance quick seems to lead a double life.
 
-
-
-Most obviously, it enables auto-advance via AdvanceToNextListener in several of the classes returned in WidgetFactory from getSelectOneWidget.
+Most obviously, it enables auto-advance via `AdvanceToNextListener` in several of the classes returned in `WidgetFactory` from `getSelectOneWidget`.
 
 It is however also used in `SelectOneFromMapWidget` to  skip the confirmation toast, with a side effect that may be a bug or a feature.
 
 To see this in detail,
 
-Load form maps-quick.xml defined by maps-quick.xlsx.
-Enter data into items A, B, C in each of groups no-quick and with-quick.
-Note that 
-	none of the items in group with-quick interprets appearance quick as auto-advance.
-	item C In group no-quick responds to selection with a confirmation toast; it can be reopened. 
-	item C In group with-quick responds to selection by saving and exiting without a confirmation toast; it cannot be reopened.
+1. Load form maps-quick.xml defined by maps-quick.xlsx.
+1. Enter data into items A, B, C in each of groups no-quick and with-quick.
+1. Note that 
+	* none of the items in group with-quick interprets appearance quick as auto-advance.
+* 	item C In group no-quick responds to selection with a confirmation toast; it can be reopened. 
+* 	item C In group with-quick responds to selection by saving and exiting without a confirmation toast; it cannot be reopened.
 Looking at the code for SelectOneFromMapWidget, SelectOneFromMapDialogFragment and SelectionMapFragment (in particular onFeatureClicked), this is clearly a considered feature. 
 
 And the non-reopening behaviour has a certain logic - there's no reason to reopen the map unless you want to make a new  selection, in which case just press Remove response first. 

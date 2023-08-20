@@ -1,4 +1,4 @@
-After exploring this issue in detail, it turns out that appearance _quick_ leads a double life.
+Having now explored this issue in detail, it turns out that appearance _quick_ leads a double life.
 
 Most obviously, it enables auto-advance via `AdvanceToNextListener` in several of the classes returned in `WidgetFactory` from `getSelectOneWidget`, though not in `SelectOneFromMapWidget`.
 

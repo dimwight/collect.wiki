@@ -2,8 +2,7 @@ After exploring this issue in detail, it turns out that appearance _quick_ leads
 
 Most obviously, it enables auto-advance via `AdvanceToNextListener` in several of the classes returned in `WidgetFactory` from `getSelectOneWidget`, though not in `SelectOneFromMapWidget`.
 
-In `SelectOneFromMapWidget` it is instead used to skip the summary toast. 
-It's hard to tell if the side effect of preventing reopening is a bug or a feature.
+In `SelectOneFromMapWidget` by contrast, _quick_ is used to skip the summary toast, with a side effect of preventing reopening that might be either a bug or a feature.
 
 Looking at the code for `SelectOneFromMapWidget`, `SelectOneFromMapDialogFragment` and `SelectionMapFragment` (in particular `onFeatureClicked`), skipping the toast is clearly a considered feature. 
 

@@ -2,7 +2,7 @@ Having now looked at this issue in some detail, appearance _quick_ seems to lead
 
 Most obviously, it enables auto-advance via `AdvanceToNextListener` in several of the classes returned in `WidgetFactory` from `getSelectOneWidget`, but not in `SelectOneFromMapWidget`.
 
-In `SelectOneFromMapWidget` it is however used to skip the confirmation toast, with a side effect that may be a bug or a feature.
+In `SelectOneFromMapWidget` it is however used to skip the confirmation toast, with a side effect of preventing reopening that may be a bug or a feature.
 
 Looking at the code for `SelectOneFromMapWidget`, `SelectOneFromMapDialogFragment` and `SelectionMapFragment` (in particular `onFeatureClicked`), skipping the toast is clearly a considered feature. 
 

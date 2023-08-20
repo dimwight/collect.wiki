@@ -4,7 +4,9 @@ Addresses #3027.
 Tested in new `FieldlistFocusTest`.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-Seems a simple way to address this unresolved issue, see 'Design notes' below.
+Seems a simple way to address this unresolved issue, see 
+[Design notes](https://github.com/opendatakit/collect/files/3092422/all-widgets-fieldlist.xlsx)
+below.
 
 If accepted, this update would enable further improvements to behaviour of field lists.
 

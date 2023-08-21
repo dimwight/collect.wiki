@@ -1,6 +1,6 @@
 ## Design notes
 
-There are two nearly independent aspects to this issue
+There are two largely independent aspects to this issue
 >...and then skip to the next question... 
 
 and

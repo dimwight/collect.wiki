@@ -1,11 +1,11 @@
 ## Design notes
 
 There are two nearly independent aspects to this issue
->...and then skip to the next question (like other select widgets)... 
+>...and then skip to the next question... 
 
 and
 
->...they should be able to change their selection by clicking "Select place" and then a point.
+>...they should be able to change their selection...
 
 ### Skipping
 The current code checks for _quick_ appearance and if present skips as required 
@@ -17,6 +17,8 @@ I've wrapped the reference in a `Runnable` that can call it from `SelectionMapFr
 Whether the `Runnable` is passed or not to `SelectionMapFragment` serves as a flag 
 which makes `skipSummary` logically redundant as a parameter.
 It has been retained however to ?avoid breaking tests.
+
+### Fresh selection
 
 
 -----------------------------------------

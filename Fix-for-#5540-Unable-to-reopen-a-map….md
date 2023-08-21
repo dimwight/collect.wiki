@@ -29,6 +29,7 @@ No.
 - [x] verified that any code or assets from external sources are properly credited in comments and/or in the [about file](https://github.com/getodk/collect/blob/master/collect_app/src/main/assets/open_source_licenses.html).
 - [x] verified that any new UI elements use theme colors. [UI Components Style guidelines](https://github.com/getodk/collect/blob/master/docs/CODE-GUIDELINES.md#ui-components-style-guidelines)
 
+_______________
 Having now explored this issue in detail, it turns out that appearance _quick_ leads a double life.
 
 Most obviously, it enables auto-advance via `AdvanceToNextListener` in several of the classes returned in `WidgetFactory` from `getSelectOneWidget`, though not in `SelectOneFromMapWidget`.

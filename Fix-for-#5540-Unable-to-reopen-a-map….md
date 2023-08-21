@@ -1,3 +1,37 @@
+
+# Fix for #5nnn XLSForm appearance _map quick_ ...
+
+Fixes #5nnn
+
+#### What has been done to verify that this works as intended?
+Tested manually using issue form and with new `SelectOneMapWidgetWithQuickTest`.
+
+#### Why is this the best possible solution? Were any other approaches considered?
+The current code checks for _quick_ appearance and if present skips as required 
+over the confirmation toast, 
+but I could find no provision in `SelectOneMapWidget` or `SelectionMapFragment` for alerting `AdvanceToNextListener` on the lines of `SelectOneWidget`. 
+As it's impossible to reference it from `SelectionMapFragment` without a circular dependency, 
+I've wrapped the reference in a `Runnable` that can call it from `SelectionMapFragment`.
+
+Whether the `Runnable` is passed or not to `SelectionMapFragment` serves as a flag 
+which makes `skipSummary` logically redundant as a parameter.
+It has been retained however to ?avoid breaking tests.
+
+#### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
+Behaviour with _map quick_ is now correct. 
+No impact on tests other than those modified.
+
+#### Do we need any specific form for testing your changes? If so, please attach one.
+Issue form.
+
+#### Does this change require updates to documentation? If so, please file an issue [here](https://github.com/getodk/docs/issues/new) and include the link below.
+No.
+
+#### Before submitting this PR, please make sure you have:
+- [x] run `./gradlew checkAll` and confirmed all checks still pass OR confirm CircleCI build passes and run `./gradlew connectedDebugAndroidTest` locally.
+- [x] verified that any code or assets from external sources are properly credited in comments and/or in the [about file](https://github.com/getodk/collect/blob/master/collect_app/src/main/assets/open_source_licenses.html).
+- [x] verified that any new UI elements use theme colors. [UI Components Style guidelines](https://github.com/getodk/collect/blob/master/docs/CODE-GUIDELINES.md#ui-components-style-guidelines)
+
 Having now explored this issue in detail, it turns out that appearance _quick_ leads a double life.
 
 Most obviously, it enables auto-advance via `AdvanceToNextListener` in several of the classes returned in `WidgetFactory` from `getSelectOneWidget`, though not in `SelectOneFromMapWidget`.
@@ -51,36 +85,3 @@ Auto-advance behaviour should be identical in groups _no-map_ and _with-map_.
 #### Other information
 I have a fix ready for PR
 
-
-# Fix for #5nnn XLSForm appearance _map quick_ ...
-
-Fixes #5nnn
-
-#### What has been done to verify that this works as intended?
-Tested manually using issue form and with new `SelectOneMapWidgetWithQuickTest`.
-
-#### Why is this the best possible solution? Were any other approaches considered?
-The current code checks for _quick_ appearance and if present skips as required 
-over the confirmation toast, 
-but I could find no provision in `SelectOneMapWidget` or `SelectionMapFragment` for alerting `AdvanceToNextListener` on the lines of `SelectOneWidget`. 
-As it's impossible to reference it from `SelectionMapFragment` without a circular dependency, 
-I've wrapped the reference in a `Runnable` that can call it from `SelectionMapFragment`.
-
-Whether the `Runnable` is passed or not to `SelectionMapFragment` serves as a flag 
-which makes `skipSummary` logically redundant as a parameter.
-It has been retained however to ?avoid breaking tests.
-
-#### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-Behaviour with _map quick_ is now correct. 
-No impact on tests other than those modified.
-
-#### Do we need any specific form for testing your changes? If so, please attach one.
-Issue form.
-
-#### Does this change require updates to documentation? If so, please file an issue [here](https://github.com/getodk/docs/issues/new) and include the link below.
-No.
-
-#### Before submitting this PR, please make sure you have:
-- [x] run `./gradlew checkAll` and confirmed all checks still pass OR confirm CircleCI build passes and run `./gradlew connectedDebugAndroidTest` locally.
-- [x] verified that any code or assets from external sources are properly credited in comments and/or in the [about file](https://github.com/getodk/collect/blob/master/collect_app/src/main/assets/open_source_licenses.html).
-- [x] verified that any new UI elements use theme colors. [UI Components Style guidelines](https://github.com/getodk/collect/blob/master/docs/CODE-GUIDELINES.md#ui-components-style-guidelines)

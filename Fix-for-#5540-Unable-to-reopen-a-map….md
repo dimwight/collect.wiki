@@ -1,6 +1,13 @@
 ## Design notes
+
+There are two nearly independent aspects to this issue
 >...and then skip to the next question (like other select widgets)... 
 
+and
+
+>...they should be able to change their selection by clicking "Select place" and then a point.
+
+### Skipping
 The current code checks for _quick_ appearance and if present skips as required 
 over the confirmation toast, 
 but I could find no provision in `SelectOneMapWidget` or `SelectionMapFragment` for alerting `AdvanceToNextListener` on the lines of `SelectOneWidget`. 
@@ -11,7 +18,6 @@ Whether the `Runnable` is passed or not to `SelectionMapFragment` serves as a fl
 which makes `skipSummary` logically redundant as a parameter.
 It has been retained however to ?avoid breaking tests.
 
->...they should be able to change their selection by clicking "Select place" and then a point.
 
 -----------------------------------------
 

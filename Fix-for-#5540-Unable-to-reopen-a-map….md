@@ -1,9 +1,5 @@
-Partial fix for #5540
+## Design notes
 
-#### What has been done to verify that this works as intended?
-Tested manually using issue form and with new `SelectOneMapWidgetWithQuickTest`.
-
-#### Why is this the best possible solution? Were any other approaches considered?
 The current code checks for _quick_ appearance and if present skips as required 
 over the confirmation toast, 
 but I could find no provision in `SelectOneMapWidget` or `SelectionMapFragment` for alerting `AdvanceToNextListener` on the lines of `SelectOneWidget`. 
@@ -13,6 +9,14 @@ I've wrapped the reference in a `Runnable` that can call it from `SelectionMapFr
 Whether the `Runnable` is passed or not to `SelectionMapFragment` serves as a flag 
 which makes `skipSummary` logically redundant as a parameter.
 It has been retained however to ?avoid breaking tests.
+
+Partial fix for #5540
+
+#### What has been done to verify that this works as intended?
+Tested manually using issue form and with new `SelectOneMapWidgetWithQuickTest`.
+
+#### Why is this the best possible solution? Were any other approaches considered?
+It's complicated, see [Design notes](#design-notes) below
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Behaviour with _map quick_ is now correct. 

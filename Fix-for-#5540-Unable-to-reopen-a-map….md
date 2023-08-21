@@ -1,7 +1,4 @@
-
-# Fix for #5nnn XLSForm appearance _map quick_ ...
-
-Fixes #5nnn
+Partial fix for #5540
 
 #### What has been done to verify that this works as intended?
 Tested manually using issue form and with new `SelectOneMapWidgetWithQuickTest`.

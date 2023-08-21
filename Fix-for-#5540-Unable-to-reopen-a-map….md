@@ -1,7 +1,5 @@
 ## Design notes
->and then skip to the next question (like other select widgets). 
-
->If the user navigates back to a select one from map question, they should be able to change their selection by clicking "Select place" and then a point.
+>...and then skip to the next question (like other select widgets)... 
 
 The current code checks for _quick_ appearance and if present skips as required 
 over the confirmation toast, 
@@ -13,7 +11,11 @@ Whether the `Runnable` is passed or not to `SelectionMapFragment` serves as a fl
 which makes `skipSummary` logically redundant as a parameter.
 It has been retained however to ?avoid breaking tests.
 
-Partial fix for #5540
+>...they should be able to change their selection by clicking "Select place" and then a point.
+
+-----------------------------------------
+
+Fixes for #5540
 
 #### What has been done to verify that this works as intended?
 Tested manually using issue form and with new `SelectOneMapWidgetWithQuickTest`.

@@ -1,4 +1,7 @@
 ## Design notes
+>and then skip to the next question (like other select widgets). 
+
+>If the user navigates back to a select one from map question, they should be able to change their selection by clicking "Select place" and then a point.
 
 The current code checks for _quick_ appearance and if present skips as required 
 over the confirmation toast, 

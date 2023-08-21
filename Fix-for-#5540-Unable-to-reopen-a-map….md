@@ -8,15 +8,7 @@ and
 >...they should be able to change their selection...
 
 ### Skipping
-The current code checks for _quick_ appearance and if present skips as required 
-over the confirmation toast, 
-but I could find no provision in `SelectOneMapWidget` or `SelectionMapFragment` for alerting `AdvanceToNextListener` on the lines of `SelectOneWidget`. 
-As it's impossible to reference it from `SelectionMapFragment` without a circular dependency, 
-I've wrapped the reference in a `Runnable` that can call it from `SelectionMapFragment`.
-
-Whether the `Runnable` is passed or not to `SelectionMapFragment` serves as a flag 
-which makes `skipSummary` logically redundant as a parameter.
-It has been retained however to ?avoid breaking tests.
+In `SelectOneFromMapWidget`, the `Context` as `AdvanceToNextListener` is alerted  in `updateAnswer` on the lines of `SelectOneWidget`. 
 
 ### Fresh selection
 

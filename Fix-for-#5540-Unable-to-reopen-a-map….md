@@ -3,7 +3,7 @@ Improve _quick_ behaviour in `SelectOneFromMapWidget`
 Fixes for #5540
 
 #### What has been done to verify that this works as intended?
-Tested manually using form [select-quick.xml]() defined in [select-quick.xlsx]() and with ?modified`SelectOneFromMapWidgetTest`. 
+Tested manually using form [select-quick.xml]() defined in [select-quick.xlsx]() and with ?modified`SelectOneFromMapWidgetTest`. `SelectOneFromMapDialogFragmentTest` passes unmodified
 
 Auto-advance now behaves as for `SelectOneMinimalWidget`, widget can be re-opened.  
 

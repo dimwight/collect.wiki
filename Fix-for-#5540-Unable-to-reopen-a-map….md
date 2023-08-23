@@ -3,7 +3,7 @@ Improve _quick_ behaviour in `SelectOneFromMapWidget`
 Fixes for #5540
 
 #### What has been done to verify that this works as intended?
-Tested manually using form [select-quick.xml]() defined in [select-quick.xlsx]() and with ?modified`SelectOneFromMapWidgetTest`. `SelectOneFromMapDialogFragmentTest` passes unmodified
+Tested manually using form [select-quick.xml]() defined in [select-quick.xlsx](). 
 
 Auto-advance now behaves as for `SelectOneMinimalWidget`, widget can be re-opened.  
 
@@ -20,10 +20,10 @@ In `SelectionMapFragment`, `onFeatureClicked` implements _quick_ by setting `ski
 When the user tries to reopen the widget as described in the issue, `onFeatureClicked` is called again from `updateItems` to display the `previouslySelectedItem`, so `SelectionMapFragment` quits immediately. Making `skipSummary` set `previouslySelectedItem` to `null` stops this happening. 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-No impact on tests other than those modified.
+No impact on tests;  `SelectOneFromMapWidgetTest` and `SelectOneFromMapDialogFragmentTest` pass unmodified.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-Issue form.
+Form as above
 
 #### Does this change require updates to documentation? If so, please file an issue [here](https://github.com/getodk/docs/issues/new) and include the link below.
 No.

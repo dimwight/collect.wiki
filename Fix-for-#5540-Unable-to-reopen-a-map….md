@@ -11,6 +11,8 @@ In `SelectOneFromMapWidget`, the `Context` as `AdvanceToNextListener` is alerted
 
 >...they should be able to change their selection...
 
+In `SelectionMapFragment` the current code of `onFeatureClicked` implements _quick_ by setting `skipSummary` to jump direct to `setFragmentResult` in `FragmentManager`; `onFragmentResult` in 
+`SelectOneFromMapDialogFragment` then tidies up and calls `dismiss`. 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Behaviour with _map quick_ is now correct. 

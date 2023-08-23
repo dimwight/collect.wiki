@@ -3,10 +3,12 @@ Improve _quick_ behaviour in `SelectOneFromMapWidget`
 Fixes for #5540
 
 #### What has been done to verify that this works as intended?
-Tested manually using form [select-quick.xml]() defined in [select-quick.xlsx]() and with new `SelectOneMapWidgetWithQuickTest`. Auto-advance now behaves as for `SelectOneMinimalWidget`. 
+Tested manually using form [select-quick.xml]() defined in [select-quick.xlsx]() and with ?modified`SelectOneFromMapWidgetTest`. 
+
+Auto-advance now behaves as for `SelectOneMinimalWidget`, widget can be re-opened.  
 
 #### Why is this the best possible solution? Were any other approaches considered?
-There are two independent aspects to this issue 
+There are two independent aspects to this issue.  
 >...and then skip to the next question... 
 
 In `SelectOneFromMapWidget`, the `Context` as `AdvanceToNextListener` is alerted  in `setData` on the lines of `SelectOneMinimalWidget`. 
@@ -15,10 +17,9 @@ In `SelectOneFromMapWidget`, the `Context` as `AdvanceToNextListener` is alerted
 
 In `SelectionMapFragment`, `onFeatureClicked` implements _quick_ by setting `skipSummary` so as to jump direct to `setFragmentResult` in `FragmentManager`; `onFragmentResult` in `SelectOneFromMapDialogFragment` then tidies up and calls `dismiss`. 
 
-When the user tries to reopen the widget as described in the issue, `onFeatureClicked` is called again from `updateItems` to display the `previouslySelectedItem`, so `SelectionMapFragment` quits immediately. Making `skipSummary` set `previouslySelectedItem` in `updateItems` to `null` stops this happening. 
+When the user tries to reopen the widget as described in the issue, `onFeatureClicked` is called again from `updateItems` to display the `previouslySelectedItem`, so `SelectionMapFragment` quits immediately. Making `skipSummary` set `previouslySelectedItem` to `null` stops this happening. 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-Behaviour with _map quick_ is now correct. 
 No impact on tests other than those modified.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.

@@ -7,12 +7,13 @@ Tested manually using form [select-quick.xml]() defined in [select-quick.xlsx]()
 There are two independent aspects to this issue 
 >...and then skip to the next question... 
 
-In `SelectOneFromMapWidget`, the `Context` as `AdvanceToNextListener` is alerted  in `updateAnswer` on the lines of `SelectOneMinimalWidget`. 
+In `SelectOneFromMapWidget`, the `Context` as `AdvanceToNextListener` is alerted  in `setData` on the lines of `SelectOneMinimalWidget`. 
 
 >...they should be able to change their selection...
 
-In `SelectionMapFragment` the current code of `onFeatureClicked` implements _quick_ by setting `skipSummary` to jump direct to `setFragmentResult` in `FragmentManager`; `onFragmentResult` in 
-`SelectOneFromMapDialogFragment` then tidies up and calls `dismiss`. 
+In `SelectionMapFragment`, `onFeatureClicked` implements _quick_ by setting `skipSummary` so as to jump direct to `setFragmentResult` in `FragmentManager`; `onFragmentResult` in `SelectOneFromMapDialogFragment` then tidies up and calls `dismiss`. 
+
+When the user tries to reopen the widget as described in the issue, `onFeatureClicked` is called again from `updateItems` to display the `previouslySelectedItem`, so `SelectionMapFragment` quits immediately. Making `skipSummary` set `previouslySelectedItem` in `updateItems` to `null` stops this happening. 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Behaviour with _map quick_ is now correct. 

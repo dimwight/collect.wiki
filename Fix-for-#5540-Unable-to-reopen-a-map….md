@@ -1,3 +1,5 @@
+Improve _quick_ behaviour in `SelectOneFromMapWidget`
+
 Fixes for #5540
 
 #### What has been done to verify that this works as intended?

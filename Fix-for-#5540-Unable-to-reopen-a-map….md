@@ -1,27 +1,16 @@
-## Design notes
-
-There are two largely independent aspects to this issue - 
->...and then skip to the next question... 
-
-and
-
->...they should be able to change their selection...
-
-### Skipping
-In `SelectOneFromMapWidget`, the `Context` as `AdvanceToNextListener` is alerted  in `updateAnswer` on the lines of `SelectOneWidget`. 
-
-### Fresh selection
-
-
------------------------------------------
-
 Fixes for #5540
 
 #### What has been done to verify that this works as intended?
 Tested manually using issue form and with new `SelectOneMapWidgetWithQuickTest`.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-It's complicated, see [Design notes](#design-notes) below
+There are two independent aspects to this issue 
+>...and then skip to the next question... 
+
+In `SelectOneFromMapWidget`, the `Context` as `AdvanceToNextListener` is alerted  in `updateAnswer` on the lines of `SelectOneMinimalWidget`. 
+
+>...they should be able to change their selection...
+
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Behaviour with _map quick_ is now correct. 
@@ -91,4 +80,11 @@ Auto-advance behaviour should be identical in groups _no-map_ and _with-map_.
 
 #### Other information
 I have a fix ready for PR
+
+---------------------------
+It's complicated, see [Design notes](#design-notes) below
+## Design notes
+
+
+### Fresh selection
 

@@ -1,7 +1,7 @@
 Fixes for #5540
 
 #### What has been done to verify that this works as intended?
-Tested manually using issue form and with new `SelectOneMapWidgetWithQuickTest`.
+Tested manually using form [select-quick.xml]() defined in [select-quick.xlsx]() and with new `SelectOneMapWidgetWithQuickTest`. Auto-advance now behaves as for `SelectOneMinimalWidget`. 
 
 #### Why is this the best possible solution? Were any other approaches considered?
 There are two independent aspects to this issue 

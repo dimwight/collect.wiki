@@ -4,6 +4,7 @@ Fixes for #5540
 
 #### What has been done to verify that this works as intended?
 Tested manually using form [select-quick.xml]() defined in [select-quick.xlsx](). 
+`SelectionMapFragmentTest` seems not to have been updated for the current implementation of _quick_
 
 Auto-advance now behaves as for `SelectOneMinimalWidget`, widget can be re-opened.  
 

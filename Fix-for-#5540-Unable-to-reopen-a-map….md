@@ -22,10 +22,8 @@ When the user tries to reopen the widget as described in the issue, `onFeatureCl
 Making `skipSummary` set `previouslySelectedItem` to `null` stops this happening. 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-No impact on tests;  `SelectOneFromMapWidgetTest` and `SelectOneFromMapDialogFragmentTest` pass unmodified.
-
-- `SelectionMapFragmentTest` doesn't seem to test the current implementation of _quick_. 
-- `SelectOneMinimalWidgetTest` doesn't seem to test for  implementation of _quick_. 
+No impact on tests; `SelectOneFromMapWidgetTest`, `SelectOneFromMapDialogFragmentTest` and `SelectionMapFragmentTest` all
+pass unmodified (none of them test for _quick_ anyway).
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
 Form as above

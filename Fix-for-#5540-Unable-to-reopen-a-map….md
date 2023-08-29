@@ -11,13 +11,15 @@ Auto-advance now behaves as for `SelectOneMinimalWidget`, widget can be re-opene
 There are two independent aspects to this issue.  
 >...and then skip to the next question... 
 
-In `SelectOneFromMapWidget`, the `Context` as `AdvanceToNextListener` is alerted  in `setData` on the lines of `SelectOneMinimalWidget`. 
+In `SelectOneFromMapWidget`, the `Context` as `AdvanceToNextListener` is now alerted  in `setData` on the lines of `SelectOneMinimalWidget`. 
 
 >...they should be able to change their selection...
 
-In `SelectionMapFragment`, `onFeatureClicked` implements _quick_ by setting `skipSummary` so as to jump direct to `setFragmentResult` in `FragmentManager`; `onFragmentResult` in `SelectOneFromMapDialogFragment` then tidies up and calls `dismiss`. 
+`SelectionMapFragment` implements _quick_ by setting `skipSummary` so that `onFeatureClicked' jumps direct to `setFragmentResult` in `FragmentManager`; `onFragmentResult` in `SelectOneFromMapDialogFragment` then tidies up and calls `dismiss`. 
 
-When the user tries to reopen the widget as described in the issue, `onFeatureClicked` is called again from `updateItems` to display the `previouslySelectedItem`, so `SelectionMapFragment` quits immediately. Making `skipSummary` set `previouslySelectedItem` to `null` stops this happening. 
+When the user tries to reopen the widget as described in the issue, `onFeatureClicked` is called again from `updateItems` to display the `previouslySelectedItem`, so `SelectOneFromMapDialogFragment` quits immediately. 
+
+Making `skipSummary` set `previouslySelectedItem` to `null` stops this happening. 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 No impact on tests;  `SelectOneFromMapWidgetTest` and `SelectOneFromMapDialogFragmentTest` pass unmodified.

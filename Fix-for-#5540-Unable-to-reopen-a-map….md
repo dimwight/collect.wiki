@@ -17,13 +17,13 @@ In `SelectOneFromMapWidget`, the `Context` as `AdvanceToNextListener` is now ale
 
 `SelectionMapFragment` implements _quick_ by setting `skipSummary` so that `onFeatureClicked` jumps direct to `setFragmentResult` in `FragmentManager`; `onFragmentResult` in `SelectOneFromMapDialogFragment` then tidies up and calls `dismiss`. 
 
-When the user tries to reopen the widget as described in the issue, `onFeatureClicked` is called again from `updateItems` to display the `previouslySelectedItem`, so `SelectOneFromMapDialogFragment` quits immediately. 
+When the user tries to reopen the widget as described in the issue, `onFeatureClicked` is currently called again from `updateItems` to display the `previouslySelectedItem`, so `SelectOneFromMapDialogFragment` quits immediately. 
 
 Making `skipSummary` set `previouslySelectedItem` to `null` stops this happening. 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 No impact on tests; `SelectOneFromMapWidgetTest`, `SelectOneFromMapDialogFragmentTest` and `SelectionMapFragmentTest` all
-pass unmodified (none of them test for _quick_ anyway).
+pass unmodified (none of them tests for _quick_).
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
 Form as above

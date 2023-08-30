@@ -11,7 +11,7 @@ Auto-advance now behaves as for `SelectOneMinimalWidget`, widget can be re-opene
 There are two independent aspects to this issue.  
 >...and then skip to the next question... 
 
-In `SelectOneFromMapWidget`, the `Context` as `AdvanceToNextListener` is now alerted  in `setData` on the lines of `SelectOneMinimalWidget`. 
+In `SelectOneFromMapWidget`, the `Context` as `AdvanceToNextListener` is now alerted  in `setData` on the lines of `SelectOneMinimalWidget`. `WidgetFactory` is adjusted to pass in `isQuick`.
 
 >...they should be able to change their selection...
 

@@ -5,7 +5,7 @@ Fixes for #5540
 #### What has been done to verify that this works as intended?
 Tested manually using form [select-quick.xml]() defined in [select-quick.xlsx](). 
 
-Auto-advance now behaves as for `SelectOneMinimalWidget`, widget can be re-opened.  
+Auto-advance now behaves exactly as for `SelectOneMinimalWidget`, widget can be re-opened.  
 
 #### Why is this the best possible solution? Were any other approaches considered?
 There are two independent aspects to this issue.  

@@ -13,7 +13,7 @@ There are two independent aspects to this issue.
 
 In `SelectOneFromMapWidget`, the `Context` as `AdvanceToNextListener` is now alerted  in `setData` on the lines of `SelectOneMinimalWidget`. `WidgetFactory` is adjusted to pass in `isQuick`.
 
-(Aligning the behaviour exactly with SelectOneMinimalWidget was an interesting exercise in null safety.)
+(Aligning the behaviour exactly with SelectOneMinimalWidget was an interesting exercise in null safety, necessitated by a tiny detail in the internals of `Selection`.)
 
 >...they should be able to change their selection...
 

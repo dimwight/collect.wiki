@@ -5,7 +5,7 @@ Fixes for #5540
 #### What has been done to verify that this works as intended?
 Tested manually using form [select-quick.xml]() defined in [select-quick.xlsx](). 
 
-Auto-advance now behaves exactly as for `SelectOneMinimalWidget`, widget can be re-opened.  
+Auto-advance now behaves exactly as for `SelectOneMinimalWidget` and widget can be re-opened.  
 
 #### Why is this the best possible solution? Were any other approaches considered?
 There are two independent aspects to this issue.  
@@ -13,7 +13,7 @@ There are two independent aspects to this issue.
 
 In `SelectOneFromMapWidget`, the `Context` as `AdvanceToNextListener` is now alerted  in `setData` on the lines of `SelectOneMinimalWidget`. `WidgetFactory` is adjusted to pass in `isQuick`.
 
-(Aligning the behaviour exactly with SelectOneMinimalWidget was an interesting exercise in null safety, necessitated by a tiny detail in the internals of `Selection`.)
+(Aligning the behaviour exactly with `SelectOneMinimalWidget` was an interesting exercise in null safety, necessitated by a tiny detail in the internals of `Selection`.)
 
 >...they should be able to change their selection...
 
@@ -25,7 +25,7 @@ Making `skipSummary` set `previouslySelectedItem` to `null` stops this happening
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 No impact on tests; `SelectOneFromMapWidgetTest`, `SelectOneFromMapDialogFragmentTest` and `SelectionMapFragmentTest` all
-pass unmodified (none of them tests for _quick_).
+pass unmodified (none of them currently tests for _quick_).
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
 Form as above

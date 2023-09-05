@@ -13,8 +13,6 @@ There are two independent aspects to this issue.
 
 In `SelectOneFromMapWidget`, the `Context` as `AdvanceToNextListener` is now alerted  in `setData` on the lines of `SelectOneMinimalWidget`. `WidgetFactory` is adjusted to pass in `isQuick`.
 
-(Aligning the behaviour exactly with `SelectOneMinimalWidget` was an interesting exercise in `null` safety.) 
-
 >...they should be able to change their selection...
 
 `SelectionMapFragment` implements _quick_ by setting `skipSummary` so that `onFeatureClicked` jumps direct to `setFragmentResult` in `FragmentManager`; `onFragmentResult` in `SelectOneFromMapDialogFragment` then tidies up and calls `dismiss`. 

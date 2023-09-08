@@ -4,7 +4,7 @@ Revises #880
 Tested manually (and used in practice) on Windows 10/11 including WSL2 Ubuntu.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-Unlike the previous attempt to address this issue, this PR does follow the recommended [Git syntax](https://docs.github.com/en/get-started/getting-started-with-git/configuring-git-to-handle-line-endings#example).
+Unlike the previous attempt to address this issue, this PR follows the recommended [Git syntax](https://docs.github.com/en/get-started/getting-started-with-git/configuring-git-to-handle-line-endings#example).
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 

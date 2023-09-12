@@ -1,4 +1,4 @@
-Please excuse me for splurging a bit on this, but I have given it quite a lot of thought. 
+Forgive me for splurging a bit on this, but I have given it quite a lot of thought. 
 
 I have two different doubts about the proposed approach, each reinforcing the other.
 
@@ -15,8 +15,8 @@ On the principle of least surprise, shouldn't these two analogous screens share 
 
 Secondly and more generally, doesn't tapping outside a dialog typically cancel it so that you're returned to the underlying screen rather than a preceding one? (Which of course is the clearly undesirable behaviour of Download Form as it stands.)
 
-Incidentally, has anyone at ODK or in the wider mobile device world managed to define a coherent set of guidelines for dialog _behaviour_ (as opposed to visual layout)?
-
+- Incidentally, has anyone at ODK or in the wider mobile device world managed to define a coherent set of guidelines for dialog _behaviour_ (as opposed to visual layout)?
+---------
 (I'm assuming we're not updating Ready to Send on the lines you suggest for Download Form.)
 
 

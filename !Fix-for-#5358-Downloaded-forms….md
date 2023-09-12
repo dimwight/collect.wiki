@@ -1,3 +1,7 @@
+>A model for this was the Ready to Send screen, which behaves similarly (though visually in a less user-friendly way). 
+
+On the general principle of least surprise, wouldn't it be best if these functionally analogous screens had the same detail behaviour? (I'm assuming we don't propose aligning 
+
 > It's also helpful in review to have a short summary of what the PR intends to do.
 
 Indeed, now updated above to show my workings in more detail. 

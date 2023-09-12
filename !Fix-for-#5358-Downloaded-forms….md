@@ -15,7 +15,7 @@ Secondly and more generally, doesn't tapping outside a dialog typically cancel i
 
 (I'm assuming we're not updating Ready to Send on the lines you suggest for Download Form.)
 
-Has anyone at ODK or in the wider mobile device world managed to define a coherent set of guidelines for dialog behaviour?
+Incidentally, has anyone at ODK or in the wider mobile device world managed to define a coherent set of guidelines for dialog behaviour?
 
 
 > It's also helpful in review to have a short summary of what the PR intends to do.

@@ -1,6 +1,15 @@
 >A model for this was the Ready to Send screen, which behaves similarly (though visually in a less user-friendly way). 
 
-On the general principle of least surprise, wouldn't it be best if these functionally analogous screens had the same detail behaviour? (I'm assuming we don't propose aligning 
+On the general principle of least surprise, wouldn't it be best if these functionally analogous screens had the same detail behaviour? 
+
+1. Dialog appears
+1. Tap outside, nothing happens
+1. Try tapping the OK button
+1. Aha!
+
+I'm assuming we don't propose updating Ready to Send.
+
+My expectation of clicking outside a dialog is that it is cleared and you're returned to the underlying screen is the current behaviour.
 
 > It's also helpful in review to have a short summary of what the PR intends to do.
 

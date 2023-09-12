@@ -1,4 +1,6 @@
-Really I have two different doubts about this approach, each reinforcing the other.
+Please excuse me for splurging a bit on this, but I have given it quite a lot of thought. 
+
+Really I have two different doubts about the proposed approach, each reinforcing the other.
 
 Firstly and specifically,
 

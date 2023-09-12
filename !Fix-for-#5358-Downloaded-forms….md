@@ -2,14 +2,14 @@
 
 On the general principle of least surprise, wouldn't it be best if these functionally analogous screens had the same detail behaviour? 
 
-1. Dialog appears
-1. Tap outside, nothing happens
-1. Try tapping the OK button
+1. Dialog appears. 
+1. Tap outside, nothing happens.
+1. Try tapping the OK button.
 1. Aha!
 
-I'm assuming we don't propose updating Ready to Send.
+(I'm assuming we don't propose updating Ready to Send on the lines you suggest for Form Download.)
 
-My expectation of clicking outside a dialog is that it is cleared and you're returned to the underlying screen is the current behaviour.
+More generally, my expectation of clicking outside a dialog is that it is cleared and you're returned to the underlying screen ie the current behaviour.
 
 > It's also helpful in review to have a short summary of what the PR intends to do.
 

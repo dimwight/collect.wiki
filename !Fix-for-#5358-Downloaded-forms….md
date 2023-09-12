@@ -4,7 +4,7 @@ On the general principle of least surprise, wouldn't it be best if these functio
 
 1. Dialog appears. 
 1. Tap outside, nothing happens.
-1. Try tapping the OK button.
+1. Try tapping the OK button?
 1. Aha!
 
 (I'm assuming we don't propose updating Ready to Send on the lines you suggest for Form Download.)

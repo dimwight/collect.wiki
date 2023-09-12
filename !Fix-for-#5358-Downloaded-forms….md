@@ -1,4 +1,8 @@
->A model for this was the Ready to Send screen, which behaves similarly (though visually in a less user-friendly way). 
+Really I have two different doubts about this approach, each reinforcing the other.
+
+Firstly,
+
+>A model for this was the Ready to Send screen, which behaves similarly…
 
 On the principle of least surprise, shouldn't these two analogous screens share the same detail behaviour? 
 
@@ -7,7 +11,7 @@ On the principle of least surprise, shouldn't these two analogous screens share 
 1. Try tapping the OK button.
 1. Aha!
 
-More generally, doesn't tapping outside a dialog typically cancel it so that you're returned to the underlying screen rather than a preceding one: ie the current behaviour of Download Form?
+Secondly and more generally, doesn't tapping outside a dialog typically cancel it so that you're returned to the underlying screen rather than a preceding one? (This of course is the clearly undesirable behaviour of Download Form as it stands.)
 
 (I'm assuming we're not updating Ready to Send on the lines you suggest for Download Form.)
 

@@ -9,7 +9,7 @@ On the general principle of least surprise, wouldn't it be best if these functio
 
 (I'm assuming we don't propose updating Ready to Send on the lines you suggest for Form Download.)
 
-More generally, doesn't tapping outside a dialog most usually cancel it, so that you're returned to the underlying screen ie the current behaviour of Form Download?
+More generally, doesn't tapping outside a dialog most usually cancel it so that you're returned to the underlying screen: ie the current behaviour of Form Download?
 
 > It's also helpful in review to have a short summary of what the PR intends to do.
 

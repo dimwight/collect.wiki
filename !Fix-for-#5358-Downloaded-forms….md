@@ -9,6 +9,8 @@ B is what  happens in the Ready to Send screen (though A might be more appropria
 
 We definitely don't want A, so B seems the natural alternative for Download Form. 
 
+On the other hand the suggested response of clearing the dialog but not redisplaying the underlying screen, jumping instead to the main menu, arguably contravenes the principle of least surprise. 
+
 *I'm not sure semantics is the right word, but I can't think of a better one.
 
 ----------------------------------

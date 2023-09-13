@@ -1,4 +1,4 @@
-I can't help feeling this approach contravenes the customary semantics of tapping outside a dialog:
+I can't help feeling this approach clashes with the usual semantics of tapping outside a dialog:
 
 - Responsive (A) - clears the dialog and returns to the underlying screen.
 - Unresponsive (B) - signals that the dialog is blocking and requires interaction. 

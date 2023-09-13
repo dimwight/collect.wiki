@@ -7,7 +7,7 @@ An example of A is the current Download Form screen, where the screen is redispl
 
 B is what  happens in the Ready to Send screen (though A might be more appropriate since clearing the blocking dialog redisplays the underlying screen). 
 
-We definitely don't want A, so B seems to me the natural alternative for Download Form. 
+We definitely don't want A, so B seems the natural alternative for Download Form. 
 
 *I'm not sure semantics is the right word, but I can't think of a better one.
 

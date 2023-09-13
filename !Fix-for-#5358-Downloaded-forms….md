@@ -1,13 +1,15 @@
-I can't help feeling this approach clashes with the usual semantics of tapping outside a dialog:
+I can't help feeling this approach clashes with the usual semantics* of tapping outside a dialog:
 
-- Responsive (A) - clears the dialog and returns to the underlying screen.
-- Unresponsive (B) - signals that the dialog is blocking and requires interaction. 
+- Responsive (A) - clears the dialog and redisplays the underlying screen.
+- Unresponsive (B) - the dialog is blocking and requires interaction. 
 
-An example of A is the current Download Form screen, where the screen state has however not been updated.
+An example of A is the current Download Form screen, where the screen is redisplayed without being updated.
 
-B is what  happens in Ready to Send (though A might be more appropriate since clearing the blocking dialog returns to the underlying screen). 
+B is what  happens in the Ready to Send screen (though A might be more appropriate since clearing the blocking dialog redisplays the underlying screen). 
 
-We definitely don't want A, so B still seems to me the natural alternative. 
+We definitely don't want A, so B seems to me the natural alternative for Download Form. 
+
+*I'm not sure semantics is the right word, but I can't think of a better one.
 
 ----------------------------------
 Forgive me for splurging a bit on this, but I have given it quite a lot of thought. 

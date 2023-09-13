@@ -11,10 +11,11 @@ We definitely don't want A, so B seems the natural alternative for Download Form
 
 On the other hand the suggested response of clearing the dialog but not redisplaying the underlying screen, jumping instead to the main menu, arguably contravenes the principle of least surprise. 
 
+Forgive me for splurging a bit on this, but I have given it quite a lot of thought. 
+
 *I'm not sure semantics is the right word, but I can't think of a better one.
 
 ----------------------------------
-Forgive me for splurging a bit on this, but I have given it quite a lot of thought. 
 
 I have two different doubts about the proposed approach, each reinforcing the other.
 

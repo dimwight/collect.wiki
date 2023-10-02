@@ -1,4 +1,4 @@
-I can't actually see how to adapt `GeoPointMapActivityTest` as suggested
+Sorry @seadowg but I can't actually see how to adapt `GeoPointMapActivityTest` as suggested
 >This is already set up to test the Activity, and you can use Espresso...
 
 Can you point me to a comparable worked example?

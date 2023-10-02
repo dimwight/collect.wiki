@@ -6,9 +6,6 @@ Can you point me to a worked example?
 Or is the idea of testing this feature somewhat of a counsel of perfection anyway?
 Especially as the analogous feature in `GeoPolyActivity` isn't tested.
 
-Incidentally, test `shouldReturnPointFromLastLocationFix` fails with 
->Expected: is "5.0 6.0 7.0 8.0"
-     but: was "5.049710129133924 6.084455324744259 0.0 0.0"
 ---------------------
 Fixes #5293
 

@@ -1,4 +1,7 @@
-Having some difficulties with adapting `GeoPointMapActivityTest`
+Having some difficulty adapting `GeoPointMapActivityTest` as suggested
+>This is already set up to test the Activity, and you can use Espresso...
+
+Can you point me to an example?
 
 Incidentally, test `shouldReturnPointFromLastLocationFix` fails with 
 >Expected: is "5.0 6.0 7.0 8.0"

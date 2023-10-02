@@ -1,7 +1,7 @@
 I can't actually see how to adapt `GeoPointMapActivityTest` as suggested
 >This is already set up to test the Activity, and you can use Espresso...
 
-Can you point me to a worked example?
+Can you point me to a comparable worked example?
 
 Or is the idea of testing this feature somewhat of a counsel of perfection anyway?
 Especially as the analogous feature in `GeoPolyActivity` isn't tested.

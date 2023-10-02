@@ -1,7 +1,10 @@
-Having some difficulty adapting `GeoPointMapActivityTest` as suggested
+I can't actually see how to adapt `GeoPointMapActivityTest` as suggested
 >This is already set up to test the Activity, and you can use Espresso...
 
 Can you point me to an example?
+
+Or is the idea of testing this feature somewhat of a counsel of perfection anyway?
+Especially as the analogous feature in `GeoPolyActivity` isn't tested
 
 Incidentally, test `shouldReturnPointFromLastLocationFix` fails with 
 >Expected: is "5.0 6.0 7.0 8.0"

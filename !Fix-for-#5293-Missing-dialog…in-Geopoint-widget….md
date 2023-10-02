@@ -1,3 +1,9 @@
+Having some difficulties with adapting `GeoPointMapActivityTest`
+
+Incidentally, test `shouldReturnPointFromLastLocationFix` fails with 
+>Expected: is "5.0 6.0 7.0 8.0"
+     but: was "5.049710129133924 6.084455324744259 0.0 0.0"
+---------------------
 Fixes #5293
 
 #### What has been done to verify that this works as intended?

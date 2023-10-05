@@ -1,3 +1,27 @@
+
+#### What has been done to verify that this works as intended?
+
+Tested manually including simulation of failed download, 
+and by adjustment of `FormsDownloadResultDialogTest`.
+
+#### Why is this the best possible solution? Were any other approaches considered?
+In effect this approach forces the updated expected behaviour 
+>The user should be returned to the Main Menu (as they are when tapping OK).
+
+in that the only available action is to press OK and be returned to the Main Menu.
+
+A model for this was the Ready to Send screen, which behaves similarly (though visually in a less user-friendly way). 
+
+#### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
+Behaviour is now effectively as proposed.
+
+#### Do we need any specific form for testing your changes? If so, please attach one.
+No.
+
+#### Does this change require updates to documentation? If so, please file an issue [here](https://github.com/getodk/docs/issues/new) and include the link below.
+No.
+
+-------
 I can't help feeling this approach clashes with the usual semantics* of tapping outside a dialog:
 
 - Responsive (A) - clears the dialog and redisplays the underlying screen.

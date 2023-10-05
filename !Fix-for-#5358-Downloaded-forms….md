@@ -1,4 +1,4 @@
-## Update Form Download after Success dialog is cancelled
+## Update FormsDownload after Success dialog is cancelled
 
 Fixes #5358 as reinterpreted here.
 

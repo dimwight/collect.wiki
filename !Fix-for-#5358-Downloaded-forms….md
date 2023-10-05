@@ -1,23 +1,16 @@
-# Update Form Download after Success dialog is cancelled
+## Update Form Download after Success dialog is cancelled
 
 Fixes #5358 as reinterpreted here.
 
-
 #### What has been done to verify that this works as intended?
-
 Tested manually including simulation of failed download, 
 and by adjustment of `FormsDownloadResultDialogTest`.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-In effect this approach forces the updated expected behaviour 
->The user should be returned to the Main Menu (as they are when tapping OK).
-
-in that the only available action is to press OK and be returned to the Main Menu.
-
-A model for this was the Ready to Send screen, which behaves similarly (though visually in a less user-friendly way). 
+Following cancellation of the Success dialog, the form list is refreshed to match.
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-Behaviour is now effectively as proposed.
+Behaviour is now consistent with exiting and re-entering the page.
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
 No.

@@ -3,11 +3,11 @@
 Fixes #5358 as reinterpreted here.
 
 #### What has been done to verify that this works as intended?
-Tested manually including simulation of failed download, 
-?and by adjustment of `FormsDownloadResultDialogTest`.
+Tested manually including simulation of failed download.
+I have no idea how add a suitable simulation to `FormsDownloadResultDialogTest`.
 
 #### Why is this the best possible solution? Were any other approaches considered?
-Following cancellation of the Success dialog, the form list is refreshed to match.
+Following cancellation of the Success dialog, the form list is refreshed to reflect the download result. 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
 Behaviour is now consistent with exiting and re-entering the page.

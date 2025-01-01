@@ -10,12 +10,12 @@ JavaRosa is the form engine that powers Collect. If you want to debug or change 
 ./gradlew publishToMavenLocal
 ```
 
-2. Make the appropriate changes to these lines in `gradle/libs.versions.toml`
+2. Make the appropriate changes to these lines in `gradle/libs.versions.toml` see [here](https://developer.android.com/build/migrate-to-catalog)
 
 ```javarosa = { group = "org.getodk", name = "javarosa", version = "5.0.0" } # Online```
 
 ```# javarosa = { group = "org.getodk", name = "javarosa", version = "local" } # Local```
 
 
-1. Change `const val javarosa = javarosa_online` in `Dependencies.kt` to `const val javarosa = javarosa_local`
+
 

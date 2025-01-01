@@ -10,6 +10,7 @@ JavaRosa is the form engine that powers Collect. If you want to debug or change 
 ./gradlew publishToMavenLocal
 ```
 ```javarosa = { group = "org.getodk", name = "javarosa", version = "5.0.0" } # Online```
+
 ```# javarosa = { group = "org.getodk", name = "javarosa", version = "local" } # Local```
 
 

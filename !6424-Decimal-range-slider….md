@@ -1,4 +1,4 @@
-Closes #6424
+Fixes #6424
 
 #### Why is this the best possible solution? Were any other approaches considered?
 Code improvement seems to fix issue; see _Design detail_ below. 

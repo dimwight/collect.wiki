@@ -1,3 +1,5 @@
+## Design detail
+
 In `RangeDecimalWidgetTest`, `setup` enables trapping the issue by setting `getRangeStep` to return 0.1, which doesn't affect any of the existing tests. 
 
 New `changingSliderValueToAnIntermediate_setsTheValueCorrectly` is modelled on `changingSliderValueToAnyOtherThanTheMinOne_setsTheValueCorrectly`. By calling new `clickOnFractionalValue` in `SliderExt` it sets a value that traps the issue.

@@ -1,1 +1,1 @@
-If this needs a test I'd welcome help in one to start from or add to. 
+If this needs a test I'd welcome advice on a class to start from or add to. 

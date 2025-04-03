@@ -1,5 +1,5 @@
 
-Closes #6445
+Fixes #6445
 
 #### Why is this the best possible solution? Were any other approaches considered?
 Obvious code improvement seems to fix issue. 

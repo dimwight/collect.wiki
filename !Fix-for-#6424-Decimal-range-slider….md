@@ -1,16 +1,17 @@
 Closes #6424
 
 #### Why is this the best possible solution? Were any other approaches considered?
-Code improvement seems to fix issue; see Design details below. 
+Code improvement seems to fix issue; see _Design detail_ below. 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-None?
+Passes all existing tests. 
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-Issue form. 
+?
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 No
+
 ## Design detail
 
 In `RangeDecimalWidgetTest`, `setup` enables trapping the issue by setting `getRangeStep` to return 0.1, which doesn't affect any of the existing tests. 

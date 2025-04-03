@@ -8,7 +8,7 @@ Obvious code improvement seems to fix issue.
 None?
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-Issue form. 
+Issue form [selects new.xlsx.txt](https://github.com/user-attachments/files/17308219/selects.new.xlsx.txt) and single image  [a.png.txt](https://github.com/user-attachments/files/17308241/a.png.txt) demonstrate issue and fix.
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 No

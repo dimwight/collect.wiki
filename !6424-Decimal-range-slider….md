@@ -7,7 +7,7 @@ Code improvement seems to fix issue; see _Design detail_ below.
 Issue behaviour has disappeared; passes all existing tests. 
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-[?]() demonstrates issue and fix.  
+[6424.xml.txt](?) demonstrates issue and fix.  
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 No.

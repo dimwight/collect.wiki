@@ -10,7 +10,7 @@ Issue behaviour has disappeared; passes all existing tests.
 [?]() demonstrates issue and fix.  
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
-No
+No.
 
 #### Before submitting this PR, please make sure you have:
 - [x] added or modified tests for any new or changed behavior
@@ -21,10 +21,8 @@ No
 - [x] verified that any new UI elements use theme colors. [UI Components Style guidelines](https://github.com/getodk/collect/blob/master/docs/CODE-GUIDELINES.md#ui-components-style-guidelines)
 
 ## Design detail
+In `RangeDecimalWidget`, `setUpActualValueLabel` checks the slider `stepSize` and if less than 1 applies `BigDecimal`.`setScale` to `actualValue`; parameter `newScale` is set to 3 to allow a one-eighth step ie 0.125.
 
 In `RangeDecimalWidgetTest`, `setup` enables trapping the issue by setting `getRangeStep` to return 0.1, which doesn't affect any of the existing tests. 
 
 New `changingSliderValueToAnIntermediate_setsTheValueCorrectly` is modelled on `changingSliderValueToAnyOtherThanTheMinOne_setsTheValueCorrectly`. By calling new `clickOnFractionalValue` in `SliderExt` it sets a value that traps the issue.
-
-In `RangeDecimalWidget`, `setUpActualValueLabel` checks the slider `stepSize` and if less than 1 applies `BigDecimal`.`setScale` to `actualValue`; parameter `newScale` is set to 3 to allow a one-eighth step ie 0.125.
-

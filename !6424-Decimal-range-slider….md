@@ -4,10 +4,10 @@ Fixes #6424
 Code improvement seems to fix issue; see _Design detail_ below. 
 
 #### How does this change affect users? Describe intentional changes to behavior and behavior that could have accidentally been affected by code changes. In other words, what are the regression risks?
-Passes all existing tests. 
+Issue behaviour has disappeared; passes all existing tests. 
 
 #### Do we need any specific form for testing your changes? If so, please attach one.
-?
+[?]() demonstrates issue and fix.  
 
 #### Does this change require updates to documentation? If so, please file an issue [here]( https://github.com/getodk/docs/issues/new) and include the link below.
 No

@@ -1,3 +1,13 @@
+Thanks for alerting me to the root cause of the issue being the `BigDecimal` created in `RangeWidgetUtils` by `getActualValue`, which is currently called from both `RangeDecimalWidget` and `RangeIntegerWidget`.
+
+
+Since the code of these classes is more or less identical, it can be pushed up into superclass `RangeBaseWidget` with a constructor parameter to switch the detail differences. 
+
+This enables `getActualValue` just to pass through the float received from the slider, and `setUpActualValueLabel` can then be adjusted to suit.
+
+-----------
+
+
 Fixes #6424
 
 #### Why is this the best possible solution? Were any other approaches considered?
